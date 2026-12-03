@@ -2,4 +2,4 @@
 execute anchored eyes positioned ^0.25 ^-0.4 ^0.6 run particle apoli:custom{texture:"stlboy:textures/particle/wisp.png",lifetime:24,lifetime_variation:6,size:0.18f,size_variation:0.054f,end_size:0.0f,color:"#B07CFFDD",end_color:"#3A1A7A00",friction:0.92f,gravity:-0.004f,physics:false,emissive:true,blend:"translucent",easing:"ease_out_quad",roll:"rUni(0, 360)",roll_speed:"rNor(0, 3)"} ~ ~ ~ 0.05 0.05 0.05 0.5 18
 execute anchored eyes positioned ^0.25 ^-0.4 ^0.6 run particle apoli:custom{texture:"stlboy:textures/particle/twinkle.png",lifetime:20,lifetime_variation:5,size:0.14f,size_variation:0.042f,end_size:0.0f,color:"#F4F8FFFF",end_color:"#B07CFF00",friction:0.92f,gravity:0.0f,physics:false,emissive:true,blend:"translucent",easing:"ease_out_quad",roll:"rUni(0, 360)",roll_speed:"rNor(0, 3)"} ~ ~ ~ 0.02 0.02 0.02 0.03 5
 playsound stlboy:cosmic.off player @a ~ ~ ~ 0.5 1.6
-playsound minecraft:block.beacon.deactivate player @a ~ ~ ~ 0.35 1.8
+playsound stlboy:cosmic.off player @a ~ ~ ~ 0.35 1.8

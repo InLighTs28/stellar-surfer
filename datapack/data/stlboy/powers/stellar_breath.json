@@ -295,7 +295,7 @@
            },
            {
             "type": "apoli:execute_command",
-            "command": "playsound minecraft:entity.generic.explode player @a ~ ~ ~ 0.25 1.8"
+            "command": "playsound stlboy:cosmic.nova player @a ~ ~ ~ 0.25 1.8"
            },
            {
             "type": "apoli:execute_command",

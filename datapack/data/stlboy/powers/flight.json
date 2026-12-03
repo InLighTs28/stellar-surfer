@@ -3370,5 +3370,25 @@
    "type": "apoli:execute_command",
    "command": "title @s actionbar {\"translate\":\"stlboy.no_elytra\",\"fallback\":\"✦ A star needs no wings ✦\",\"color\":\"#B8A8D8\"}"
   }
+ },
+ "surf_pose": {
+  "type": "apoli:pose",
+  "entity_pose": "standing",
+  "priority": 5,
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:resource",
+     "resource": "stlboy:flight_armed",
+     "comparison": "==",
+     "compare_to": 1
+    },
+    {
+     "type": "apoli:on_block",
+     "inverted": true
+    }
+   ]
+  }
  }
 }

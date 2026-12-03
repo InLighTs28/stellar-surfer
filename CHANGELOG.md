@@ -7,6 +7,18 @@ Format: one section per version, newest first. `DP` = datapack, `RP` = resource 
 
 ---
 
+## [1.2.5] — 2026-12-03 — "Celestial Sounds"
+
+### New
+- **RP** **SFX update**: a new celestial sound set built from choirs, holy auras, chimes, star showers and sparkles (cut, re-pitched, reversed, layered). 34 sounds, mono so they stay positional, with variants for the most frequent ones. The Wormhole uses the same sounds, deeper and with an echo. Credits in `assets/stlboy/sounds/CREDITS.txt`.
+- **DP** Generic vanilla calls now use these sounds: stardust gain (`cosmic.sparkle`), skill and ritual rings (`cosmic.ring`), Trial success (`cosmic.triumph`), teleports (`cosmic.whoosh`), beacon on/off/select and cosmic explosions (`cosmic.nova`).
+- **DP + RP** **Arcane robes** (Iron's Spells, Hazen n Stuff, Ars Nouveau, Ars Elemental; tag `stlboy:arcane_armor`): each piece worn removes 1 Weight from Stellar Fragility, but the Surfer keeps only half of its armor (−12.5 % armor per piece). Spell stats stay whole.
+
+### Fixed
+- **DP** Surfing in first person: holding Sneak to dive no longer drops you into the crouching pose, so the camera stops dipping (forced standing pose while surfing in the air).
+
+---
+
 ## [1.2.4] — 2026-11-26
 
 ### Fixed

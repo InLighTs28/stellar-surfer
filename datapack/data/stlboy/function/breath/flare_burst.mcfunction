@@ -2,4 +2,4 @@
 execute as @e[distance=..4,type=!#stlboy:no_beam,tag=!stlboy_orb,predicate=!stlboy:owner,predicate=!stlboy:ally,type=!#stlboy:friendly] unless entity @s[type=minecraft:player,gamemode=spectator] run function stlboy:cosmic/hit {cd:6}
 particle apoli:custom{texture:"stlboy:textures/particle/twinkle.png",lifetime:4,lifetime_variation:1,size:1.4f,size_variation:0.42f,end_size:0.0f,color:"#FFFFFFFF",end_color:"#C9A6FF00",friction:0.92f,gravity:0.0f,physics:false,emissive:true,blend:"translucent",easing:"ease_out_quad",roll:"rUni(0, 360)",roll_speed:"rNor(0, 0)"} ~ ~1 ~ 0 0 0 0 1
 particle apoli:custom{texture:"stlboy:textures/particle/twinkle.png",lifetime:20,lifetime_variation:6,size:0.5f,size_variation:0.15f,end_size:0.0f,color:"#FFF4E8FF",end_color:"#FF6A2A00",friction:0.88f,gravity:0.0f,physics:false,emissive:true,blend:"translucent",easing:"ease_out_quad",roll:"rUni(0, 360)",roll_speed:"rNor(0, 6)"} ~ ~1 ~ 1.5 1.5 1.5 0.25 40 force
-playsound minecraft:entity.generic.explode player @a ~ ~ ~ 0.8 1.3
+playsound stlboy:cosmic.nova player @a ~ ~ ~ 0.8 1.3

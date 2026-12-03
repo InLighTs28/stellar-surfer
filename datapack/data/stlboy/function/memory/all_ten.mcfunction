@@ -2,7 +2,7 @@
 tag @s add stlboy_lock10
 resource set @s stlboy:stardust_lock_10 1
 advancement grant @s only stlboy:stardust/offer_memories
-playsound minecraft:block.beacon.power_select player @s ~ ~ ~ 1 0.7
-playsound minecraft:ui.toast.challenge_complete player @s ~ ~ ~ 0.8 1.4
+playsound stlboy:cosmic.select player @s ~ ~ ~ 1 0.7
+playsound stlboy:cosmic.triumph player @s ~ ~ ~ 0.8 1.4
 particle apoli:custom{texture:"stlboy:textures/particle/twinkle.png",lifetime:20,lifetime_variation:5,size:0.14f,size_variation:0.042f,end_size:0.0f,color:"#F4F8FFFF",end_color:"#B07CFF00",friction:0.92f,gravity:0.0f,physics:false,emissive:true,blend:"translucent",easing:"ease_out_quad",roll:"rUni(0, 360)",roll_speed:"rNor(0, 3)"} ~ ~1 ~ 0.6 1 0.6 0.15 80
 tellraw @s ["",{"text":"\n✦ ","color":"gold"},{"translate":"stlboy.memory.all","fallback":"The ten Memories resonate as one — the way to Rank 10 is open.","color":"gold","bold":true},{"text":"\n"}]

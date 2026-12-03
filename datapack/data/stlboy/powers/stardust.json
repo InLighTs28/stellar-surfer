@@ -1696,7 +1696,7 @@
        },
        {
         "type": "apoli:execute_command",
-        "command": "playsound minecraft:ui.toast.challenge_complete player @a ~ ~ ~ 1 0.8"
+        "command": "playsound stlboy:cosmic.triumph player @a ~ ~ ~ 1 0.8"
        },
        {
         "type": "apoli:execute_command",

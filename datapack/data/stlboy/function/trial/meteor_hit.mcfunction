@@ -6,7 +6,7 @@ particle apoli:custom{texture:"stlboy:textures/particle/wisp.png",lifetime:30,li
 particle apoli:custom{texture:"stlboy:textures/particle/twinkle.png",lifetime:6,lifetime_variation:1,size:4.0f,size_variation:0.5f,end_size:0.0f,color:"#FFF0C0FF",end_color:"#FF6A2A00",friction:0.9f,gravity:0.0f,physics:false,emissive:true,blend:"translucent",easing:"ease_out_quad",roll:"rUni(0, 0)",roll_speed:"rNor(0, 0)"} ~ ~0.8 ~ 0 0 0 0 1 force
 particle minecraft:block{block_state:"minecraft:magma_block"} ~ ~0.5 ~ 0.8 0.4 0.8 0.3 30 force
 particle minecraft:block{block_state:"minecraft:blackstone"} ~ ~0.5 ~ 0.8 0.4 0.8 0.3 30 force
-playsound minecraft:entity.generic.explode player @a[distance=..48] ~ ~ ~ 1.0 0.8
+playsound stlboy:cosmic.nova player @a[distance=..48] ~ ~ ~ 1.0 0.8
 playsound minecraft:block.basalt.break player @a[distance=..32] ~ ~ ~ 1.0 0.6
 execute as @a[distance=..3.9,tag=stlboy_surfer,scores={stlboy.tr=2}] run function stlboy:trial/meteor_dmg
 kill @s

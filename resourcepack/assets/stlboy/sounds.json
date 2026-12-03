@@ -3,62 +3,8 @@
   "replace": true,
   "sounds": [
    {
-    "name": "minecraft:block.end_portal.spawn",
-    "type": "event"
-   }
-  ]
- },
- "cosmic.resonate": {
-  "replace": true,
-  "sounds": [
-   {
-    "name": "minecraft:block.amethyst_block.resonate",
-    "type": "event"
-   }
-  ]
- },
- "cosmic.on": {
-  "replace": true,
-  "sounds": [
-   {
-    "name": "minecraft:block.beacon.activate",
-    "type": "event"
-   }
-  ]
- },
- "cosmic.off": {
-  "replace": true,
-  "sounds": [
-   {
-    "name": "minecraft:block.beacon.deactivate",
-    "type": "event"
-   }
-  ]
- },
- "cosmic.chime": {
-  "replace": true,
-  "sounds": [
-   {
-    "name": "minecraft:block.amethyst_block.chime",
-    "type": "event"
-   }
-  ]
- },
- "cosmic.lock": {
-  "replace": true,
-  "sounds": [
-   {
-    "name": "minecraft:block.end_portal_frame.fill",
-    "type": "event"
-   }
-  ]
- },
- "cosmic.select": {
-  "replace": true,
-  "sounds": [
-   {
-    "name": "minecraft:block.beacon.power_select",
-    "type": "event"
+    "name": "stlboy:cosmic/awaken",
+    "stream": false
    }
   ]
  },
@@ -66,62 +12,8 @@
   "replace": true,
   "sounds": [
    {
-    "name": "minecraft:entity.warden.sonic_boom",
-    "type": "event"
-   }
-  ]
- },
- "cosmic.hum": {
-  "replace": true,
-  "sounds": [
-   {
-    "name": "minecraft:block.beacon.ambient",
-    "type": "event"
-   }
-  ]
- },
- "cosmic.shard": {
-  "replace": true,
-  "sounds": [
-   {
-    "name": "minecraft:block.amethyst_block.hit",
-    "type": "event"
-   }
-  ]
- },
- "cosmic.rankup": {
-  "replace": true,
-  "sounds": [
-   {
-    "name": "minecraft:entity.player.levelup",
-    "type": "event"
-   }
-  ]
- },
- "cosmic.nova": {
-  "replace": true,
-  "sounds": [
-   {
-    "name": "minecraft:entity.generic.explode",
-    "type": "event"
-   }
-  ]
- },
- "cosmic.zap": {
-  "replace": true,
-  "sounds": [
-   {
-    "name": "minecraft:entity.blaze.shoot",
-    "type": "event"
-   }
-  ]
- },
- "cosmic.deny": {
-  "replace": true,
-  "sounds": [
-   {
-    "name": "minecraft:block.respawn_anchor.deplete",
-    "type": "event"
+    "name": "stlboy:cosmic/beam_burst",
+    "stream": false
    }
   ]
  },
@@ -129,8 +21,75 @@
   "replace": true,
   "sounds": [
    {
-    "name": "minecraft:block.respawn_anchor.charge",
-    "type": "event"
+    "name": "stlboy:cosmic/charge",
+    "stream": false
+   }
+  ]
+ },
+ "cosmic.chime": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "stlboy:cosmic/chime",
+    "stream": false
+   },
+   {
+    "name": "stlboy:cosmic/chime_2",
+    "stream": false
+   }
+  ]
+ },
+ "cosmic.deny": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "stlboy:cosmic/deny",
+    "stream": false
+   }
+  ]
+ },
+ "cosmic.hum": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "stlboy:cosmic/hum",
+    "stream": false
+   }
+  ]
+ },
+ "cosmic.lock": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "stlboy:cosmic/lock",
+    "stream": false
+   }
+  ]
+ },
+ "cosmic.nova": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "stlboy:cosmic/nova",
+    "stream": false
+   }
+  ]
+ },
+ "cosmic.off": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "stlboy:cosmic/off",
+    "stream": false
+   }
+  ]
+ },
+ "cosmic.on": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "stlboy:cosmic/on",
+    "stream": false
    }
   ]
  },
@@ -138,70 +97,179 @@
   "replace": true,
   "sounds": [
    {
-    "name": "minecraft:block.conduit.attack.target",
-    "type": "event"
+    "name": "stlboy:cosmic/pulse",
+    "stream": false
    }
   ]
  },
- "cosmic.wh_awaken": {
-  "subtitle": "subtitles.stlboy.cosmic",
+ "cosmic.rankup": {
+  "replace": true,
   "sounds": [
    {
-    "name": "stlboy:wormhole/awaken",
-    "stream": true
+    "name": "stlboy:cosmic/rankup",
+    "stream": false
+   }
+  ]
+ },
+ "cosmic.resonate": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "stlboy:cosmic/resonate",
+    "stream": false
+   }
+  ]
+ },
+ "cosmic.ring": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "stlboy:cosmic/ring",
+    "stream": false
+   },
+   {
+    "name": "stlboy:cosmic/ring_2",
+    "stream": false
+   },
+   {
+    "name": "stlboy:cosmic/ring_3",
+    "stream": false
+   }
+  ],
+  "subtitle": "subtitles.stlboy.cosmic.ring"
+ },
+ "cosmic.select": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "stlboy:cosmic/select",
+    "stream": false
+   },
+   {
+    "name": "stlboy:cosmic/select_2",
+    "stream": false
+   }
+  ]
+ },
+ "cosmic.shard": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "stlboy:cosmic/shard",
+    "stream": false
+   }
+  ]
+ },
+ "cosmic.sparkle": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "stlboy:cosmic/sparkle",
+    "stream": false
+   },
+   {
+    "name": "stlboy:cosmic/sparkle_2",
+    "stream": false
+   },
+   {
+    "name": "stlboy:cosmic/sparkle_3",
+    "stream": false
+   }
+  ],
+  "subtitle": "subtitles.stlboy.cosmic.sparkle"
+ },
+ "cosmic.triumph": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "stlboy:cosmic/triumph",
+    "stream": false
+   }
+  ],
+  "subtitle": "subtitles.stlboy.cosmic.triumph"
+ },
+ "cosmic.wh_awaken": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "stlboy:cosmic/wh_awaken",
+    "stream": false
    }
   ]
  },
  "cosmic.wh_beam_burst": {
-  "subtitle": "subtitles.stlboy.cosmic",
+  "replace": true,
   "sounds": [
    {
-    "name": "stlboy:wormhole/beam_burst",
+    "name": "stlboy:cosmic/wh_beam_burst",
     "stream": false
    }
   ]
  },
  "cosmic.wh_charge": {
-  "subtitle": "subtitles.stlboy.cosmic",
+  "replace": true,
   "sounds": [
    {
-    "name": "stlboy:wormhole/charge",
+    "name": "stlboy:cosmic/wh_charge",
     "stream": false
    }
   ]
  },
  "cosmic.wh_deny": {
-  "subtitle": "subtitles.stlboy.cosmic",
+  "replace": true,
   "sounds": [
    {
-    "name": "stlboy:wormhole/deny",
+    "name": "stlboy:cosmic/wh_deny",
     "stream": false
    }
   ]
  },
  "cosmic.wh_off": {
-  "subtitle": "subtitles.stlboy.cosmic",
+  "replace": true,
   "sounds": [
    {
-    "name": "stlboy:wormhole/off",
+    "name": "stlboy:cosmic/wh_off",
     "stream": false
    }
   ]
  },
  "cosmic.wh_pulse": {
-  "subtitle": "subtitles.stlboy.cosmic",
+  "replace": true,
   "sounds": [
    {
-    "name": "stlboy:wormhole/pulse",
+    "name": "stlboy:cosmic/wh_pulse",
     "stream": false
    }
   ]
  },
  "cosmic.wh_resonate": {
-  "subtitle": "subtitles.stlboy.cosmic",
+  "replace": true,
   "sounds": [
    {
-    "name": "stlboy:wormhole/resonate",
+    "name": "stlboy:cosmic/wh_resonate",
+    "stream": false
+   }
+  ]
+ },
+ "cosmic.whoosh": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "stlboy:cosmic/whoosh",
+    "stream": false
+   },
+   {
+    "name": "stlboy:cosmic/whoosh_2",
+    "stream": false
+   }
+  ],
+  "subtitle": "subtitles.stlboy.cosmic.whoosh"
+ },
+ "cosmic.zap": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "stlboy:cosmic/zap",
     "stream": false
    }
   ]

@@ -16,7 +16,7 @@ import net.minecraft.client.resources.sounds.SimpleSoundInstance;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundEvent;
 import net.minecraft.util.Mth;
 import net.minecraft.world.item.ItemStack;
 import net.neoforged.neoforge.network.PacketDistributor;
@@ -149,6 +149,8 @@ public class StellarSkillScreen extends Screen {
 
     // ---------------------------------------------------------------- state helpers
     private static boolean obtained(ResourceLocation id) { return ClientSkillState.isObtained(id) || ClientSkillState.isPurchased(id); }
+    /** sons du pack (resource pack integre au mod) : evenements stlboy:cosmic.* */
+    private static SoundEvent cosmic(String name) { return SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("stlboy", "cosmic." + name)); }
 
     private static boolean buyable(ResourceLocation id) {
         SkillDefsSyncS2C.Entry e = ClientSkillState.def(id);
@@ -393,14 +395,14 @@ public class StellarSkillScreen extends Screen {
         if (hasShiftDown()) {
             if (ClientSkillState.canRefund(id)) {
                 PacketDistributor.sendToServer(new RefundSkillC2S(id));
-                mc.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.AMETHYST_BLOCK_BREAK, 0.8f));
+                mc.getSoundManager().play(SimpleSoundInstance.forUI(cosmic("off"), 1.2f));
             }
         } else if (!obtained(id) && ClientSkillState.canBuy(e)) {
             PacketDistributor.sendToServer(new BuySkillC2S(id));
             bursts.put(id, System.currentTimeMillis());
-            mc.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.AMETHYST_BLOCK_RESONATE, 1.4f));
+            mc.getSoundManager().play(SimpleSoundInstance.forUI(cosmic("ring"), 1.4f));
         } else {
-            mc.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.AMETHYST_BLOCK_HIT, 0.6f));
+            mc.getSoundManager().play(SimpleSoundInstance.forUI(cosmic("deny"), 1.0f));
         }
         return true;
     }

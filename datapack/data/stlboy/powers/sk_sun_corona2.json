@@ -43,7 +43,7 @@
     },
     {
      "type": "apoli:execute_command",
-     "command": "playsound minecraft:block.amethyst_block.resonate player @s ~ ~ ~ 0.9 1.5"
+     "command": "playsound stlboy:cosmic.ring player @s ~ ~ ~ 0.9 1.5"
     }
    ]
   },

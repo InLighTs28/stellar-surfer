@@ -1,0 +1,1473 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "ars_elemental:air_boots",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:air_chestplate",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:air_hat",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:air_helmet",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:air_hood",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:air_leggings",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:air_robes",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:aqua_boots",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:aqua_chestplate",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:aqua_hat",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:aqua_helmet",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:aqua_hood",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:aqua_leggings",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:aqua_robes",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:earth_boots",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:earth_chestplate",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:earth_hat",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:earth_helmet",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:earth_hood",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:earth_leggings",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:earth_robes",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:fire_boots",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:fire_chestplate",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:fire_hat",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:fire_helmet",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:fire_hood",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:fire_leggings",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:fire_robes",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:alakarkinos_hat",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:alchemists_crown",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:arcanist_boots",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:arcanist_hood",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:arcanist_leggings",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:arcanist_robes",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:battlemage_boots",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:battlemage_hood",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:battlemage_leggings",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:battlemage_robes",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:sorcerer_boots",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:sorcerer_hood",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:sorcerer_leggings",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:sorcerer_robes",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:wixie_hat",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:abberant_predator_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:abberant_predator_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:abberant_predator_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:abberant_predator_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:alchemist_supreme_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:alchemist_supreme_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:alchemist_supreme_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:alchemist_supreme_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:arbitrium_robes_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:arbitrium_robes_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:arbitrium_robes_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:arbitrium_robes_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:ascended_arbitrium_robes_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:ascended_arbitrium_robes_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:ascended_arbitrium_robes_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:ascended_arbitrium_robes_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:ascended_iron431_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:ascended_iron431_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:ascended_iron431_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:ascended_iron431_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:ascended_lemon_god_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:ascended_lemon_god_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:ascended_lemon_god_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:ascended_lemon_god_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:ascended_sacred_robes_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:ascended_sacred_robes_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:ascended_sacred_robes_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:ascended_sacred_robes_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:astraconic_weaver_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:astraconic_weaver_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:astraconic_weaver_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:astraconic_weaver_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:atlas_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:atlas_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:atlas_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:atlas_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:bishop_of_deceit_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:bishop_of_deceit_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:blazeborne_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:blazeborne_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:blazeborne_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:blazeborne_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:bounty_hunter_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:bounty_hunter_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:bounty_hunter_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:bounty_hunter_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:charged_scourge_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:charged_scourge_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:charged_scourge_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:charged_scourge_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:chlorophyte_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:chlorophyte_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:chlorophyte_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:chlorophyte_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:chlorophyte_mask",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:cosmic_scholar_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:cosmic_scholar_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:cosmic_scholar_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:cosmic_scholar_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:creaking_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:creaking_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:creaking_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:creaking_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:cryogenic_ruler_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:cryogenic_ruler_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:cryogenic_ruler_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:cryogenic_ruler_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:crystal_arachnid_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:crystal_arachnid_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:crystal_arachnid_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:crystal_arachnid_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:dark_ritual_templar_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:dark_ritual_templar_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:dark_ritual_templar_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:dark_ritual_templar_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:dead_king_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:dead_king_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:dead_king_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:dead_king_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:dreadsteel_knight_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:dreadsteel_knight_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:dreadsteel_knight_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:dreadsteel_knight_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:elder_guardian_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:elder_guardian_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:elder_guardian_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:elder_guardian_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:ender_dragon_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:ender_dragon_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:ender_dragon_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:ender_dragon_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:fireblossom_battlemage_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:fireblossom_battlemage_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:fireblossom_battlemage_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:fireblossom_battlemage_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:fireblossom_gown_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:fireblossom_gown_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:fireblossom_gown_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:fireblossom_gown_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:fireblossom_knight_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:fireblossom_knight_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:fireblossom_knight_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:fireblossom_knight_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:flesh_mass_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:flesh_mass_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:flesh_mass_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:flesh_mass_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:frieren_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:frieren_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:frieren_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:frieren_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:frostbite_hunter_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:frostbite_hunter_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:frostbite_hunter_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:frostbite_hunter_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:frostbite_knight_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:frostbite_knight_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:frostbite_knight_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:frostbite_knight_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:gabriel_ultrakill_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:gabriel_ultrakill_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:gabriel_ultrakill_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:gabriel_ultrakill_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:garments_of_the_first_flamebearer_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:garments_of_the_first_flamebearer_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:garments_of_the_first_flamebearer_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:garments_of_the_first_flamebearer_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:garments_of_the_first_flamebearer_soul_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:garments_of_the_first_flamebearer_soul_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:garments_of_the_first_flamebearer_soul_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:garments_of_the_first_flamebearer_soul_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:giorno_giovanna_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:giorno_giovanna_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:giorno_giovanna_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:giorno_giovanna_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:glassweaver_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:glassweaver_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:glassweaver_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:glassweaver_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:hazel_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:hazel_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:hazel_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:hazel_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:herta_puppet_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:herta_puppet_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:herta_puppet_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:herta_puppet_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:how_did_you_find_the_hazel_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:how_did_you_find_the_mothic_witch_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:infestation_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:infestation_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:infestation_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:infestation_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:iron431_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:iron431_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:iron431_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:iron431_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:legacy_fireblossom_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:legacy_fireblossom_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:legacy_fireblossom_crown",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:legacy_fireblossom_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:legacy_fireblossom_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:legionnaire_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:legionnaire_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:legionnaire_commander_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:legionnaire_commander_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:legionnaire_commander_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:legionnaire_commander_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:legionnaire_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:legionnaire_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:legionnaire_ruler_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:legionnaire_ruler_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:legionnaire_ruler_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:legionnaire_ruler_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:lemon_god_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:lemon_god_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:lemon_god_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:lemon_god_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:magehunter_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:magehunter_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:magehunter_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:magehunter_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:masked_fool_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:masked_fool_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:masked_fool_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:masked_fool_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:maverick_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:maverick_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:maverick_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:maverick_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:mithril_battlemage_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:mithril_battlemage_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:mithril_battlemage_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:mithril_battlemage_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:mothic_witch_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:mothic_witch_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:mothic_witch_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:mothic_witch_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:mycelium_guardian_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:mycelium_guardian_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:mycelium_guardian_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:mycelium_guardian_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:nameless_one_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:nameless_one_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:nameless_one_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:nautilus_knight_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:nautilus_knight_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:nautilus_knight_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:nautilus_knight_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:necromancer_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:necromancer_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:necromancer_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:permafrost_prince_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:permafrost_prince_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:permafrost_prince_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:permafrost_prince_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:pyrium_battlemage_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:pyrium_battlemage_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:pyrium_battlemage_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:pyrium_battlemage_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:pyrium_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:pyrium_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:pyrium_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:pyrium_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:pyromancer_brute_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:pyromancer_brute_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:radiant_crystal_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:radiant_crystal_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:radiant_crystal_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:radiant_crystal_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:sacred_robes_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:sacred_robes_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:sacred_robes_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:sacred_robes_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:seraph_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:seraph_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:seraph_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:seraph_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:shadow_jester_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:shadow_jester_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:shadow_jester_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:shadow_jester_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:shadow_scale_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:shadow_scale_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:shadow_scale_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:shadow_scale_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:shadowwalker_enderman_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:shadowwalker_enderman_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:shadowwalker_enderman_hood",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:shadowwalker_enderman_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:shadowwalker_enderman_masked",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:slc_cat_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:slc_cat_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:slc_cat_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:slc_cat_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:soul_legionnaire_ruler_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:soul_legionnaire_ruler_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:soul_legionnaire_ruler_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:soul_legionnaire_ruler_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:spectral_spelunker_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:spectral_spelunker_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:spectral_spelunker_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:spectral_spelunker_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:supreme_witch_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:supreme_witch_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:supreme_witch_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:supreme_witch_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:the_wither_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:the_wither_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:the_wither_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:the_wither_leggings",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:thunder_prowler_boots",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:thunder_prowler_chestplate",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:thunder_prowler_helmet",
+   "required": false
+  },
+  {
+   "id": "hazennstuff:thunder_prowler_leggings",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:archevoker_boots",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:archevoker_chestplate",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:archevoker_helmet",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:archevoker_leggings",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:cryomancer_boots",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:cryomancer_chestplate",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:cryomancer_helmet",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:cryomancer_leggings",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:cultist_boots",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:cultist_chestplate",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:cultist_helmet",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:cultist_leggings",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:electromancer_boots",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:electromancer_chestplate",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:electromancer_helmet",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:electromancer_leggings",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:infernal_sorcerer_chestplate",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:netherite_mage_boots",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:netherite_mage_chestplate",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:netherite_mage_helmet",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:netherite_mage_leggings",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:paladin_chestplate",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:plagued_boots",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:plagued_chestplate",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:plagued_helmet",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:plagued_leggings",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:priest_boots",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:priest_chestplate",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:priest_helmet",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:priest_leggings",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:pyromancer_boots",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:pyromancer_chestplate",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:pyromancer_helmet",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:pyromancer_leggings",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:shadowwalker_boots",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:shadowwalker_chestplate",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:shadowwalker_helmet",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:shadowwalker_leggings",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:speed_boots",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:wandering_magician_boots",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:wandering_magician_chestplate",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:wandering_magician_helmet",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:wandering_magician_leggings",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:wizard_boots",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:wizard_chestplate",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:wizard_hat",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:wizard_helmet",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:wizard_helmet_hat",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:wizard_leggings",
+   "required": false
+  }
+ ]
+}

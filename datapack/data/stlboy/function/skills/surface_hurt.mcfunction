@@ -5,4 +5,4 @@ particle apoli:custom{texture:"stlboy:textures/particle/twinkle.png",lifetime:26
 particle apoli:custom{texture:"stlboy:textures/particle/wisp.png",lifetime:18,lifetime_variation:4,size:0.14f,size_variation:0.042f,end_size:0.0f,color:"#B07DFFFF",end_color:"#0D052600",friction:0.92f,gravity:0.0f,physics:false,emissive:true,blend:"translucent",easing:"ease_out_quad",roll:"rUni(0, 360)",roll_speed:"rNor(0, 3)"} ~ ~0.1 ~ 0.6 0.02 0.6 0 16
 playsound minecraft:block.amethyst_block.break player @a ~ ~ ~ 0.8 0.6
 playsound minecraft:block.sculk_sensor.clicking player @a ~ ~ ~ 0.6 1.6
-playsound minecraft:block.beacon.deactivate player @a ~ ~ ~ 0.25 2.0
+playsound stlboy:cosmic.off player @a ~ ~ ~ 0.25 2.0
