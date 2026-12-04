@@ -133,3 +133,12 @@ advancement revoke @a from stlboy:pack/root
 # Distance infinie
 scoreboard objectives add stlboy.inf dummy
 scoreboard objectives add stlboy.infcd dummy
+# Surf : collisions punies (1.2.6) - position precedente (mm), derniere image vue, serie de ticks bloques, recharge
+scoreboard objectives add stlboy.bqx dummy
+scoreboard objectives add stlboy.bqy dummy
+scoreboard objectives add stlboy.bqz dummy
+scoreboard objectives add stlboy.blast dummy
+scoreboard objectives add stlboy.bstk dummy
+scoreboard objectives add stlboy.bcd dummy
+scoreboard players set #c100 stlboy.const 100
+scoreboard players set #16 stlboy.const 16

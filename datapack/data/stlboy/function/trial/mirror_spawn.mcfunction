@@ -6,4 +6,4 @@ execute store result storage stlboy:tr z int 1 run random value -9..9
 function stlboy:trial/mirror_m with storage stlboy:tr
 execute as @e[type=minecraft:fireball,tag=stlboy_tr_fb,tag=!stlboy_tr_set] at @s facing entity @a[tag=stlboy_surfer,scores={stlboy.tr=7},limit=1] eyes run tp @s ~ ~ ~ ~ ~
 tag @e[type=minecraft:fireball,tag=stlboy_tr_fb,tag=!stlboy_tr_set] add stlboy_tr_set
-playsound stlboy:cosmic.zap player @s ~ ~ ~ 0.6 0.8
+playsound stlboy:cosmic.zap player @s ~ ~ ~ 0.42 0.8

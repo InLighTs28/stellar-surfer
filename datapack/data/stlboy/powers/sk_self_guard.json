@@ -44,11 +44,11 @@
    "actions": [
     {
      "type": "apoli:execute_command",
-     "command": "playsound stlboy:cosmic.ring player @s ~ ~ ~ 0.9 1.5"
+     "command": "playsound stlboy:cosmic.ring player @s ~ ~ ~ 0.63 1.12"
     },
     {
      "type": "apoli:execute_command",
-     "command": "playsound stlboy:cosmic.sparkle player @s ~ ~ ~ 0.8 1.1"
+     "command": "playsound stlboy:cosmic.sparkle player @s ~ ~ ~ 0.56 1.02"
     },
     {
      "type": "apoli:execute_command",

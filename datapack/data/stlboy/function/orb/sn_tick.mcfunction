@@ -1,5 +1,7 @@
 # Champ de Supernova : fixe, ralentit, aveugle et bloque les teleportations (en tant que le joueur)
 scoreboard players remove @e[type=marker,tag=stlboy_sn,predicate=stlboy:owned] stlboy.life 1
+# Trou de ver tire en skillshot : il file jusqu'au premier bloc
+execute as @e[type=marker,tag=stlboy_sn,tag=stlboy_shot,predicate=stlboy:owned] run function stlboy:orb/shot_move
 execute at @e[type=marker,tag=stlboy_sn,limit=1,predicate=stlboy:owned] as @e[distance=..10,tag=!stlboy_sn_in,tag=!stlboy_orb,predicate=!stlboy:owner,predicate=!stlboy:ally,type=!#stlboy:friendly,type=!marker,type=!#stlboy:well_loot,type=!#stlboy:homing_projectiles] run function stlboy:orb/sn_enter
 execute as @e[tag=stlboy_sn_in] run function stlboy:orb/sn_guard
 execute at @e[type=marker,tag=stlboy_sn,limit=1,predicate=stlboy:owned] run kill @e[type=ender_pearl,distance=..11]

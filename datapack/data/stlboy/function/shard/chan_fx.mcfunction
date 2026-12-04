@@ -1,0 +1,2 @@
+# Canalisation : de la poussiere d'etoile converge vers la main
+particle apoli:custom{texture:"stlboy:textures/particle/twinkle.png",lifetime:6,lifetime_variation:2,size:0.07f,size_variation:0.02f,end_size:0.0f,color:"#F4F8FFFF",end_color:"#B07CFF00",friction:0.8f,gravity:0.0f,physics:false,emissive:true,blend:"translucent",easing:"ease_out_quad",roll:"rUni(0, 360)",roll_speed:"rNor(0, 3)"} ~ ~ ~ 0.25 0.25 0.25 0 3

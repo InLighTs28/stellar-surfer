@@ -217,7 +217,7 @@
   },
   "entity_action": {
    "type": "apoli:execute_command",
-   "command": "playsound minecraft:entity.allay.hurt player @a ~ ~ ~ 1 1"
+   "command": "playsound minecraft:entity.allay.hurt player @a ~ ~ ~ 0.75 1.0"
   }
  },
  "feedback_alarm": {
@@ -231,7 +231,7 @@
   },
   "entity_action": {
    "type": "apoli:execute_command",
-   "command": "playsound minecraft:entity.warden.heartbeat player @s ~ ~ ~ 1.5 1.2"
+   "command": "playsound minecraft:entity.warden.heartbeat player @s ~ ~ ~ 1.12 1.2"
   }
  },
  "pulse": {

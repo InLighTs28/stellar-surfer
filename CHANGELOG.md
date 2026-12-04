@@ -7,6 +7,27 @@ Format: one section per version, newest first. `DP` = datapack, `RP` = resource 
 
 ---
 
+## [1.2.6] — 2026-12-04 — "Hard Lessons"
+
+### Datapack
+- **Hold to fire**: hold **left click** (empty hand, not aiming at a block) to gather starlight, then Star Shards fire one after another while you hold. Hold **right click** (empty hands, not aiming at a block) to charge and fire the Stellar Breath. The keyboard keys still work; clicks on blocks keep their vanilla use.
+- **Surf crashes hurt**: hitting a wall, a tree or a ceiling while surfing, or slamming into the ground at speed, deals damage scaled to your speed (about 3.5 hearts at cruising speed) and kills your momentum. Slow landings are safe.
+- **Immunities are earned**: fire and lava (Meteor Trial), freezing (Horizon Trial), poison (Hunger Trial), wither (defeating the Wither). Water breathing stays from the start.
+- **Orbs as skillshots**: a struck Black Hole, White Hole or Wormhole flies like a missile (1.6 blocks/tick, no slowdown) until it hits a block and stays there. You can only recall or steer it from within 24 blocks; orbs now survive up to 96 blocks away from you.
+- **Smarter Star Shards**: a shard chasing a target goes over or around a wall instead of breaking on it, within its normal lifetime.
+- **Sounds**: every Stellar sound is quieter, no sound is replayed higher than its natural pitch, vanilla sounds used by the origin are softer. New deep build-up while charging the Stellar Breath, new impact when a Wormhole is born.
+
+### Resource pack
+- All 36 cosmic sounds rebuilt: low-passed (no more shrill highs), lower pitches, same loudness for all and much quieter overall.
+- New sounds: `cosmic.buildup` (laser charge: low drone, slowed choir swell, reversed air rush) and `cosmic.wh_impact` (Wormhole birth: air sucked in, then a sub boom and an air blast).
+- New texts: surf crash message, earned immunities (EN/FR).
+
+### Mod
+- Contains datapack 1.2.6 and resource pack 1.2.6.
+- First person: as a Stellar Surfer, held items levitate above your open hand (main hand and off hand). Items in use, maps and crossbows keep the vanilla view.
+
+---
+
 ## [1.2.5] — 2026-12-03 — "Celestial Sounds"
 
 ### New

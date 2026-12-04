@@ -4,9 +4,9 @@ execute store result score #fly stlboy.tmp run resource get @s stlboy:flight_arm
 function stlboy:breath/check_lens
 function stlboy:breath/check_prism
 execute if score #lens stlboy.tmp matches 1 at @e[tag=stlboy_orb_well,predicate=stlboy:owned] run particle apoli:custom{texture:"stlboy:textures/particle/twinkle.png",lifetime:8,lifetime_variation:2,size:0.1f,size_variation:0.03f,end_size:0.0f,color:"#9FE8FFFF",end_color:"#FFFFFF00",friction:0.92f,gravity:0.0f,physics:false,emissive:true,blend:"translucent",easing:"ease_out_quad",roll:"rUni(0, 360)",roll_speed:"rNor(0, 3)"} ~ ~ ~ 0.8 0.8 0.8 0.08 20
-execute if score #lens stlboy.tmp matches 1 at @e[tag=stlboy_orb_well,limit=1,predicate=stlboy:owned] run playsound stlboy:cosmic.resonate player @a ~ ~ ~ 0.7 1.5
+execute if score #lens stlboy.tmp matches 1 at @e[tag=stlboy_orb_well,limit=1,predicate=stlboy:owned] run playsound stlboy:cosmic.resonate player @a ~ ~ ~ 0.49 1.12
 execute if score #prism stlboy.tmp matches 1 at @e[tag=stlboy_orb_nova,predicate=stlboy:owned] run particle apoli:custom{texture:"stlboy:textures/particle/twinkle.png",lifetime:8,lifetime_variation:2,size:0.1f,size_variation:0.03f,end_size:0.0f,color:"#9FE8FFFF",end_color:"#FFFFFF00",friction:0.92f,gravity:0.0f,physics:false,emissive:true,blend:"translucent",easing:"ease_out_quad",roll:"rUni(0, 360)",roll_speed:"rNor(0, 3)"} ~ ~ ~ 0.8 0.8 0.8 0.08 20
-execute if score #prism stlboy.tmp matches 1 at @e[tag=stlboy_orb_nova,limit=1,predicate=stlboy:owned] run playsound stlboy:cosmic.resonate player @a ~ ~ ~ 0.7 1.9
+execute if score #prism stlboy.tmp matches 1 at @e[tag=stlboy_orb_nova,limit=1,predicate=stlboy:owned] run playsound stlboy:cosmic.resonate player @a ~ ~ ~ 0.49 1.23
 execute unless entity @e[tag=stlboy_hit] run function stlboy:breath/miss
 # cible principale (la plus proche) : etoiles, constellation, execution ; les autres ennemis traverses : degats seuls
 tag @e[tag=stlboy_hit,sort=nearest,limit=1] add stlboy_prim

@@ -1047,11 +1047,11 @@
                  "actions": [
                   {
                    "type": "apoli:execute_command",
-                   "command": "playsound stlboy:cosmic.lock player @a ~ ~ ~ 0.8 0.6"
+                   "command": "playsound stlboy:cosmic.lock player @a ~ ~ ~ 0.56 0.6"
                   },
                   {
                    "type": "apoli:execute_command",
-                   "command": "playsound stlboy:cosmic.on player @a ~ ~ ~ 0.6 0.5"
+                   "command": "playsound stlboy:cosmic.on player @a ~ ~ ~ 0.42 0.5"
                   }
                  ]
                 },
@@ -1422,11 +1422,11 @@
               "actions": [
                {
                 "type": "apoli:execute_command",
-                "command": "playsound stlboy:cosmic.chime player @s ~ ~ ~ 1.0 2.0"
+                "command": "playsound stlboy:cosmic.chime player @s ~ ~ ~ 0.7 1.25"
                },
                {
                 "type": "apoli:execute_command",
-                "command": "playsound stlboy:cosmic.chime player @s ~ ~ ~ 0.6 2.0"
+                "command": "playsound stlboy:cosmic.chime player @s ~ ~ ~ 0.42 1.25"
                },
                {
                 "type": "apoli:execute_command",
@@ -1495,7 +1495,7 @@
                  },
                  {
                   "type": "apoli:execute_command",
-                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.6 1.5"
+                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.42 1.12"
                  }
                 ]
                }
@@ -1542,7 +1542,7 @@
                  },
                  {
                   "type": "apoli:execute_command",
-                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.6 1.5"
+                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.42 1.12"
                  }
                 ]
                }
@@ -1589,7 +1589,7 @@
                  },
                  {
                   "type": "apoli:execute_command",
-                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.6 1.5"
+                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.42 1.12"
                  }
                 ]
                }
@@ -1636,7 +1636,7 @@
                  },
                  {
                   "type": "apoli:execute_command",
-                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.6 1.5"
+                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.42 1.12"
                  }
                 ]
                }
@@ -1683,7 +1683,7 @@
                  },
                  {
                   "type": "apoli:execute_command",
-                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.6 1.5"
+                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.42 1.12"
                  }
                 ]
                }
@@ -1730,7 +1730,7 @@
                  },
                  {
                   "type": "apoli:execute_command",
-                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.6 1.5"
+                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.42 1.12"
                  }
                 ]
                }
@@ -1777,7 +1777,7 @@
                  },
                  {
                   "type": "apoli:execute_command",
-                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.6 1.5"
+                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.42 1.12"
                  }
                 ]
                }
@@ -1824,7 +1824,7 @@
                  },
                  {
                   "type": "apoli:execute_command",
-                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.6 1.5"
+                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.42 1.12"
                  }
                 ]
                }
@@ -1871,7 +1871,7 @@
                  },
                  {
                   "type": "apoli:execute_command",
-                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.6 1.5"
+                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.42 1.12"
                  }
                 ]
                }
@@ -1918,7 +1918,7 @@
                  },
                  {
                   "type": "apoli:execute_command",
-                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.6 1.5"
+                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.42 1.12"
                  }
                 ]
                }
@@ -1965,7 +1965,7 @@
                  },
                  {
                   "type": "apoli:execute_command",
-                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.6 1.5"
+                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.42 1.12"
                  }
                 ]
                }
@@ -2012,7 +2012,7 @@
                  },
                  {
                   "type": "apoli:execute_command",
-                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.6 1.5"
+                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.42 1.12"
                  }
                 ]
                }
@@ -2059,7 +2059,7 @@
                  },
                  {
                   "type": "apoli:execute_command",
-                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.6 1.5"
+                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.42 1.12"
                  }
                 ]
                }
@@ -2106,7 +2106,7 @@
                  },
                  {
                   "type": "apoli:execute_command",
-                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.6 1.5"
+                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.42 1.12"
                  }
                 ]
                }
@@ -2153,7 +2153,7 @@
                  },
                  {
                   "type": "apoli:execute_command",
-                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.6 1.5"
+                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.42 1.12"
                  }
                 ]
                }
@@ -2200,7 +2200,7 @@
                  },
                  {
                   "type": "apoli:execute_command",
-                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.6 1.5"
+                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.42 1.12"
                  }
                 ]
                }
@@ -2247,7 +2247,7 @@
                  },
                  {
                   "type": "apoli:execute_command",
-                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.6 1.5"
+                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.42 1.12"
                  }
                 ]
                }
@@ -2294,7 +2294,7 @@
                  },
                  {
                   "type": "apoli:execute_command",
-                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.6 1.5"
+                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.42 1.12"
                  }
                 ]
                }
@@ -2341,7 +2341,7 @@
                  },
                  {
                   "type": "apoli:execute_command",
-                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.6 1.5"
+                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.42 1.12"
                  }
                 ]
                }
@@ -2388,7 +2388,7 @@
                  },
                  {
                   "type": "apoli:execute_command",
-                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.6 1.5"
+                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.42 1.12"
                  }
                 ]
                }
@@ -2435,7 +2435,7 @@
                  },
                  {
                   "type": "apoli:execute_command",
-                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.6 1.5"
+                  "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.42 1.12"
                  }
                 ]
                }
@@ -6156,11 +6156,11 @@
               },
               {
                "type": "apoli:execute_command",
-               "command": "playsound stlboy:cosmic.select player @a ~ ~ ~ 0.9 2.0"
+               "command": "playsound stlboy:cosmic.select player @a ~ ~ ~ 0.63 1.25"
               },
               {
                "type": "apoli:execute_command",
-               "command": "playsound minecraft:entity.breeze.wind_burst player @a ~ ~ ~ 0.8 1.4"
+               "command": "playsound minecraft:entity.breeze.wind_burst player @a ~ ~ ~ 0.6 1.4"
               },
               {
                "type": "apoli:execute_command",
@@ -9542,7 +9542,7 @@
               },
               {
                "type": "apoli:execute_command",
-               "command": "playsound minecraft:entity.breeze.wind_burst player @a ~ ~ ~ 0.7 1.0"
+               "command": "playsound minecraft:entity.breeze.wind_burst player @a ~ ~ ~ 0.52 1.0"
               }
              ]
             }
@@ -10062,11 +10062,11 @@
               "actions": [
                {
                 "type": "apoli:execute_command",
-                "command": "playsound stlboy:cosmic.charge player @a ~ ~ ~ 0.8 1.4"
+                "command": "playsound stlboy:cosmic.charge player @a ~ ~ ~ 0.56 1.1"
                },
                {
                 "type": "apoli:execute_command",
-                "command": "playsound stlboy:cosmic.on player @a ~ ~ ~ 0.6 1.8"
+                "command": "playsound stlboy:cosmic.on player @a ~ ~ ~ 0.42 1.2"
                }
               ]
              },
@@ -10616,7 +10616,7 @@
       "actions": [
        {
         "type": "apoli:execute_command",
-        "command": "playsound stlboy:cosmic.lock player @s ~ ~ ~ 0.8 1.2"
+        "command": "playsound stlboy:cosmic.lock player @s ~ ~ ~ 0.56 1.05"
        },
        {
         "type": "apoli:execute_command",
@@ -11194,7 +11194,7 @@
            "type": "apoli:target_action",
            "action": {
             "type": "apoli:execute_command",
-            "command": "playsound minecraft:block.anvil.land player @a ~ ~ ~ 0.6 0.6"
+            "command": "playsound minecraft:block.anvil.land player @a ~ ~ ~ 0.45 0.6"
            }
           },
           {
@@ -11319,7 +11319,7 @@
         "type": "apoli:target_action",
         "action": {
          "type": "apoli:execute_command",
-         "command": "playsound minecraft:entity.player.big_fall player @a ~ ~ ~ 0.8 0.8"
+         "command": "playsound minecraft:entity.player.big_fall player @a ~ ~ ~ 0.6 0.8"
         }
        },
        {

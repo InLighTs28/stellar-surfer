@@ -355,7 +355,7 @@
      },
      {
       "type": "apoli:execute_command",
-      "command": "playsound stlboy:cosmic.off player @s ~ ~ ~ 0.4 1.6"
+      "command": "playsound stlboy:cosmic.off player @s ~ ~ ~ 0.28 1.15"
      }
     ]
    },
@@ -374,7 +374,7 @@
      },
      {
       "type": "apoli:execute_command",
-      "command": "playsound stlboy:cosmic.on player @s ~ ~ ~ 0.4 1.8"
+      "command": "playsound stlboy:cosmic.on player @s ~ ~ ~ 0.28 1.2"
      }
     ]
    }
@@ -467,7 +467,7 @@
     },
     {
      "type": "apoli:execute_command",
-     "command": "playsound stlboy:cosmic.deny player @s ~ ~ ~ 0.5 1.6"
+     "command": "playsound stlboy:cosmic.deny player @s ~ ~ ~ 0.35 1.15"
     }
    ]
   }
@@ -493,7 +493,7 @@
     },
     {
      "type": "apoli:execute_command",
-     "command": "playsound stlboy:cosmic.deny player @s ~ ~ ~ 0.5 1.6"
+     "command": "playsound stlboy:cosmic.deny player @s ~ ~ ~ 0.35 1.15"
     }
    ]
   }

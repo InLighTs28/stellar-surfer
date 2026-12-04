@@ -3,4 +3,4 @@ function stlboy:trial/consequence
 function stlboy:trial/attempt
 function stlboy:trial/clean
 title @s title {"translate":"stlboy.trial.fail","fallback":"The memory slips away","color":"dark_red"}
-playsound stlboy:cosmic.off player @s ~ ~ ~ 0.8 0.7
+playsound stlboy:cosmic.off player @s ~ ~ ~ 0.56 0.7

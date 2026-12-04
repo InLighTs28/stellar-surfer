@@ -2,4 +2,4 @@
 $execute if entity @s[tag=stlboy_t_$(id)] run return 0
 $tag @s add stlboy_t_$(id)
 $advancement grant @s only stlboy:chronicle/$(id)
-playsound stlboy:cosmic.triumph player @s ~ ~ ~ 0.8 1.2
+playsound stlboy:cosmic.triumph player @s ~ ~ ~ 0.56 1.05

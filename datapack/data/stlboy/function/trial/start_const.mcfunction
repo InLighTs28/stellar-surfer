@@ -5,7 +5,7 @@ title @s times 10 70 25
 title @s subtitle {"text":"Five starbound echoes. Only a Constellation can break them.","color":"gray"}
 title @s title {"text":"Trial III — Constellations","color":"yellow"}
 tellraw @s ["",{"text":"Aster  ","color":"gold"},{"text":"“They cannot be struck like mortals. Trace four stars on each — and let the pattern finish them.”","italic":true,"color":"gray"}]
-playsound stlboy:cosmic.awaken player @s ~ ~ ~ 0.6 1.6
+playsound stlboy:cosmic.awaken player @s ~ ~ ~ 0.42 1.15
 bossbar set stlboy:trial name {"text":"Constellations — 5 echoes","color":"yellow"}
 bossbar set stlboy:trial color yellow
 bossbar set stlboy:trial style progress

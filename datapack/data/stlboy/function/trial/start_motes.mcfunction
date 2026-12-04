@@ -5,7 +5,7 @@ title @s times 10 70 25
 title @s subtitle {"text":"Twenty-six motes of stardust drift loose. Gather twenty-two.","color":"gray"}
 title @s title {"text":"Trial IV — The Hunger","color":"light_purple"}
 tellraw @s ["",{"text":"Aster  ","color":"gold"},{"text":"“Everything I lost is still out there. Pull it home — the way you pull everything.”","italic":true,"color":"gray"}]
-playsound stlboy:cosmic.awaken player @s ~ ~ ~ 0.6 1.6
+playsound stlboy:cosmic.awaken player @s ~ ~ ~ 0.42 1.15
 bossbar set stlboy:trial name {"text":"The Hunger — 0/22","color":"light_purple"}
 bossbar set stlboy:trial color purple
 bossbar set stlboy:trial style progress

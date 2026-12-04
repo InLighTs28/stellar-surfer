@@ -307,13 +307,21 @@
   }
  },
  "immune_fire": {
-  "type": "apoli:fire_immunity"
+  "type": "apoli:fire_immunity",
+  "condition": {
+   "type": "apoli:has_command_tag",
+   "command_tag": "stlboy_m_meteor"
+  }
  },
  "immune_fire_dmg": {
   "type": "apoli:invulnerability",
   "damage_condition": {
    "type": "apoli:in_tag",
    "tag": "minecraft:is_fire"
+  },
+  "condition": {
+   "type": "apoli:has_command_tag",
+   "command_tag": "stlboy_m_meteor"
   }
  },
  "immune_frost": {
@@ -321,11 +329,19 @@
   "damage_condition": {
    "type": "apoli:in_tag",
    "tag": "minecraft:is_freezing"
+  },
+  "condition": {
+   "type": "apoli:has_command_tag",
+   "command_tag": "stlboy_m_horizon"
   }
  },
  "immune_poison": {
   "type": "apoli:effect_immunity",
-  "effect": "minecraft:poison"
+  "effect": "minecraft:poison",
+  "condition": {
+   "type": "apoli:has_command_tag",
+   "command_tag": "stlboy_m_motes"
+  }
  },
  "immune_breath": {
   "type": "apoli:water_breathing"

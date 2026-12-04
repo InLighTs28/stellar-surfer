@@ -6,4 +6,4 @@ function stlboy:orb/move
 scoreboard players set @s stlboy.dx 0
 scoreboard players set @s stlboy.dy 0
 scoreboard players set @s stlboy.dz 0
-playsound stlboy:cosmic.shard neutral @a ~ ~ ~ 0.6 0.8
+playsound stlboy:cosmic.shard neutral @a ~ ~ ~ 0.42 0.8

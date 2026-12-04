@@ -29,7 +29,7 @@
    "actions": [
     {
      "type": "apoli:execute_command",
-     "command": "playsound stlboy:cosmic.ring player @s ~ ~ ~ 0.9 1.5"
+     "command": "playsound stlboy:cosmic.ring player @s ~ ~ ~ 0.63 1.12"
     },
     {
      "type": "apoli:execute_command",

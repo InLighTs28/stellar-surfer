@@ -141,7 +141,7 @@
       "actions": [
        {
         "type": "apoli:execute_command",
-        "command": "playsound stlboy:cosmic.chime player @s ~ ~ ~ 0.8 1.8"
+        "command": "playsound stlboy:cosmic.chime player @s ~ ~ ~ 0.56 1.2"
        },
        {
         "type": "apoli:execute_command",
@@ -1030,7 +1030,7 @@
         "actions": [
          {
           "type": "apoli:execute_command",
-          "command": "playsound stlboy:cosmic.off player @a ~ ~ ~ 0.4 1.7"
+          "command": "playsound stlboy:cosmic.off player @a ~ ~ ~ 0.28 1.18"
          },
          {
           "type": "apoli:execute_command",
@@ -1064,6 +1064,10 @@
   "entity_action": {
    "type": "apoli:and",
    "actions": [
+    {
+     "type": "apoli:execute_command",
+     "command": "function stlboy:surf/land"
+    },
     {
      "type": "apoli:change_resource",
      "resource": "stlboy:flight_armed",
@@ -1106,7 +1110,7 @@
      "actions": [
       {
        "type": "apoli:execute_command",
-       "command": "playsound stlboy:cosmic.off player @a ~ ~ ~ 0.4 1.7"
+       "command": "playsound stlboy:cosmic.off player @a ~ ~ ~ 0.28 1.18"
       },
       {
        "type": "apoli:execute_command",
@@ -1825,7 +1829,7 @@
      "actions": [
       {
        "type": "apoli:execute_command",
-       "command": "playsound stlboy:cosmic.off player @a ~ ~ ~ 0.4 1.7"
+       "command": "playsound stlboy:cosmic.off player @a ~ ~ ~ 0.28 1.18"
       },
       {
        "type": "apoli:execute_command",
@@ -1907,11 +1911,11 @@
         "actions": [
          {
           "type": "apoli:execute_command",
-          "command": "playsound stlboy:cosmic.select player @a ~ ~ ~ 1.0 0.9"
+          "command": "playsound stlboy:cosmic.select player @a ~ ~ ~ 0.7 0.9"
          },
          {
           "type": "apoli:execute_command",
-          "command": "playsound stlboy:cosmic.on player @a ~ ~ ~ 0.8 2.0"
+          "command": "playsound stlboy:cosmic.on player @a ~ ~ ~ 0.42 1.0"
          },
          {
           "type": "apoli:execute_command",
@@ -2218,11 +2222,11 @@
         "actions": [
          {
           "type": "apoli:execute_command",
-          "command": "playsound stlboy:cosmic.select player @a ~ ~ ~ 0.6 1.8"
+          "command": "playsound stlboy:cosmic.select player @a ~ ~ ~ 0.42 1.2"
          },
          {
           "type": "apoli:execute_command",
-          "command": "playsound minecraft:entity.allay.ambient_with_item player @a ~ ~ ~ 0.5 1.4"
+          "command": "playsound minecraft:entity.allay.ambient_with_item player @a ~ ~ ~ 0.38 1.4"
          },
          {
           "type": "apoli:execute_command",
@@ -2247,7 +2251,7 @@
          },
          {
           "type": "apoli:execute_command",
-          "command": "playsound minecraft:entity.breeze.jump player @a ~ ~ ~ 0.6 1.6"
+          "command": "playsound minecraft:entity.breeze.jump player @a ~ ~ ~ 0.45 1.6"
          }
         ]
        }
@@ -2329,15 +2333,15 @@
              "actions": [
               {
                "type": "apoli:execute_command",
-               "command": "playsound minecraft:block.amethyst_cluster.break player @a ~ ~ ~ 0.8 1.8"
+               "command": "playsound minecraft:block.amethyst_cluster.break player @a ~ ~ ~ 0.6 1.8"
               },
               {
                "type": "apoli:execute_command",
-               "command": "playsound stlboy:cosmic.charge player @a ~ ~ ~ 0.5 2.0"
+               "command": "playsound stlboy:cosmic.charge player @a ~ ~ ~ 0.35 1.25"
               },
               {
                "type": "apoli:execute_command",
-               "command": "playsound minecraft:item.trident.return player @a ~ ~ ~ 0.6 1.8"
+               "command": "playsound minecraft:item.trident.return player @a ~ ~ ~ 0.45 1.8"
               },
               {
                "type": "apoli:execute_command",
@@ -2375,15 +2379,15 @@
              "actions": [
               {
                "type": "apoli:execute_command",
-               "command": "playsound minecraft:block.amethyst_cluster.break player @a ~ ~ ~ 0.8 1.6"
+               "command": "playsound minecraft:block.amethyst_cluster.break player @a ~ ~ ~ 0.6 1.6"
               },
               {
                "type": "apoli:execute_command",
-               "command": "playsound stlboy:cosmic.charge player @a ~ ~ ~ 0.5 1.9000000000000001"
+               "command": "playsound stlboy:cosmic.charge player @a ~ ~ ~ 0.35 1.23"
               },
               {
                "type": "apoli:execute_command",
-               "command": "playsound minecraft:item.trident.return player @a ~ ~ ~ 0.6 1.8"
+               "command": "playsound minecraft:item.trident.return player @a ~ ~ ~ 0.45 1.8"
               },
               {
                "type": "apoli:execute_command",
@@ -2421,15 +2425,15 @@
              "actions": [
               {
                "type": "apoli:execute_command",
-               "command": "playsound minecraft:block.amethyst_cluster.break player @a ~ ~ ~ 0.8 1.4"
+               "command": "playsound minecraft:block.amethyst_cluster.break player @a ~ ~ ~ 0.6 1.4"
               },
               {
                "type": "apoli:execute_command",
-               "command": "playsound stlboy:cosmic.charge player @a ~ ~ ~ 0.5 1.7"
+               "command": "playsound stlboy:cosmic.charge player @a ~ ~ ~ 0.35 1.18"
               },
               {
                "type": "apoli:execute_command",
-               "command": "playsound minecraft:item.trident.return player @a ~ ~ ~ 0.6 1.8"
+               "command": "playsound minecraft:item.trident.return player @a ~ ~ ~ 0.45 1.8"
               },
               {
                "type": "apoli:execute_command",
@@ -2467,15 +2471,15 @@
              "actions": [
               {
                "type": "apoli:execute_command",
-               "command": "playsound minecraft:block.amethyst_cluster.break player @a ~ ~ ~ 0.8 1.2"
+               "command": "playsound minecraft:block.amethyst_cluster.break player @a ~ ~ ~ 0.6 1.2"
               },
               {
                "type": "apoli:execute_command",
-               "command": "playsound stlboy:cosmic.charge player @a ~ ~ ~ 0.5 1.5"
+               "command": "playsound stlboy:cosmic.charge player @a ~ ~ ~ 0.35 1.12"
               },
               {
                "type": "apoli:execute_command",
-               "command": "playsound minecraft:item.trident.return player @a ~ ~ ~ 0.6 1.8"
+               "command": "playsound minecraft:item.trident.return player @a ~ ~ ~ 0.45 1.8"
               },
               {
                "type": "apoli:execute_command",
@@ -2814,11 +2818,11 @@
    "actions": [
     {
      "type": "apoli:execute_command",
-     "command": "playsound stlboy:cosmic.resonate player @a ~ ~ ~ 0.35 0.9"
+     "command": "playsound stlboy:cosmic.resonate player @a ~ ~ ~ 0.24 0.9"
     },
     {
      "type": "apoli:execute_command",
-     "command": "playsound minecraft:block.conduit.ambient.short player @s ~ ~ ~ 0.2 1.6"
+     "command": "playsound minecraft:block.conduit.ambient.short player @s ~ ~ ~ 0.15 1.6"
     }
    ]
   }
@@ -2854,11 +2858,11 @@
    "actions": [
     {
      "type": "apoli:execute_command",
-     "command": "playsound stlboy:cosmic.resonate player @a ~ ~ ~ 0.45 1.2"
+     "command": "playsound stlboy:cosmic.resonate player @a ~ ~ ~ 0.32 1.05"
     },
     {
      "type": "apoli:execute_command",
-     "command": "playsound stlboy:cosmic.hum player @s ~ ~ ~ 0.2 1.9"
+     "command": "playsound stlboy:cosmic.hum player @s ~ ~ ~ 0.14 1.23"
     }
    ]
   }
@@ -2888,11 +2892,11 @@
    "actions": [
     {
      "type": "apoli:execute_command",
-     "command": "playsound stlboy:cosmic.resonate player @a ~ ~ ~ 0.6 1.6"
+     "command": "playsound stlboy:cosmic.resonate player @a ~ ~ ~ 0.42 1.15"
     },
     {
      "type": "apoli:execute_command",
-     "command": "playsound stlboy:cosmic.hum player @s ~ ~ ~ 0.15 1.8"
+     "command": "playsound stlboy:cosmic.hum player @s ~ ~ ~ 0.1 1.2"
     }
    ]
   }
@@ -3389,6 +3393,41 @@
      "inverted": true
     }
    ]
+  }
+ },
+ "bump": {
+  "type": "apoli:action_over_time",
+  "interval": 1,
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:resource",
+     "resource": "stlboy:flight_armed",
+     "comparison": "==",
+     "compare_to": 1
+    },
+    {
+     "type": "apoli:resource",
+     "resource": "stlboy:flight_level",
+     "comparison": ">",
+     "compare_to": 0
+    },
+    {
+     "type": "apoli:resource",
+     "resource": "stlboy:stellar_breath_idle",
+     "comparison": ">=",
+     "compare_to": 4
+    },
+    {
+     "type": "apoli:on_block",
+     "inverted": true
+    }
+   ]
+  },
+  "entity_action": {
+   "type": "apoli:execute_command",
+   "command": "function stlboy:surf/bump"
   }
  }
 }

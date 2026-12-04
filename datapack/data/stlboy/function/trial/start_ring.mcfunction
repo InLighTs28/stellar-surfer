@@ -5,7 +5,7 @@ title @s times 10 70 25
 title @s subtitle {"text":"Thread the old orbit of Aster before it fades.","color":"gray"}
 title @s title {"text":"Trial I — The Ring Run","color":"aqua"}
 tellraw @s ["",{"text":"Aster  ","color":"gold"},{"text":"“Run through my old orbit. Ten rings. Do not let them go dark.”","italic":true,"color":"gray"}]
-playsound stlboy:cosmic.awaken player @s ~ ~ ~ 0.6 1.6
+playsound stlboy:cosmic.awaken player @s ~ ~ ~ 0.42 1.15
 bossbar set stlboy:trial name {"text":"Ring Run — 0/10","color":"aqua"}
 bossbar set stlboy:trial color blue
 bossbar set stlboy:trial style progress

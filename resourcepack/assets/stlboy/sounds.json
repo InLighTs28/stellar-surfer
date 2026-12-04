@@ -17,6 +17,15 @@
    }
   ]
  },
+ "cosmic.buildup": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "stlboy:cosmic/buildup",
+    "stream": false
+   }
+  ]
+ },
  "cosmic.charge": {
   "replace": true,
   "sounds": [
@@ -220,6 +229,15 @@
   "sounds": [
    {
     "name": "stlboy:cosmic/wh_deny",
+    "stream": false
+   }
+  ]
+ },
+ "cosmic.wh_impact": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "stlboy:cosmic/wh_impact",
     "stream": false
    }
   ]

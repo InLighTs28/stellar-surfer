@@ -606,11 +606,11 @@
      },
      {
       "type": "apoli:execute_command",
-      "command": "playsound stlboy:cosmic.whoosh player @a ~ ~ ~ 0.6 1.5"
+      "command": "playsound stlboy:cosmic.whoosh player @a ~ ~ ~ 0.42 1.12"
      },
      {
       "type": "apoli:execute_command",
-      "command": "playsound minecraft:block.amethyst_cluster.hit player @a ~ ~ ~ 0.5 1.6"
+      "command": "playsound minecraft:block.amethyst_cluster.hit player @a ~ ~ ~ 0.38 1.6"
      },
      {
       "type": "apoli:execute_command",
@@ -965,11 +965,11 @@
      },
      {
       "type": "apoli:execute_command",
-      "command": "playsound stlboy:cosmic.whoosh player @a ~ ~ ~ 0.6 1.5"
+      "command": "playsound stlboy:cosmic.whoosh player @a ~ ~ ~ 0.42 1.12"
      },
      {
       "type": "apoli:execute_command",
-      "command": "playsound minecraft:block.amethyst_cluster.hit player @a ~ ~ ~ 0.5 1.6"
+      "command": "playsound minecraft:block.amethyst_cluster.hit player @a ~ ~ ~ 0.38 1.6"
      },
      {
       "type": "apoli:execute_command",
@@ -1401,11 +1401,11 @@
      },
      {
       "type": "apoli:execute_command",
-      "command": "playsound stlboy:cosmic.whoosh player @a ~ ~ ~ 0.6 1.5"
+      "command": "playsound stlboy:cosmic.whoosh player @a ~ ~ ~ 0.42 1.12"
      },
      {
       "type": "apoli:execute_command",
-      "command": "playsound minecraft:block.amethyst_cluster.hit player @a ~ ~ ~ 0.5 1.6"
+      "command": "playsound minecraft:block.amethyst_cluster.hit player @a ~ ~ ~ 0.38 1.6"
      }
     ]
    },
@@ -1462,11 +1462,11 @@
     },
     {
      "type": "apoli:execute_command",
-     "command": "playsound stlboy:cosmic.resonate player @a ~ ~ ~ 1.0 1.6"
+     "command": "playsound stlboy:cosmic.resonate player @a ~ ~ ~ 0.7 1.15"
     },
     {
      "type": "apoli:execute_command",
-     "command": "playsound stlboy:cosmic.select player @a ~ ~ ~ 0.7 2.0"
+     "command": "playsound stlboy:cosmic.select player @a ~ ~ ~ 0.49 1.25"
     },
     {
      "type": "apoli:execute_command",
@@ -1540,11 +1540,11 @@
      },
      {
       "type": "apoli:execute_command",
-      "command": "playsound stlboy:cosmic.charge player @a ~ ~ ~ 0.6 1.6"
+      "command": "playsound stlboy:cosmic.charge player @a ~ ~ ~ 0.42 1.15"
      },
      {
       "type": "apoli:execute_command",
-      "command": "playsound minecraft:block.conduit.activate player @a ~ ~ ~ 0.4 1.8"
+      "command": "playsound minecraft:block.conduit.activate player @a ~ ~ ~ 0.3 1.8"
      },
      {
       "type": "apoli:execute_command",
@@ -2793,11 +2793,11 @@
         "actions": [
          {
           "type": "apoli:execute_command",
-          "command": "playsound minecraft:entity.player.big_fall player @a ~ ~ ~ 1.0 0.7"
+          "command": "playsound minecraft:entity.player.big_fall player @a ~ ~ ~ 0.75 0.7"
          },
          {
           "type": "apoli:execute_command",
-          "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.7 0.6"
+          "command": "playsound stlboy:cosmic.deny player @a ~ ~ ~ 0.49 0.6"
          },
          {
           "type": "apoli:execute_command",
@@ -2818,7 +2818,7 @@
         "actions": [
          {
           "type": "apoli:execute_command",
-          "command": "playsound minecraft:block.amethyst_block.step player @a ~ ~ ~ 0.6 1.4"
+          "command": "playsound minecraft:block.amethyst_block.step player @a ~ ~ ~ 0.45 1.4"
          },
          {
           "type": "apoli:execute_command",
@@ -2899,7 +2899,7 @@
       },
       {
        "type": "apoli:execute_command",
-       "command": "playsound stlboy:cosmic.lock player @a ~ ~ ~ 0.6 1.5"
+       "command": "playsound stlboy:cosmic.lock player @a ~ ~ ~ 0.42 1.12"
       },
       {
        "type": "apoli:execute_command",
@@ -2929,7 +2929,7 @@
       },
       {
        "type": "apoli:execute_command",
-       "command": "playsound stlboy:cosmic.lock player @a ~ ~ ~ 0.6 1.5"
+       "command": "playsound stlboy:cosmic.lock player @a ~ ~ ~ 0.42 1.12"
       },
       {
        "type": "apoli:execute_command",
@@ -3037,7 +3037,7 @@
    "actions": [
     {
      "type": "apoli:execute_command",
-     "command": "playsound minecraft:block.conduit.ambient.short player @a ~ ~ ~ 0.3 1.4"
+     "command": "playsound minecraft:block.conduit.ambient.short player @a ~ ~ ~ 0.22 1.4"
     },
     {
      "type": "apoli:execute_command",
@@ -3113,7 +3113,7 @@
   },
   "entity_action": {
    "type": "apoli:execute_command",
-   "command": "playsound stlboy:cosmic.hum player @s ~ ~ ~ 0.15 2.0"
+   "command": "playsound stlboy:cosmic.hum player @s ~ ~ ~ 0.1 1.25"
   }
  },
  "dodge_ready": {
@@ -3589,11 +3589,11 @@
      },
      {
       "type": "apoli:execute_command",
-      "command": "playsound stlboy:cosmic.whoosh player @a ~ ~ ~ 0.6 1.5"
+      "command": "playsound stlboy:cosmic.whoosh player @a ~ ~ ~ 0.42 1.12"
      },
      {
       "type": "apoli:execute_command",
-      "command": "playsound minecraft:block.amethyst_cluster.hit player @a ~ ~ ~ 0.5 1.6"
+      "command": "playsound minecraft:block.amethyst_cluster.hit player @a ~ ~ ~ 0.38 1.6"
      },
      {
       "type": "apoli:execute_command",

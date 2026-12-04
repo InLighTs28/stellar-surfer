@@ -2,16 +2,27 @@
  "type": "apoli:action_on_key_press",
  "hidden": true,
  "name": "Orb Strike",
- "description": "Hit a Black Hole or a White Hole to send it flying where you strike.",
+ "description": "Hit a Black Hole, a White Hole or a Wormhole: it flies like a missile until it hits a wall.",
  "cooldown": 6,
  "key": {
   "key": "key.attack"
  },
  "condition": {
-  "type": "apoli:command",
-  "command": "execute if entity @e[tag=stlboy_orb,tag=!stlboy_dying,distance=..7]",
-  "comparison": ">=",
-  "compare_to": 1
+  "type": "apoli:or",
+  "conditions": [
+   {
+    "type": "apoli:command",
+    "command": "execute if entity @e[tag=stlboy_orb,tag=!stlboy_dying,distance=..7]",
+    "comparison": ">=",
+    "compare_to": 1
+   },
+   {
+    "type": "apoli:command",
+    "command": "execute if entity @e[type=marker,tag=stlboy_sn,distance=..7]",
+    "comparison": ">=",
+    "compare_to": 1
+   }
+  ]
  },
  "entity_action": {
   "type": "apoli:execute_command",

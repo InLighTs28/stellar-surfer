@@ -1,7 +1,7 @@
 # Une Memoire d'Aster s'eveille (en tant que le joueur)
 tag @s add stlboy_m_supernova
-playsound stlboy:cosmic.on player @s ~ ~ ~ 1 1.6
-playsound stlboy:cosmic.triumph player @s ~ ~ ~ 0.8 1.2
+playsound stlboy:cosmic.on player @s ~ ~ ~ 0.7 1.15
+playsound stlboy:cosmic.triumph player @s ~ ~ ~ 0.56 1.05
 particle apoli:custom{texture:"stlboy:textures/particle/twinkle.png",lifetime:20,lifetime_variation:5,size:0.14f,size_variation:0.042f,end_size:0.0f,color:"#F4F8FFFF",end_color:"#B07CFF00",friction:0.92f,gravity:0.0f,physics:false,emissive:true,blend:"translucent",easing:"ease_out_quad",roll:"rUni(0, 360)",roll_speed:"rNor(0, 3)"} ~ ~1 ~ 0.4 0.8 0.4 0.2 60
 particle apoli:custom{texture:"stlboy:textures/particle/wisp.png",lifetime:24,lifetime_variation:6,size:0.18f,size_variation:0.054f,end_size:0.0f,color:"#B07CFFDD",end_color:"#3A1A7A00",friction:0.92f,gravity:-0.004f,physics:false,emissive:true,blend:"translucent",easing:"ease_out_quad",roll:"rUni(0, 360)",roll_speed:"rNor(0, 3)"} ~ ~1 ~ 0.3 0.6 0.3 0.5 40
 tellraw @s ["",{"text":"\n✦ ","color":"gold"},{"translate":"stlboy.memory.awake","fallback":"A Memory awakens:","color":"gold"},{"text":" "},{"translate":"stlboy.memory.supernova.name","fallback":"Memory of the Wormhole","color":"white","bold":true},{"text":"\n  "},{"translate":"stlboy.memory.supernova.lore","fallback":"You burned once, brighter than the sky. Flame is kin now.","color":"gray","italic":true},{"text":"\n  "},{"translate":"stlboy.memory.supernova.fx","fallback":"-8% magic damage, +5% speed, Fire Resistance","color":"green"},{"text":"\n"}]

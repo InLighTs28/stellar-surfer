@@ -20,6 +20,7 @@ public final class ClientSetup {
         NeoForge.EVENT_BUS.addListener(ScreenEvent.Opening.class, ClientSetup::onScreenOpening);
         NeoForge.EVENT_BUS.addListener(RenderLevelStageEvent.class, GlowRenderer::onRenderLevel);
         NeoForge.EVENT_BUS.addListener(ScreenEvent.Render.Pre.class, OriginSkin::onRenderPre);
+        NeoForge.EVENT_BUS.addListener(net.neoforged.neoforge.client.event.RenderHandEvent.class, FloatingItems::onRenderHand);
     }
 
     private static void onScreenOpening(ScreenEvent.Opening event) {
