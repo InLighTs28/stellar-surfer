@@ -1,0 +1,41 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " G ",
+  "BSB",
+  " G "
+ ],
+ "key": {
+  "G": {
+   "item": "minecraft:gold_ingot"
+  },
+  "B": {
+   "item": "minecraft:blaze_powder"
+  },
+  "S": {
+   "item": "minecraft:sunflower"
+  }
+ },
+ "result": {
+  "id": "minecraft:echo_shard",
+  "count": 1,
+  "components": {
+   "minecraft:custom_data": {
+    "stlboy_focus": "sun"
+   },
+   "minecraft:custom_model_data": 7411,
+   "minecraft:item_name": "{\"translate\": \"item.stlboy.focus_sun\", \"fallback\": \"Sun Heart\", \"italic\": false}",
+   "minecraft:rarity": "epic",
+   "minecraft:max_stack_size": 1,
+   "minecraft:lore": [
+    "{\"translate\": \"item.stlboy.focus_sun.lore1\", \"fallback\": \"Still warm. It always will be.\", \"italic\": false, \"color\": \"gray\"}",
+    "{\"translate\": \"item.stlboy.focus_sun.lore2\", \"fallback\": \"Fire, Holy - Hazen radiance\", \"italic\": false, \"color\": \"light_purple\"}",
+    "{\"translate\": \"item.stlboy.focus_sun.lore3\", \"fallback\": \"Sun: mana flows under daylight\", \"italic\": false, \"color\": \"gold\"}",
+    "{\"translate\": \"item.stlboy.focus_sun.lore4\", \"fallback\": \"Cosmic damage +10% by day\", \"italic\": false, \"color\": \"aqua\"}",
+    "{\"translate\": \"item.stlboy.focus.offhand\", \"fallback\": \"Hold it in the off hand (Stellar Surfer)\", \"italic\": true, \"color\": \"dark_gray\"}"
+   ]
+  }
+ },
+ "group": "stlboy_focus"
+}

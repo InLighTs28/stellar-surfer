@@ -1,0 +1,873 @@
+{
+ "type": "apoli:multiple",
+ "hidden": true,
+ "nebula_eldritch": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"nebula\"}}}"
+     }
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:eldritch_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "nebula_eldritch_cls": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"nebula\"}}}"
+     }
+    },
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_nebula"
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:eldritch_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "nebula_ender": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"nebula\"}}}"
+     }
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:ender_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "nebula_ender_cls": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"nebula\"}}}"
+     }
+    },
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_nebula"
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:ender_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "nebula_cast_time": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"nebula\"}}}"
+     }
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:cast_time_reduction",
+    "operation": "addition",
+    "value": 0.04
+   }
+  ]
+ },
+ "nebula_cast_time_cls": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"nebula\"}}}"
+     }
+    },
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_nebula"
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:cast_time_reduction",
+    "operation": "addition",
+    "value": 0.04
+   }
+  ]
+ },
+ "sun_fire": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"sun\"}}}"
+     }
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:fire_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "sun_fire_cls": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"sun\"}}}"
+     }
+    },
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_sun"
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:fire_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "sun_holy": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"sun\"}}}"
+     }
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:holy_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "sun_holy_cls": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"sun\"}}}"
+     }
+    },
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_sun"
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:holy_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "neptune_ender": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"neptune\"}}}"
+     }
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:ender_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "neptune_ender_cls": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"neptune\"}}}"
+     }
+    },
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_neptune"
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:ender_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "neptune_ice": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"neptune\"}}}"
+     }
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:ice_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "neptune_ice_cls": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"neptune\"}}}"
+     }
+    },
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_neptune"
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:ice_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "aurora_lightning": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"aurora\"}}}"
+     }
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:lightning_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "aurora_lightning_cls": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"aurora\"}}}"
+     }
+    },
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_aurora"
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:lightning_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "aurora_nature": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"aurora\"}}}"
+     }
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:nature_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "aurora_nature_cls": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"aurora\"}}}"
+     }
+    },
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_aurora"
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:nature_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "aurora_holy": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"aurora\"}}}"
+     }
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:holy_spell_power",
+    "operation": "addition",
+    "value": 0.05
+   }
+  ]
+ },
+ "aurora_holy_cls": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"aurora\"}}}"
+     }
+    },
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_aurora"
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:holy_spell_power",
+    "operation": "addition",
+    "value": 0.05
+   }
+  ]
+ },
+ "betelgeuse_blood": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"betelgeuse\"}}}"
+     }
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:blood_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "betelgeuse_blood_cls": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"betelgeuse\"}}}"
+     }
+    },
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_betelgeuse"
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:blood_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "betelgeuse_evocation": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"betelgeuse\"}}}"
+     }
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:evocation_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "betelgeuse_evocation_cls": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"betelgeuse\"}}}"
+     }
+    },
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_betelgeuse"
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:evocation_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "nebula_air": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"nebula\"}}}"
+     }
+    },
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_nebula"
+    },
+    {
+     "type": "apoli:on_block",
+     "inverted": true
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:mana_regen",
+    "operation": "addition",
+    "value": 0.3
+   }
+  ]
+ },
+ "sun_day": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"sun\"}}}"
+     }
+    },
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_sun"
+    },
+    {
+     "type": "apoli:daytime"
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:mana_regen",
+    "operation": "addition",
+    "value": 0.4
+   }
+  ]
+ },
+ "neptune_cdr": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"neptune\"}}}"
+     }
+    },
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_neptune"
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:cooldown_reduction",
+    "operation": "addition",
+    "value": 0.12
+   }
+  ]
+ },
+ "aurora_surf": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"aurora\"}}}"
+     }
+    },
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_aurora"
+    },
+    {
+     "type": "apoli:resource",
+     "resource": "stlboy:flight_armed",
+     "comparison": ">=",
+     "compare_to": 1
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:mana_regen",
+    "operation": "addition",
+    "value": 0.6
+   }
+  ]
+ },
+ "betelgeuse_low": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"betelgeuse\"}}}"
+     }
+    },
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_betelgeuse"
+    },
+    {
+     "type": "apoli:relative_health",
+     "comparison": "<=",
+     "compare_to": 0.5
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "irons_spellbooks:spell_power",
+    "operation": "addition",
+    "value": 0.15
+   }
+  ]
+ }
+}

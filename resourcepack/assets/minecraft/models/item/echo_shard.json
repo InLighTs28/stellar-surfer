@@ -1,14 +1,50 @@
 {
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "minecraft:item/echo_shard"
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "minecraft:item/echo_shard"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "custom_model_data": 7201
+   },
+   "model": "stlboy:item/star_ring"
   },
-  "overrides": [
-    {
-      "predicate": {
-        "custom_model_data": 7201
-      },
-      "model": "stlboy:item/star_ring"
-    }
-  ]
+  {
+   "predicate": {
+    "custom_model_data": 7410
+   },
+   "model": "stlboy:item/focus_nebula"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7411
+   },
+   "model": "stlboy:item/focus_sun"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7412
+   },
+   "model": "stlboy:item/focus_neptune"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7413
+   },
+   "model": "stlboy:item/focus_aurora"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7414
+   },
+   "model": "stlboy:item/focus_betelgeuse"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7420
+   },
+   "model": "stlboy:item/orbit_ring"
+  }
+ ]
 }

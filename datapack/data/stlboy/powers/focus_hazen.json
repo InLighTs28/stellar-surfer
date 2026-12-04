@@ -1,0 +1,178 @@
+{
+ "type": "apoli:multiple",
+ "hidden": true,
+ "nebula_shadow": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"nebula\"}}}"
+     }
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "hazentouvelib:shadow_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "nebula_shadow_cls": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"nebula\"}}}"
+     }
+    },
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_nebula"
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "hazentouvelib:shadow_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "sun_radiance": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"sun\"}}}"
+     }
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "hazentouvelib:radiance_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "sun_radiance_cls": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"sun\"}}}"
+     }
+    },
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_sun"
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "hazentouvelib:radiance_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "neptune_cosmic": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"neptune\"}}}"
+     }
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "hazentouvelib:cosmic_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ },
+ "neptune_cosmic_cls": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:equipped_item",
+     "equipment_slot": "offhand",
+     "item_condition": {
+      "type": "apoli:nbt",
+      "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"neptune\"}}}"
+     }
+    },
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_neptune"
+    }
+   ]
+  },
+  "modifiers": [
+   {
+    "attribute": "hazentouvelib:cosmic_spell_power",
+    "operation": "addition",
+    "value": 0.075
+   }
+  ]
+ }
+}

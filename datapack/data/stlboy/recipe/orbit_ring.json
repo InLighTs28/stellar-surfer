@@ -1,0 +1,63 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "curios"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "irons_spellbooks"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " L ",
+  "G G",
+  " G "
+ ],
+ "key": {
+  "L": {
+   "item": "minecraft:lapis_lazuli"
+  },
+  "G": {
+   "item": "minecraft:gold_nugget"
+  }
+ },
+ "result": {
+  "id": "minecraft:echo_shard",
+  "count": 1,
+  "components": {
+   "minecraft:custom_data": {
+    "stlboy_orbit": 1
+   },
+   "minecraft:custom_model_data": 7420,
+   "minecraft:item_name": "{\"translate\": \"item.stlboy.orbit_ring\", \"fallback\": \"Orbit Ring\", \"italic\": false}",
+   "minecraft:rarity": "rare",
+   "minecraft:max_stack_size": 1,
+   "minecraft:lore": [
+    "{\"translate\": \"item.stlboy.orbit_ring.lore1\", \"fallback\": \"A tiny moon circles the band, forever.\", \"italic\": false, \"color\": \"gray\"}"
+   ],
+   "curios:attribute_modifiers": {
+    "modifiers": [
+     {
+      "type": "irons_spellbooks:max_mana",
+      "slot": "ring",
+      "id": "stlboy:orbit_mana",
+      "amount": 50,
+      "operation": "add_value"
+     },
+     {
+      "type": "irons_spellbooks:mana_regen",
+      "slot": "ring",
+      "id": "stlboy:orbit_regen",
+      "amount": 0.1,
+      "operation": "add_value"
+     }
+    ],
+    "show_in_tooltip": true
+   }
+  }
+ },
+ "group": "stlboy_focus"
+}
