@@ -1,0 +1,11 @@
+### Datapack 1.2.8 "Grounded Relics"
+- **Foci rework.** A Focus now wakes at **Rank 2 (Asteroid)**; its recipes are added to your recipe book at that rank.
+- Each Focus now has a **cost** as well as its bonus:
+  - **Nebula Prism**: -2 armour. Nebula: mana regen +30% while **on the ground** (was: airborne).
+  - **Sun Heart**: cosmic damage -10% at night (still +10% by day).
+  - **Neptune Lens**: -5% movement speed.
+  - **Aurora Veil**: -2 max health. Aurora: mana regen +60% and the slow heal now work while you **run on the ground** (was: while surfing).
+  - **Betelgeuse Ember**: +10% damage taken.
+- **Stellar Breath** on right click works again with a Focus in the off hand.
+- **Orbit Ring**: +25 max mana (was +50), +10% mana regen. New recipe: amethyst shard, lapis block and gold ingots. Rings crafted before keep their old stats.
+- **Class Stardust affinities** (outside the per-minute kill cap): Sun +1 per kill by day; Betelgeuse +2 per kill of a 40+ health foe; Aurora +1 per kill with another player nearby; Neptune +1 per ore mined below Y 0; Nebula +1 per amethyst cluster (no Silk Touch for both).

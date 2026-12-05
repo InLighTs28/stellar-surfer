@@ -12,16 +12,19 @@
  "type": "minecraft:crafting_shaped",
  "category": "equipment",
  "pattern": [
-  " L ",
-  "G G",
+  " A ",
+  "GLG",
   " G "
  ],
  "key": {
-  "L": {
-   "item": "minecraft:lapis_lazuli"
+  "A": {
+   "item": "minecraft:amethyst_shard"
   },
   "G": {
-   "item": "minecraft:gold_nugget"
+   "item": "minecraft:gold_ingot"
+  },
+  "L": {
+   "item": "minecraft:lapis_block"
   }
  },
  "result": {
@@ -44,7 +47,7 @@
       "type": "irons_spellbooks:max_mana",
       "slot": "ring",
       "id": "stlboy:orbit_mana",
-      "amount": 50,
+      "amount": 25,
       "operation": "add_value"
      },
      {

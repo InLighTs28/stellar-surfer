@@ -11,4 +11,9 @@ $resource change @s stlboy:stardust_gain $(n)
 $function stlboy:pack/dust {n:$(n)}
 execute if entity @s[tag=stlboy_sk_scholar] run resource change @s stlboy:stardust_gain 1
 execute if entity @s[tag=stlboy_t_motes] run resource change @s stlboy:stardust_gain 1
+# 1.2.8 affinites de classe (hors plafond, comme Scholar) : chaque classe gagne sa poussiere autrement
+execute if entity @s[tag=stlboy_cls_sun] if predicate stlboy:day run resource change @s stlboy:stardust_gain 1
+$scoreboard players set #kn stlboy.tmp $(n)
+execute if entity @s[tag=stlboy_cls_betelgeuse] if score #kn stlboy.tmp matches 4.. run resource change @s stlboy:stardust_gain 2
+execute if entity @s[tag=stlboy_cls_aurora] if entity @a[distance=0.1..16,gamemode=!spectator] run resource change @s stlboy:stardust_gain 1
 $title @s actionbar {"text":"✦ +$(n) Stardust ✦","color":"light_purple"}

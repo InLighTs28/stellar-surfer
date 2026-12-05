@@ -32,8 +32,8 @@
     "{\"translate\": \"item.stlboy.focus_neptune.lore1\", \"fallback\": \"Through it, far things come close.\", \"italic\": false, \"color\": \"gray\"}",
     "{\"translate\": \"item.stlboy.focus_neptune.lore2\", \"fallback\": \"Ender, Ice - Hazen cosmic\", \"italic\": false, \"color\": \"light_purple\"}",
     "{\"translate\": \"item.stlboy.focus_neptune.lore3\", \"fallback\": \"Neptune: shorter spell cooldowns\", \"italic\": false, \"color\": \"gold\"}",
-    "{\"translate\": \"item.stlboy.focus_neptune.lore4\", \"fallback\": \"+1 reach\", \"italic\": false, \"color\": \"aqua\"}",
-    "{\"translate\": \"item.stlboy.focus.offhand\", \"fallback\": \"Hold it in the off hand (Stellar Surfer)\", \"italic\": true, \"color\": \"dark_gray\"}"
+    "{\"translate\": \"item.stlboy.focus_neptune.lore4\", \"fallback\": \"+1 reach · -5% speed\", \"italic\": false, \"color\": \"aqua\"}",
+    "{\"translate\": \"item.stlboy.focus.offhand\", \"fallback\": \"Hold it in the off hand (Stellar Surfer, Rank 2+)\", \"italic\": true, \"color\": \"dark_gray\"}"
    ]
   }
  },
