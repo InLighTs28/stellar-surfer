@@ -9,3 +9,11 @@
 - **Stellar Breath** on right click works again with a Focus in the off hand.
 - **Orbit Ring**: +25 max mana (was +50), +10% mana regen. New recipe: amethyst shard, lapis block and gold ingots. Rings crafted before keep their old stats.
 - **Class Stardust affinities** (outside the per-minute kill cap): Sun +1 per kill by day; Betelgeuse +2 per kill of a 40+ health foe; Aurora +1 per kill with another player nearby; Neptune +1 per ore mined below Y 0; Nebula +1 per amethyst cluster (no Silk Touch for both).
+- **Needs Apoli 1.142+ / Origins 1.54+** (built and checked against Apoli 1.147.0 and Origins 1.55.0) for the features below.
+- **Aster's Journal in a window.** The journal key (J) now opens a window: rank, a live Stardust bar, the offering you need, your next step, your powers and trials (hover a trial to see its Memory). "Show in chat" still prints the old journal.
+- **Shrines ask first.** Touching a shrine opens a dialogue with the trial, its Memory and what failing costs: *Face the trial* or *Later*. Server admins can turn it off with `/gamerule stlboy:altar_dialogs false`.
+- **Real meteor showers.** On the peak nights of the real showers (Quadrantids, Lyrids, Eta Aquariids, Perseids, Orionids, Leonids, Geminids, by the server's date), shooting stars cross the night sky and every kill after dark gives +1 Stardust (outside the kill cap). `/gamerule stlboy:meteor_showers false` turns it off.
+- **Trial scars stick.** The slowness, weakness, darkness, fatigue or hunger left by a failed trial can no longer be washed away with milk.
+- **Comet Impact.** Cosmic damage on foes within 6 blocks is +15% while you move faster than 11 blocks/s, and +32% above 19 blocks/s. A surf crash into a wall no longer just stops you: you are pinned against it for 1 s, then stunned for 1.5 s (slower, weaker jumps, no surf).
+- **Teleport traces.** The Ender Pearl blink, the Wormhole and the surface rescue leave a burst of particles where you vanish.
+- **New gamerule `stlboy:sky_tier`** (-1 to 3, default -1): forces the "Harsher Sky" difficulty tier instead of detecting it from the modpack.
