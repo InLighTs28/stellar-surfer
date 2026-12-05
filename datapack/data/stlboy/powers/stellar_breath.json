@@ -128,7 +128,32 @@
             "type": "apoli:equipped_item",
             "equipment_slot": "offhand",
             "item_condition": {
-             "type": "apoli:empty"
+             "type": "apoli:or",
+             "conditions": [
+              {
+               "type": "apoli:empty"
+              },
+              {
+               "type": "apoli:nbt",
+               "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"nebula\"}}}"
+              },
+              {
+               "type": "apoli:nbt",
+               "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"sun\"}}}"
+              },
+              {
+               "type": "apoli:nbt",
+               "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"neptune\"}}}"
+              },
+              {
+               "type": "apoli:nbt",
+               "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"aurora\"}}}"
+              },
+              {
+               "type": "apoli:nbt",
+               "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"betelgeuse\"}}}"
+              }
+             ]
             }
            },
            {
@@ -818,7 +843,32 @@
           "type": "apoli:equipped_item",
           "equipment_slot": "offhand",
           "item_condition": {
-           "type": "apoli:empty"
+           "type": "apoli:or",
+           "conditions": [
+            {
+             "type": "apoli:empty"
+            },
+            {
+             "type": "apoli:nbt",
+             "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"nebula\"}}}"
+            },
+            {
+             "type": "apoli:nbt",
+             "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"sun\"}}}"
+            },
+            {
+             "type": "apoli:nbt",
+             "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"neptune\"}}}"
+            },
+            {
+             "type": "apoli:nbt",
+             "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"aurora\"}}}"
+            },
+            {
+             "type": "apoli:nbt",
+             "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"betelgeuse\"}}}"
+            }
+           ]
           }
          },
          {
@@ -987,7 +1037,32 @@
          "type": "apoli:equipped_item",
          "equipment_slot": "offhand",
          "item_condition": {
-          "type": "apoli:empty"
+          "type": "apoli:or",
+          "conditions": [
+           {
+            "type": "apoli:empty"
+           },
+           {
+            "type": "apoli:nbt",
+            "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"nebula\"}}}"
+           },
+           {
+            "type": "apoli:nbt",
+            "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"sun\"}}}"
+           },
+           {
+            "type": "apoli:nbt",
+            "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"neptune\"}}}"
+           },
+           {
+            "type": "apoli:nbt",
+            "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"aurora\"}}}"
+           },
+           {
+            "type": "apoli:nbt",
+            "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"betelgeuse\"}}}"
+           }
+          ]
          }
         },
         {
@@ -1340,7 +1415,32 @@
            "type": "apoli:equipped_item",
            "equipment_slot": "offhand",
            "item_condition": {
-            "type": "apoli:empty"
+            "type": "apoli:or",
+            "conditions": [
+             {
+              "type": "apoli:empty"
+             },
+             {
+              "type": "apoli:nbt",
+              "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"nebula\"}}}"
+             },
+             {
+              "type": "apoli:nbt",
+              "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"sun\"}}}"
+             },
+             {
+              "type": "apoli:nbt",
+              "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"neptune\"}}}"
+             },
+             {
+              "type": "apoli:nbt",
+              "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"aurora\"}}}"
+             },
+             {
+              "type": "apoli:nbt",
+              "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"betelgeuse\"}}}"
+             }
+            ]
            }
           },
           {
@@ -1450,7 +1550,32 @@
            "type": "apoli:equipped_item",
            "equipment_slot": "offhand",
            "item_condition": {
-            "type": "apoli:empty"
+            "type": "apoli:or",
+            "conditions": [
+             {
+              "type": "apoli:empty"
+             },
+             {
+              "type": "apoli:nbt",
+              "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"nebula\"}}}"
+             },
+             {
+              "type": "apoli:nbt",
+              "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"sun\"}}}"
+             },
+             {
+              "type": "apoli:nbt",
+              "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"neptune\"}}}"
+             },
+             {
+              "type": "apoli:nbt",
+              "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"aurora\"}}}"
+             },
+             {
+              "type": "apoli:nbt",
+              "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"betelgeuse\"}}}"
+             }
+            ]
            }
           },
           {
@@ -1560,7 +1685,32 @@
            "type": "apoli:equipped_item",
            "equipment_slot": "offhand",
            "item_condition": {
-            "type": "apoli:empty"
+            "type": "apoli:or",
+            "conditions": [
+             {
+              "type": "apoli:empty"
+             },
+             {
+              "type": "apoli:nbt",
+              "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"nebula\"}}}"
+             },
+             {
+              "type": "apoli:nbt",
+              "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"sun\"}}}"
+             },
+             {
+              "type": "apoli:nbt",
+              "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"neptune\"}}}"
+             },
+             {
+              "type": "apoli:nbt",
+              "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"aurora\"}}}"
+             },
+             {
+              "type": "apoli:nbt",
+              "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"betelgeuse\"}}}"
+             }
+            ]
            }
           },
           {
@@ -1854,7 +2004,32 @@
            "type": "apoli:equipped_item",
            "equipment_slot": "offhand",
            "item_condition": {
-            "type": "apoli:empty"
+            "type": "apoli:or",
+            "conditions": [
+             {
+              "type": "apoli:empty"
+             },
+             {
+              "type": "apoli:nbt",
+              "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"nebula\"}}}"
+             },
+             {
+              "type": "apoli:nbt",
+              "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"sun\"}}}"
+             },
+             {
+              "type": "apoli:nbt",
+              "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"neptune\"}}}"
+             },
+             {
+              "type": "apoli:nbt",
+              "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"aurora\"}}}"
+             },
+             {
+              "type": "apoli:nbt",
+              "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"betelgeuse\"}}}"
+             }
+            ]
            }
           },
           {

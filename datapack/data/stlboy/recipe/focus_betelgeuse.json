@@ -32,8 +32,8 @@
     "{\"translate\": \"item.stlboy.focus_betelgeuse.lore1\", \"fallback\": \"A dying giant's last coal.\", \"italic\": false, \"color\": \"gray\"}",
     "{\"translate\": \"item.stlboy.focus_betelgeuse.lore2\", \"fallback\": \"Blood, Evocation\", \"italic\": false, \"color\": \"light_purple\"}",
     "{\"translate\": \"item.stlboy.focus_betelgeuse.lore3\", \"fallback\": \"Betelgeuse: spell power +15% under half health\", \"italic\": false, \"color\": \"gold\"}",
-    "{\"translate\": \"item.stlboy.focus_betelgeuse.lore4\", \"fallback\": \"Cosmic damage +10% under half health\", \"italic\": false, \"color\": \"aqua\"}",
-    "{\"translate\": \"item.stlboy.focus.offhand\", \"fallback\": \"Hold it in the off hand (Stellar Surfer)\", \"italic\": true, \"color\": \"dark_gray\"}"
+    "{\"translate\": \"item.stlboy.focus_betelgeuse.lore4\", \"fallback\": \"Cosmic damage +10% under half health · +10% damage taken\", \"italic\": false, \"color\": \"aqua\"}",
+    "{\"translate\": \"item.stlboy.focus.offhand\", \"fallback\": \"Hold it in the off hand (Stellar Surfer, Rank 2+)\", \"italic\": true, \"color\": \"dark_gray\"}"
    ]
   }
  },

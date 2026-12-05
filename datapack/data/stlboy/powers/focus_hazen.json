@@ -17,6 +17,12 @@
       "type": "apoli:nbt",
       "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"nebula\"}}}"
      }
+    },
+    {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": ">=",
+     "compare_to": 2
     }
    ]
   },
@@ -44,6 +50,12 @@
       "type": "apoli:nbt",
       "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"nebula\"}}}"
      }
+    },
+    {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": ">=",
+     "compare_to": 2
     },
     {
      "type": "apoli:has_command_tag",
@@ -75,6 +87,12 @@
       "type": "apoli:nbt",
       "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"sun\"}}}"
      }
+    },
+    {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": ">=",
+     "compare_to": 2
     }
    ]
   },
@@ -102,6 +120,12 @@
       "type": "apoli:nbt",
       "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"sun\"}}}"
      }
+    },
+    {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": ">=",
+     "compare_to": 2
     },
     {
      "type": "apoli:has_command_tag",
@@ -133,6 +157,12 @@
       "type": "apoli:nbt",
       "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"neptune\"}}}"
      }
+    },
+    {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": ">=",
+     "compare_to": 2
     }
    ]
   },
@@ -160,6 +190,12 @@
       "type": "apoli:nbt",
       "nbt": "{components:{\"minecraft:custom_data\":{stlboy_focus:\"neptune\"}}}"
      }
+    },
+    {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": ">=",
+     "compare_to": 2
     },
     {
      "type": "apoli:has_command_tag",
