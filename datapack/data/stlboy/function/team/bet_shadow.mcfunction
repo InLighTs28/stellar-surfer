@@ -1,0 +1,3 @@
+# Ombre du geant (Betelgeuse, equipe) : les autres joueurs a 5 blocs recoivent Resistance I (en tant que le Surfer, toutes les 2 s)
+effect give @a[distance=0.01..5,gamemode=!spectator] minecraft:resistance 3 0 true
+execute at @a[distance=0.01..5,gamemode=!spectator] run particle apoli:custom{texture:"stlboy:textures/particle/bet_cinder.png",lifetime:14,lifetime_variation:4,size:0.12f,size_variation:0.04f,end_size:0.0f,color:"#FFB070FF",end_color:"#FF5A3C00",friction:0.9f,gravity:-0.01f,physics:false,emissive:true,blend:"translucent",easing:"ease_out_quad",roll:"rUni(0, 360)",roll_speed:"rNor(0, 3)"} ~ ~1 ~ 0.3 0.5 0.3 0.01 3

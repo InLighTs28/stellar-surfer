@@ -1,7 +1,7 @@
 {
  "type": "apoli:multiple",
  "skill": {
-  "parent": "stlboy:sk_ray_rain",
+  "parent": "stlboy:sk_ray_bind",
   "icon": {
    "item": "minecraft:filled_map"
   },

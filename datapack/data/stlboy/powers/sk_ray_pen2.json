@@ -1,7 +1,7 @@
 {
  "type": "apoli:multiple",
  "skill": {
-  "parent": "stlboy:sk_ray",
+  "parent": "stlboy:sk_neb_style_weave",
   "icon": {
    "item": "minecraft:amethyst_shard"
   },

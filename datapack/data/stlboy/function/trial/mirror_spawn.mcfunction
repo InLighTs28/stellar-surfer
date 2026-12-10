@@ -1,3 +1,4 @@
+# Epreuve VII (Miroir) : tire une boule de feu a 6-10 blocs du joueur, tournee vers lui
 execute store result score #a stlboy.tmp run random value 0..1
 execute store result score #x stlboy.tmp run random value 6..10
 execute if score #a stlboy.tmp matches 0 run scoreboard players operation #x stlboy.tmp *= #-1 stlboy.const

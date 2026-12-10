@@ -1,1 +1,2 @@
+# Epreuve VI (La Faim) : fait apparaitre une poussiere ramassable a ($(x), $(y), $(z)) ; macro : $(x), $(y), $(z)
 $execute at @s run summon minecraft:item ~$(x) ~$(y) ~$(z) {Tags:["stlboy_tr","stlboy_tr_mote"],NoGravity:1b,PickupDelay:0s,Item:{id:"minecraft:structure_void",count:1,components:{"minecraft:custom_model_data":7113,"minecraft:custom_data":{stlboy_mote:1b},"minecraft:custom_name":'{"text":"Stardust Mote","color":"light_purple","italic":false}'}}}

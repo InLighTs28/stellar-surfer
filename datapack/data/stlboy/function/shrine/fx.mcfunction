@@ -1,10 +1,12 @@
 # En tant que l'affichage du sanctuaire (toutes les 10 ticks)
 particle apoli:custom{texture:"stlboy:textures/particle/twinkle.png",lifetime:20,lifetime_variation:5,size:0.14f,size_variation:0.042f,end_size:0.0f,color:"#F4F8FFFF",end_color:"#B07CFF00",friction:0.92f,gravity:0.0f,physics:false,emissive:true,blend:"translucent",easing:"ease_out_quad",roll:"rUni(0, 360)",roll_speed:"rNor(0, 3)"} ~ ~8 ~ 0.12 8 0.12 0 8 force
 execute if entity @a[distance=..24] run particle apoli:custom{texture:"stlboy:textures/particle/twinkle.png",lifetime:26,lifetime_variation:6,size:0.1f,size_variation:0.03f,end_size:0.0f,color:"#C9A6FFFF",end_color:"#6A4AFF00",friction:0.92f,gravity:-0.006f,physics:false,emissive:true,blend:"translucent",easing:"ease_out_quad",roll:"rUni(0, 360)",roll_speed:"rNor(0, 3)"} ~ ~1.6 ~ 1.4 0.8 1.4 0.6 10
-execute if entity @s[tag=stlboy_shr_ring] if entity @a[tag=stlboy_t_ring] run function stlboy:shrine/ruin
-execute if entity @s[tag=stlboy_shr_meteor] if entity @a[tag=stlboy_t_meteor] run function stlboy:shrine/ruin
-execute if entity @s[tag=stlboy_shr_const] if entity @a[tag=stlboy_t_const] run function stlboy:shrine/ruin
-execute if entity @s[tag=stlboy_shr_motes] if entity @a[tag=stlboy_t_motes] run function stlboy:shrine/ruin
-execute if entity @s[tag=stlboy_shr_echo] if entity @a[tag=stlboy_t_echo] run function stlboy:shrine/ruin
-execute if entity @s[tag=stlboy_shr_mirror] if entity @a[tag=stlboy_t_mirror] run function stlboy:shrine/ruin
-execute if entity @s[tag=stlboy_shr_horizon] if entity @a[tag=stlboy_t_horizon] run function stlboy:shrine/ruin
+# 1.2.8 multi : le sanctuaire ne s'eteint que si AUCUN Surfer proche n'a encore besoin de ce souvenir
+# (avant : il s'eteignait des qu'un joueur connecte n'importe ou l'avait fini -> les nouveaux Surfers etaient bloques)
+execute if entity @s[tag=stlboy_shr_ring] if entity @a[tag=stlboy_surfer,distance=..48] unless entity @a[tag=stlboy_surfer,tag=!stlboy_t_ring,distance=..48] unless entity @a[tag=stlboy_surfer,distance=..48,scores={stlboy.tr=1..}] run function stlboy:shrine/ruin
+execute if entity @s[tag=stlboy_shr_meteor] if entity @a[tag=stlboy_surfer,distance=..48] unless entity @a[tag=stlboy_surfer,tag=!stlboy_t_meteor,distance=..48] unless entity @a[tag=stlboy_surfer,distance=..48,scores={stlboy.tr=1..}] run function stlboy:shrine/ruin
+execute if entity @s[tag=stlboy_shr_const] if entity @a[tag=stlboy_surfer,distance=..48] unless entity @a[tag=stlboy_surfer,tag=!stlboy_t_constellation,distance=..48] unless entity @a[tag=stlboy_surfer,distance=..48,scores={stlboy.tr=1..}] run function stlboy:shrine/ruin
+execute if entity @s[tag=stlboy_shr_motes] if entity @a[tag=stlboy_surfer,distance=..48] unless entity @a[tag=stlboy_surfer,tag=!stlboy_t_motes,distance=..48] unless entity @a[tag=stlboy_surfer,distance=..48,scores={stlboy.tr=1..}] run function stlboy:shrine/ruin
+execute if entity @s[tag=stlboy_shr_echo] if entity @a[tag=stlboy_surfer,distance=..48] unless entity @a[tag=stlboy_surfer,tag=!stlboy_t_echo,distance=..48] unless entity @a[tag=stlboy_surfer,distance=..48,scores={stlboy.tr=1..}] run function stlboy:shrine/ruin
+execute if entity @s[tag=stlboy_shr_mirror] if entity @a[tag=stlboy_surfer,distance=..48] unless entity @a[tag=stlboy_surfer,tag=!stlboy_t_mirror,distance=..48] unless entity @a[tag=stlboy_surfer,distance=..48,scores={stlboy.tr=1..}] run function stlboy:shrine/ruin
+execute if entity @s[tag=stlboy_shr_horizon] if entity @a[tag=stlboy_surfer,distance=..48] unless entity @a[tag=stlboy_surfer,tag=!stlboy_t_horizon,distance=..48] unless entity @a[tag=stlboy_surfer,distance=..48,scores={stlboy.tr=1..}] run function stlboy:shrine/ruin

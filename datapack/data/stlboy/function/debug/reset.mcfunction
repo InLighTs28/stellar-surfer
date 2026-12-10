@@ -96,3 +96,15 @@ tag @s remove stlboy_m_supernova
 tag @s remove stlboy_m_dragon
 schedule function stlboy:debug/dust 5t
 kill @e[tag=stlboy_shrine]
+# 1.2.8 styles et noeuds d'equipe
+tag @s remove stlboy_style_photo
+tag @s remove stlboy_style_pyre
+tag @s remove stlboy_sk_pyre
+tag @s remove stlboy_style_weave
+tag @s remove stlboy_style_hunt
+tag @s remove stlboy_sk_guide
+tag @s remove stlboy_style_well
+tag @s remove stlboy_style_fount
+tag @s remove stlboy_sk_ferry
+tag @s remove stlboy_style_comet
+tag @s remove stlboy_style_halo

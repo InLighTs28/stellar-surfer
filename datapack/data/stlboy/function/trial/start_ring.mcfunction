@@ -1,3 +1,4 @@
+# Lance l'epreuve Course d'anneaux : 10 anneaux en spirale devant le joueur (en tant que le joueur, au sanctuaire)
 scoreboard players set @s stlboy.tr 1
 scoreboard players set @s stlboy.trt 0
 scoreboard players set @s stlboy.trh 0

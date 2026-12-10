@@ -20,4 +20,6 @@ scoreboard players set #pt stlboy.pack 0
 execute if score #pd stlboy.pack matches 3..5 run scoreboard players set #pt stlboy.pack 1
 execute if score #pd stlboy.pack matches 6..9 run scoreboard players set #pt stlboy.pack 2
 execute if score #pd stlboy.pack matches 10.. run scoreboard players set #pt stlboy.pack 3
+# 1.2.8 : gamerule stlboy:sky_tier (0 a 3) force le palier, -1 garde la detection
+execute if score #rt stlboy.pack matches 0.. run scoreboard players operation #pt stlboy.pack = #rt stlboy.pack
 execute unless score #pt stlboy.pack = #ptold stlboy.pack if score #pt stlboy.pack matches 1.. run tellraw @a[tag=stlboy_surfer] [{"text":"✦ ","color":"light_purple"},{"translate":"stlboy.pack.tier","fallback":"A harsher sky (difficulty tier %s): more Stardust, stronger cosmic power, more health.","color":"gray","with":[{"score":{"name":"#pt","objective":"stlboy.pack"},"color":"white"}]}]

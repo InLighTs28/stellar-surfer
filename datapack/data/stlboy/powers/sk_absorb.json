@@ -11,7 +11,7 @@
   }
  ],
  "skill": {
-  "parent": "stlboy:cls_neptune",
+  "parent": "stlboy:sk_nep_style_well",
   "icon": {
    "item": "minecraft:hopper"
   },

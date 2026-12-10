@@ -1,0 +1,3 @@
+# Halo (Aurore, style soutien) : les autres joueurs a 6 blocs recoivent Vitesse I (en tant que le Surfer, toutes les 2 s)
+effect give @a[distance=0.01..6,gamemode=!spectator] minecraft:speed 3 0 true
+execute at @a[distance=0.01..6,gamemode=!spectator] run particle apoli:custom{texture:"stlboy:textures/particle/aur_ribbon.png",lifetime:14,lifetime_variation:4,size:0.12f,size_variation:0.04f,end_size:0.0f,color:"#7DFFB0EE",end_color:"#FF6AD500",friction:0.9f,gravity:-0.01f,physics:false,emissive:true,blend:"translucent",easing:"ease_out_quad",roll:"rUni(0, 360)",roll_speed:"rNor(0, 3)"} ~ ~1 ~ 0.3 0.5 0.3 0.01 3

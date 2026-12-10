@@ -1,3 +1,4 @@
+# Lance l'epreuve La Faim : ramasser 22 poussieres sur 26 (en tant que le joueur, au sanctuaire)
 scoreboard players set @s stlboy.tr 6
 scoreboard players set @s stlboy.trt 0
 scoreboard players set @s stlboy.trh 0

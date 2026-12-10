@@ -1,7 +1,7 @@
 {
  "type": "apoli:multiple",
  "skill": {
-  "parent": "stlboy:cls_neptune",
+  "parent": "stlboy:sk_nep_style_fount",
   "icon": {
    "item": "minecraft:clock"
   },

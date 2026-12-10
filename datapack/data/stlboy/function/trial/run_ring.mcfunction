@@ -1,3 +1,4 @@
+# Tick de l'epreuve Anneaux : anime les anneaux, victoire a 10, echec apres 800 ticks
 execute as @e[type=minecraft:marker,tag=stlboy_tr_ring,distance=..200] at @s run function stlboy:trial/ring_fx
 scoreboard players set #t stlboy.tmp 800
 scoreboard players operation #t stlboy.tmp -= @s stlboy.trt

@@ -1,3 +1,4 @@
+# Construit le Sanctuaire des Etoiles filantes ici : arche, faisceau, zone cliquable, boule de feu flottante, nom
 function stlboy:shrine/arch_meteor
 function stlboy:shrine/beam
 summon minecraft:interaction ~ ~ ~ {width:1.6f,height:2.6f,response:1b,Tags:["stlboy_shrine","stlboy_shr_meteor","stlboy_shr_new"]}

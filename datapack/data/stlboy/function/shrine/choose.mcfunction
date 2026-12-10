@@ -1,10 +1,17 @@
-# Choisit la prochaine epreuve selon le Rang -> storage stlboy:shr id ; renvoie 1 si une epreuve est disponible (en tant que le Surfer)
-execute store result score #rk stlboy.tmp run resource get @s stlboy:stardust_rank
-execute unless entity @s[tag=stlboy_t_ring] if score #rk stlboy.tmp matches 1.. run return run function stlboy:shrine/set {id:"ring"}
-execute unless entity @s[tag=stlboy_t_meteor] if score #rk stlboy.tmp matches 2.. run return run function stlboy:shrine/set {id:"meteor"}
-execute unless entity @s[tag=stlboy_t_constellation] if score #rk stlboy.tmp matches 3.. run return run function stlboy:shrine/set {id:"const"}
-execute unless entity @s[tag=stlboy_t_motes] if score #rk stlboy.tmp matches 3.. if entity @s[tag=stlboy_sk_well] run return run function stlboy:shrine/set {id:"motes"}
-execute unless entity @s[tag=stlboy_t_echo] if score #rk stlboy.tmp matches 4.. run return run function stlboy:shrine/set {id:"echo"}
-execute unless entity @s[tag=stlboy_t_mirror] if score #rk stlboy.tmp matches 5.. if entity @s[tag=stlboy_sk_nova] run return run function stlboy:shrine/set {id:"mirror"}
-execute unless entity @s[tag=stlboy_t_horizon] if score #rk stlboy.tmp matches 6.. run return run function stlboy:shrine/set {id:"horizon"}
+# Choisit l'epreuve du prochain sanctuaire -> storage stlboy:shr id ; renvoie 1 si une epreuve est disponible (en tant que le Surfer)
+# 1.2.8 : ordre libre. D'abord l'epreuve visee dans le Journal (stlboy.tpref), sinon l'ordre conseille.
+execute if score @s stlboy.tpref matches 1 if function stlboy:shrine/e1 run return run function stlboy:shrine/set {id:"ring"}
+execute if score @s stlboy.tpref matches 2 if function stlboy:shrine/e2 run return run function stlboy:shrine/set {id:"meteor"}
+execute if score @s stlboy.tpref matches 5 if function stlboy:shrine/e5 run return run function stlboy:shrine/set {id:"const"}
+execute if score @s stlboy.tpref matches 6 if function stlboy:shrine/e6 run return run function stlboy:shrine/set {id:"motes"}
+execute if score @s stlboy.tpref matches 3 if function stlboy:shrine/e3 run return run function stlboy:shrine/set {id:"echo"}
+execute if score @s stlboy.tpref matches 7 if function stlboy:shrine/e7 run return run function stlboy:shrine/set {id:"mirror"}
+execute if score @s stlboy.tpref matches 4 if function stlboy:shrine/e4 run return run function stlboy:shrine/set {id:"horizon"}
+execute if function stlboy:shrine/e1 run return run function stlboy:shrine/set {id:"ring"}
+execute if function stlboy:shrine/e2 run return run function stlboy:shrine/set {id:"meteor"}
+execute if function stlboy:shrine/e5 run return run function stlboy:shrine/set {id:"const"}
+execute if function stlboy:shrine/e6 run return run function stlboy:shrine/set {id:"motes"}
+execute if function stlboy:shrine/e3 run return run function stlboy:shrine/set {id:"echo"}
+execute if function stlboy:shrine/e7 run return run function stlboy:shrine/set {id:"mirror"}
+execute if function stlboy:shrine/e4 run return run function stlboy:shrine/set {id:"horizon"}
 return 0

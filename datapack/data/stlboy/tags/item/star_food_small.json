@@ -1,33 +1,61 @@
 {
-  "replace": true,
-  "values": [
-    {
-      "id": "minecraft:glowstone_dust",
-      "required": false
-    },
-    {
-      "id": "minecraft:lapis_lazuli",
-      "required": false
-    },
-    {
-      "id": "minecraft:quartz",
-      "required": false
-    },
-    {
-      "id": "minecraft:prismarine_crystals",
-      "required": false
-    },
-    {
-      "id": "minecraft:gunpowder",
-      "required": false
-    },
-    {
-      "id": "minecraft:firework_star",
-      "required": false
-    },
-    {
-      "id": "minecraft:redstone",
-      "required": false
-    }
-  ]
+ "replace": true,
+ "values": [
+  {
+   "id": "minecraft:glowstone_dust",
+   "required": false
+  },
+  {
+   "id": "minecraft:lapis_lazuli",
+   "required": false
+  },
+  {
+   "id": "minecraft:quartz",
+   "required": false
+  },
+  {
+   "id": "minecraft:prismarine_crystals",
+   "required": false
+  },
+  {
+   "id": "minecraft:gunpowder",
+   "required": false
+  },
+  {
+   "id": "minecraft:firework_star",
+   "required": false
+  },
+  {
+   "id": "minecraft:redstone",
+   "required": false
+  },
+  {
+   "id": "astralsorcery:stardust",
+   "required": false
+  },
+  {
+   "id": "astralsorcery:aquamarine",
+   "required": false
+  },
+  {
+   "id": "astralsorcery:nocturnal_powder",
+   "required": false
+  },
+  {
+   "id": "astralsorcery:illumination_powder",
+   "required": false
+  },
+  {
+   "id": "ad_astra:ice_shard",
+   "required": false
+  },
+  {
+   "id": "stellaris:ice_shard",
+   "required": false
+  },
+  {
+   "id": "stellaris:moon_stone_dust",
+   "required": false
+  }
+ ]
 }

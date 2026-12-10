@@ -1,3 +1,4 @@
+# Lance l'epreuve Constellations : 5 echos a abattre avec une Constellation (en tant que le joueur, au sanctuaire)
 scoreboard players set @s stlboy.tr 5
 scoreboard players set @s stlboy.trt 0
 scoreboard players set @s stlboy.trh 0

@@ -1,7 +1,7 @@
 {
  "type": "apoli:multiple",
  "skill": {
-  "parent": "stlboy:sk_ray_far",
+  "parent": "stlboy:sk_neb_style_weave",
   "icon": {
    "item": "minecraft:shield"
   },

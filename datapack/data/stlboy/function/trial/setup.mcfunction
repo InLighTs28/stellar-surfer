@@ -1,3 +1,4 @@
+# Cree les scores, constantes et la barre de boss des epreuves (appelee avant toute epreuve)
 scoreboard objectives add stlboy.tr dummy
 scoreboard objectives add stlboy.trt dummy
 scoreboard objectives add stlboy.trh dummy

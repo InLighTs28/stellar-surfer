@@ -1,24 +1,55 @@
 {
- "condition": "minecraft:entity_scores",
- "entity": "this",
- "scores": {
-  "stlboy.bl": {
-   "min": {
-    "type": "minecraft:score",
-    "target": {
-     "type": "minecraft:fixed",
-     "name": "#own"
-    },
-    "score": "stlboy.tmp"
-   },
-   "max": {
-    "type": "minecraft:score",
-    "target": {
-     "type": "minecraft:fixed",
-     "name": "#own"
-    },
-    "score": "stlboy.tmp"
+ "condition": "minecraft:any_of",
+ "terms": [
+  {
+   "condition": "minecraft:entity_scores",
+   "entity": "this",
+   "scores": {
+    "stlboy.bl": {
+     "min": {
+      "type": "minecraft:score",
+      "target": {
+       "type": "minecraft:fixed",
+       "name": "#own"
+      },
+      "score": "stlboy.tmp"
+     },
+     "max": {
+      "type": "minecraft:score",
+      "target": {
+       "type": "minecraft:fixed",
+       "name": "#own"
+      },
+      "score": "stlboy.tmp"
+     }
+    }
    }
+  },
+  {
+   "condition": "minecraft:all_of",
+   "terms": [
+    {
+     "condition": "minecraft:entity_properties",
+     "entity": "this",
+     "predicate": {
+      "type": "minecraft:player"
+     }
+    },
+    {
+     "condition": "minecraft:value_check",
+     "value": {
+      "type": "minecraft:score",
+      "target": {
+       "type": "minecraft:fixed",
+       "name": "#pvp"
+      },
+      "score": "stlboy.pack"
+     },
+     "range": {
+      "max": 0
+     }
+    }
+   ]
   }
- }
+ ]
 }

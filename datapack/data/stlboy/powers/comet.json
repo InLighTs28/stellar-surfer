@@ -1,0 +1,149 @@
+{
+ "type": "apoli:multiple",
+ "hidden": true,
+ "name": {
+  "translate": "power.stlboy.comet.name",
+  "fallback": "Comet Impact"
+ },
+ "description": {
+  "translate": "power.stlboy.comet.description",
+  "fallback": "Speed hits harder. Walls hit back."
+ },
+ "fast": {
+  "type": "apoli:modify_damage_dealt",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:velocity",
+     "comparison": ">",
+     "compare_to": 0.55
+    }
+   ]
+  },
+  "damage_condition": {
+   "type": "apoli:type",
+   "damage_type": "stlboy:cosmic"
+  },
+  "bientity_condition": {
+   "type": "apoli:distance",
+   "comparison": "<=",
+   "compare_to": 6
+  },
+  "modifier": {
+   "operation": "multiply_total_multiplicative",
+   "value": 0.15
+  }
+ },
+ "faster": {
+  "type": "apoli:modify_damage_dealt",
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:velocity",
+     "comparison": ">",
+     "compare_to": 0.95
+    }
+   ]
+  },
+  "damage_condition": {
+   "type": "apoli:type",
+   "damage_type": "stlboy:cosmic"
+  },
+  "bientity_condition": {
+   "type": "apoli:distance",
+   "comparison": "<=",
+   "compare_to": 6
+  },
+  "modifier": {
+   "operation": "multiply_total_multiplicative",
+   "value": 0.15
+  },
+  "target_action": {
+   "type": "apoli:execute_command",
+   "command": "particle minecraft:crit ~ ~1 ~ 0.3 0.4 0.3 0.25 10"
+  }
+ },
+ "stun": {
+  "type": "apoli:resource",
+  "min": 0,
+  "max": 60,
+  "start_value": 0,
+  "hud_render": {
+   "should_render": false
+  }
+ },
+ "stun_tick": {
+  "type": "apoli:action_over_time",
+  "interval": 1,
+  "condition": {
+   "type": "apoli:resource",
+   "resource": "stlboy:comet_stun",
+   "comparison": ">",
+   "compare_to": 0
+  },
+  "entity_action": {
+   "type": "apoli:and",
+   "actions": [
+    {
+     "type": "apoli:change_resource",
+     "resource": "stlboy:comet_stun",
+     "change": -1,
+     "operation": "add"
+    },
+    {
+     "type": "apoli:execute_command",
+     "command": "function stlboy:surf/stun_tick"
+    }
+   ]
+  }
+ },
+ "pinned": {
+  "type": "apoli:action_over_time",
+  "interval": 1,
+  "condition": {
+   "type": "apoli:resource",
+   "resource": "stlboy:comet_stun",
+   "comparison": ">=",
+   "compare_to": 30
+  },
+  "entity_action": {
+   "type": "apoli:add_velocity",
+   "space": "world",
+   "x": 0,
+   "y": -0.15,
+   "z": 0,
+   "set": true
+  }
+ },
+ "dazed": {
+  "type": "apoli:attribute",
+  "condition": {
+   "type": "apoli:resource",
+   "resource": "stlboy:comet_stun",
+   "comparison": ">",
+   "compare_to": 0
+  },
+  "modifiers": [
+   {
+    "attribute": "minecraft:generic.movement_speed",
+    "operation": "multiply_total",
+    "value": -0.6
+   },
+   {
+    "attribute": "minecraft:generic.jump_strength",
+    "operation": "multiply_total",
+    "value": -0.6
+   }
+  ]
+ }
+}

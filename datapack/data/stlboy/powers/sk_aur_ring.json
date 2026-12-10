@@ -1,7 +1,7 @@
 {
  "type": "apoli:multiple",
  "skill": {
-  "parent": "stlboy:sk_speed3",
+  "parent": "stlboy:sk_mag_reach",
   "icon": {
    "item": "minecraft:glow_berries"
   },

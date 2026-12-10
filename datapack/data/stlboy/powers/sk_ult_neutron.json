@@ -1,7 +1,7 @@
 {
  "type": "apoli:multiple",
  "skill": {
-  "parent": "stlboy:sk_bet_last",
+  "parent": "stlboy:sk_self_ward",
   "icon": {
    "item": "minecraft:netherite_chestplate"
   },

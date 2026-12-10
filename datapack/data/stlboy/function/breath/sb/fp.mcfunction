@@ -40,5 +40,11 @@ execute if score #bp stlboy.tmp matches 0..1 if score #th stlboy.tmp matches 0 r
 execute if score #bp stlboy.tmp matches 0..1 if score #th stlboy.tmp matches 1 run data modify storage stlboy:beam wf set value "0.51"
 execute if score #bp stlboy.tmp matches 0..1 if score #th stlboy.tmp matches 2 run data modify storage stlboy:beam wf set value "0.68"
 # eclat d'impact de 1re personne : au bout du rayon, colle au curseur
+# 1.2.8 : l'eclat de 1re personne a sa propre taille (avant : celle du cube vu par les autres, jusqu'a 2,3) pour ne plus cacher la cible
+data modify storage stlboy:beam fh set value "0.55"
+execute if score #th stlboy.tmp matches 1 run data modify storage stlboy:beam fh set value "0.65"
+execute if score #th stlboy.tmp matches 2 run data modify storage stlboy:beam fh set value "0.75"
+execute if entity @e[tag=stlboy_aim,limit=1] run data modify storage stlboy:beam fh set value "0.3"
+execute if score #r stlboy.tmp matches ..14 run data modify storage stlboy:beam fh set value "0.2"
 execute store result storage stlboy:beam fhz double -0.25 run scoreboard players get #r stlboy.tmp
 function stlboy:breath/sb/fp_m with storage stlboy:beam

@@ -1,7 +1,7 @@
 {
  "type": "apoli:multiple",
  "skill": {
-  "parent": "stlboy:sk_boss_bane",
+  "parent": "stlboy:sk_nep_void",
   "icon": {
    "item": "minecraft:ender_eye"
   },

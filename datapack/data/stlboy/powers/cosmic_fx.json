@@ -73,6 +73,10 @@
         },
         {
          "type": "apoli:execute_command",
+         "command": "function stlboy:fx/depart"
+        },
+        {
+         "type": "apoli:execute_command",
          "command": "execute at @e[type=minecraft:marker,tag=stlboy_sn,limit=1,predicate=stlboy:owned] run tp @s ~ ~-0.6 ~"
         }
        ]
@@ -163,6 +167,10 @@
    "if_action": {
     "type": "apoli:and",
     "actions": [
+     {
+      "type": "apoli:execute_command",
+      "command": "function stlboy:fx/depart"
+     },
      {
       "type": "apoli:execute_command",
       "command": "execute at @s positioned over motion_blocking_no_leaves run tp @s ~ ~20 ~"
@@ -559,7 +567,11 @@
     },
     {
      "type": "apoli:execute_command",
-     "command": "function stlboy:journal/open"
+     "command": "function stlboy:journal/prep"
+    },
+    {
+     "type": "apoli:open_gui",
+     "power": "stlboy:journal"
     }
    ]
   }

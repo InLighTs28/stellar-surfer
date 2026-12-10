@@ -1,37 +1,53 @@
 {
-  "replace": true,
-  "values": [
-    {
-      "id": "minecraft:echo_shard",
-      "required": false
-    },
-    {
-      "id": "minecraft:shulker_shell",
-      "required": false
-    },
-    {
-      "id": "minecraft:experience_bottle",
-      "required": false
-    },
-    {
-      "id": "minecraft:blaze_rod",
-      "required": false
-    },
-    {
-      "id": "minecraft:diamond",
-      "required": false
-    },
-    {
-      "id": "minecraft:ominous_bottle",
-      "required": false
-    },
-    {
-      "id": "minecraft:trial_key",
-      "required": false
-    },
-    {
-      "id": "minecraft:ghast_tear",
-      "required": false
-    }
-  ]
+ "replace": true,
+ "values": [
+  {
+   "id": "minecraft:echo_shard",
+   "required": false
+  },
+  {
+   "id": "minecraft:shulker_shell",
+   "required": false
+  },
+  {
+   "id": "minecraft:experience_bottle",
+   "required": false
+  },
+  {
+   "id": "minecraft:blaze_rod",
+   "required": false
+  },
+  {
+   "id": "minecraft:diamond",
+   "required": false
+  },
+  {
+   "id": "minecraft:ominous_bottle",
+   "required": false
+  },
+  {
+   "id": "minecraft:trial_key",
+   "required": false
+  },
+  {
+   "id": "minecraft:ghast_tear",
+   "required": false
+  },
+  {
+   "id": "astralsorcery:celestial_crystal",
+   "required": false
+  },
+  {
+   "id": "astralsorcery:starmetal_ingot",
+   "required": false
+  },
+  {
+   "id": "astralsorcery:dynamism_gem_night",
+   "required": false
+  },
+  {
+   "id": "astralsorcery:dynamism_gem_sky",
+   "required": false
+  }
+ ]
 }

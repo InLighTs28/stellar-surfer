@@ -12,6 +12,13 @@ resource set @s stlboy:flight_vx 0
 resource set @s stlboy:flight_vy 0
 resource set @s stlboy:flight_vz 0
 scoreboard players set @s stlboy.bstk 0
+# 1.2.8 Impact de comete : on s'ecrase, on ne rebondit pas. Plaque contre la paroi 1 s, puis sonne 1,5 s (lent, sans surf)
+resource set @s stlboy:comet_stun 50
+playsound minecraft:block.anvil.land player @a ~ ~ ~ 0.35 0.55
+particle minecraft:explosion ~ ~1 ~ 0.2 0.2 0.2 0 1
+title @s subtitle {"translate":"stlboy.surf.stunned","fallback":"Stunned","color":"#FF7A6A"}
+title @s times 0 25 10
+title @s title {"text":""}
 execute store result score @s stlboy.bcd run time query gametime
 function stlboy:skills/surface_hurt
 playsound minecraft:entity.player.big_fall player @a ~ ~ ~ 0.8 0.8

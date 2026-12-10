@@ -10,6 +10,8 @@ execute as @e[tag=stlboy_dying,tag=stlboy_ofx_has,tag=!stlboy_ofx_dead,predicate
 # 3) pieces orphelines (orbe disparue) : effondrement
 tag @e[type=minecraft:item_display,tag=stlboy_ofx_ride,tag=!stlboy_ofx_die,predicate=stlboy:owned] add stlboy_ofx_orphan
 execute as @e[tag=stlboy_orb,tag=stlboy_ofx_has,predicate=stlboy:owned] at @s run function stlboy:ofx/follow
+# 1.2.8 : l'habillage du Trou de ver suit son marqueur (frappe = missile ; avant, le marqueur partait seul et le visuel restait)
+execute as @e[type=minecraft:marker,tag=stlboy_sn,predicate=stlboy:owned] at @s as @e[type=minecraft:item_display,tag=stlboy_ofx_sn,tag=!stlboy_ofx_die,predicate=stlboy:owned] rotated as @s run tp @s ~ ~ ~ ~ ~
 execute as @e[type=minecraft:item_display,tag=stlboy_ofx_orphan] run function stlboy:ofx/die
 execute unless entity @e[type=minecraft:marker,tag=stlboy_sn,limit=1,predicate=stlboy:owned] as @e[type=minecraft:item_display,tag=stlboy_ofx_sn,tag=!stlboy_ofx_die,predicate=stlboy:owned] run function stlboy:ofx/die
 scoreboard players remove @e[type=minecraft:item_display,tag=stlboy_ofx_die] stlboy.life 1

@@ -36,6 +36,10 @@
    "actions": [
     {
      "type": "apoli:execute_command",
+     "command": "function stlboy:fx/depart"
+    },
+    {
+     "type": "apoli:execute_command",
      "command": "execute at @e[type=minecraft:marker,tag=stlboy_sn,limit=1] run tp @s ~ ~-0.6 ~"
     },
     {

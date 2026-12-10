@@ -1,7 +1,7 @@
 {
  "type": "apoli:multiple",
  "skill": {
-  "parent": "stlboy:sk_sun_comb",
+  "parent": "stlboy:sk_sun_style_photo",
   "icon": {
    "item": "minecraft:glowstone"
   },

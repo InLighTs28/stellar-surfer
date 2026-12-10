@@ -1,3 +1,4 @@
+# Recompense du Wither : +300 de Poussiere et memoire 'wither' (declenche par l'advancement dust/boss_wither, en tant que le joueur)
 scoreboard players operation #own stlboy.tmp = @s stlboy.sid
 # Boss tue : +300 de Poussiere pour le Surfer (en tant que le joueur)
 execute if entity @s[tag=stlboy_surfer] run resource change @s stlboy:stardust_gain 300

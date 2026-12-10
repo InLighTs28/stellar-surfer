@@ -17,7 +17,9 @@ data modify storage stlboy:tmp wh.d set value "minecraft:overworld"
 data modify storage stlboy:tmp wh.d set from entity @s SpawnDimension
 # depart : le coeur t'avale ; les allies (anneau de benediction) a 10 blocs du coeur viennent avec toi
 execute store result score @s stlboy.whday run time query gametime
-execute at @e[type=minecraft:marker,tag=stlboy_sn,predicate=stlboy:owned,limit=1] as @a[predicate=stlboy:ally,distance=..10] at @s run function stlboy:orb/wh_ally
+execute at @e[type=minecraft:marker,tag=stlboy_sn,predicate=stlboy:owned,limit=1] as @a[predicate=stlboy:bound,distance=..10] at @s run function stlboy:orb/wh_ally
+# 1.2.8 Passeur (equipe) : les joueurs accroupis a 10 blocs voyagent aussi (consentement = s'accroupir)
+execute if entity @a[tag=stlboy_surfer,predicate=stlboy:owner,tag=stlboy_sk_ferry,limit=1] at @e[type=minecraft:marker,tag=stlboy_sn,predicate=stlboy:owned,limit=1] as @a[distance=..10,predicate=!stlboy:owner,predicate=!stlboy:bound,predicate=stlboy:sneaking,gamemode=!spectator] at @s run function stlboy:team/ferry
 function stlboy:orb/wh_home_out
 function stlboy:orb/wh_home_m with storage stlboy:tmp wh
 # arrivee : tu jaillis d'un tourbillon d'etoiles

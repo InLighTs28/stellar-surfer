@@ -1,7 +1,7 @@
 {
  "type": "apoli:multiple",
  "skill": {
-  "parent": "stlboy:sk_ray_far",
+  "parent": "stlboy:sk_ray_deadeye",
   "order": 10,
   "icon": {
    "item": "minecraft:firework_star"

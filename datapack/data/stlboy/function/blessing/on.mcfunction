@@ -1,3 +1,4 @@
+# Debut de la Benediction stellaire : ce joueur est epargne par les degats cosmiques de son Surfer (en tant que le joueur)
 tag @s add stlboy_blessed
 title @s actionbar {"translate":"stlboy.blessing.on","fallback":"✦ Star Blessing ✦ its Surfer's light spares you","color":"aqua"}
 playsound stlboy:cosmic.ring player @a ~ ~ ~ 0.56 1.15

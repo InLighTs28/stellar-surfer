@@ -1,7 +1,7 @@
 {
  "type": "apoli:multiple",
  "skill": {
-  "parent": "stlboy:sk_self_vit2",
+  "parent": "stlboy:sk_self_hunter",
   "icon": {
    "item": "minecraft:cactus"
   },

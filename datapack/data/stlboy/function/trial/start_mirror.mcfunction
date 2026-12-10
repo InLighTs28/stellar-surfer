@@ -1,3 +1,4 @@
+# Lance l'epreuve Miroir : renvoyer 10 boules de feu, 2 coups = echec (en tant que le joueur, au sanctuaire)
 scoreboard players set @s stlboy.tr 7
 scoreboard players set @s stlboy.trt 0
 scoreboard players set @s stlboy.trh 0

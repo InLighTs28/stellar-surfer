@@ -11,6 +11,9 @@ execute if entity @a[tag=stlboy_surfer,predicate=stlboy:owner,tag=stlboy_sk_swif
 execute if entity @a[tag=stlboy_surfer,predicate=stlboy:owner,tag=stlboy_sk_swift,tag=!stlboy_sk_linger] if entity @s[tag=stlboy_orb_nova] run resource set @a[tag=stlboy_surfer,predicate=stlboy:owner] stlboy:graviton_nova_cd 600
 execute if entity @a[tag=stlboy_surfer,predicate=stlboy:owner,tag=stlboy_sk_swift,tag=stlboy_sk_linger] if entity @s[tag=stlboy_orb_well] run resource set @a[tag=stlboy_surfer,predicate=stlboy:owner] stlboy:graviton_well_cd 180
 execute if entity @a[tag=stlboy_surfer,predicate=stlboy:owner,tag=stlboy_sk_swift,tag=stlboy_sk_linger] if entity @s[tag=stlboy_orb_nova] run resource set @a[tag=stlboy_surfer,predicate=stlboy:owner] stlboy:graviton_nova_cd 360
+# 1.2.8 styles de Neptune : Puits -> Trou noir -25 % de recharge ; Fontaine -> Trou blanc -25 %
+execute if entity @s[tag=stlboy_orb_well] if entity @a[tag=stlboy_surfer,predicate=stlboy:owner,tag=stlboy_style_well,limit=1] as @a[tag=stlboy_surfer,predicate=stlboy:owner,limit=1] run function stlboy:orb/cd_cut {r:"graviton_well_cd"}
+execute if entity @s[tag=stlboy_orb_nova] if entity @a[tag=stlboy_surfer,predicate=stlboy:owner,tag=stlboy_style_fount,limit=1] as @a[tag=stlboy_surfer,predicate=stlboy:owner,limit=1] run function stlboy:orb/cd_cut {r:"graviton_nova_cd"}
 execute if entity @s[tag=stlboy_orb_well] run resource set @s stlboy:orb_well_dying 1
 execute if entity @s[tag=stlboy_orb_nova] run resource set @s stlboy:orb_nova_dying 1
 tag @s add stlboy_dying

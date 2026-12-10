@@ -1,0 +1,73 @@
+{
+ "type": "apoli:multiple",
+ "skill": {
+  "parent": "stlboy:cls_nebula",
+  "icon": {
+   "item": "minecraft:beacon"
+  },
+  "cost": 2,
+  "frame": "goal",
+  "condition": {
+   "type": "apoli:resource",
+   "resource": "stlboy:stardust_rank",
+   "comparison": ">=",
+   "compare_to": 5
+  },
+  "order": 5,
+  "placement": [
+   1.31,
+   -4.75
+  ]
+ },
+ "name": {
+  "translate": "power.stlboy.sk_neb_guide.name",
+  "fallback": "Guiding Stars"
+ },
+ "description": {
+  "translate": "power.stlboy.sk_neb_guide.description",
+  "fallback": "Guiding Stars"
+ },
+ "badges": [
+  {
+   "type": "origins:tooltip",
+   "sprite": "stlboy:textures/gui/badge/skill.png",
+   "text": {
+    "translate": "badge.stlboy.sk_neb_guide.0",
+    "fallback": "Guiding Stars"
+   }
+  }
+ ],
+ "mark": {
+  "type": "apoli:action_on_callback",
+  "entity_action_gained": {
+   "type": "apoli:and",
+   "actions": [
+    {
+     "type": "apoli:execute_command",
+     "command": "tag @s add stlboy_sk_guide"
+    },
+    {
+     "type": "apoli:execute_command",
+     "command": "playsound stlboy:cosmic.ring player @s ~ ~ ~ 0.63 1.12"
+    },
+    {
+     "type": "apoli:execute_command",
+     "command": "playsound stlboy:cosmic.sparkle player @s ~ ~ ~ 0.56 1.02"
+    },
+    {
+     "type": "apoli:execute_command",
+     "command": "particle apoli:custom{texture:\"stlboy:textures/particle/twinkle.png\",lifetime:20,lifetime_variation:5,size:0.14f,size_variation:0.042f,end_size:0.0f,color:\"#F4F8FFFF\",end_color:\"#B07CFF00\",friction:0.92f,gravity:0.0f,physics:false,emissive:true,blend:\"translucent\",easing:\"ease_out_quad\",roll:\"rUni(0, 360)\",roll_speed:\"rNor(0, 3)\"} ~ ~1 ~ 0.35 0.6 0.35 0.06 14"
+    }
+   ]
+  },
+  "entity_action_lost": {
+   "type": "apoli:and",
+   "actions": [
+    {
+     "type": "apoli:execute_command",
+     "command": "tag @s remove stlboy_sk_guide"
+    }
+   ]
+  }
+ }
+}

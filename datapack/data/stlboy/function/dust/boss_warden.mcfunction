@@ -1,3 +1,4 @@
+# Recompense du Warden : +250 de Poussiere (declenche par l'advancement dust/boss_warden, en tant que le joueur)
 scoreboard players operation #own stlboy.tmp = @s stlboy.sid
 # Boss tue : +250 de Poussiere pour le Surfer (en tant que le joueur)
 execute if entity @s[tag=stlboy_surfer] run resource change @s stlboy:stardust_gain 250

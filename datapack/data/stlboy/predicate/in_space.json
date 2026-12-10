@@ -1,0 +1,125 @@
+{
+ "condition": "minecraft:any_of",
+ "terms": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "ad_astra:moon"
+   }
+  },
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "ad_astra:mars"
+   }
+  },
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "ad_astra:venus"
+   }
+  },
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "ad_astra:mercury"
+   }
+  },
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "ad_astra:glacio"
+   }
+  },
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "ad_astra:earth_orbit"
+   }
+  },
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "ad_astra:moon_orbit"
+   }
+  },
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "ad_astra:mars_orbit"
+   }
+  },
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "ad_astra:venus_orbit"
+   }
+  },
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "ad_astra:mercury_orbit"
+   }
+  },
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "ad_astra:glacio_orbit"
+   }
+  },
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "stellaris:moon"
+   }
+  },
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "stellaris:mars"
+   }
+  },
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "stellaris:venus"
+   }
+  },
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "stellaris:mercury"
+   }
+  },
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "stellaris:jupiter"
+   }
+  },
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "stellaris:earth_orbit"
+   }
+  },
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "stellaris:mars_orbit"
+   }
+  },
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "stellaris:venus_orbit"
+   }
+  },
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "stellaris:mercury_orbit"
+   }
+  }
+ ]
+}

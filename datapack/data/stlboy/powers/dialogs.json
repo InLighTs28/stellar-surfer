@@ -1,0 +1,644 @@
+{
+ "type": "apoli:multiple",
+ "hidden": true,
+ "name": {
+  "translate": "power.stlboy.dialogs.name",
+  "fallback": "Shrine Dialogue"
+ },
+ "description": {
+  "translate": "power.stlboy.dialogs.description",
+  "fallback": "Shrines ask before a trial begins."
+ },
+ "altar": {
+  "type": "apoli:gui",
+  "id": "stlboy:altar",
+  "open_with_key": false,
+  "closeable": false,
+  "show_inventory": false,
+  "memory": false,
+  "width": 250,
+  "height": 124,
+  "elements": [
+   {
+    "type": "apoli:image",
+    "texture_location": "stlboy:textures/gui/journal/dialog.png",
+    "width": 250,
+    "height": 124
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "✦ ",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.dlg.title",
+      "fallback": "Aster's shrine calls you",
+      "color": "gold",
+      "bold": true
+     },
+     {
+      "text": " ✦",
+      "color": "gold"
+     }
+    ],
+    "x": 0,
+    "y": 9,
+    "anchor": "top"
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "translate": "stlboy.journal.t.ring",
+     "fallback": "The Ring Run",
+     "color": "aqua",
+     "bold": true
+    },
+    "x": 0,
+    "y": 24,
+    "anchor": "top",
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.tq",
+     "comparison": "==",
+     "compare_to": 1
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.dlg.memory",
+      "fallback": "Memory: ",
+      "color": "gray"
+     },
+     {
+      "translate": "stlboy.memory.ring.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ],
+    "x": 0,
+    "y": 38,
+    "anchor": "top",
+    "width": 226,
+    "centered": true,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.tq",
+     "comparison": "==",
+     "compare_to": 1
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.dlg.fail",
+      "fallback": "If you fail: ",
+      "color": "gray"
+     },
+     {
+      "translate": "stlboy.trial.cons.1",
+      "fallback": "",
+      "color": "#FF7A6A"
+     }
+    ],
+    "x": 0,
+    "y": 62,
+    "anchor": "top",
+    "width": 226,
+    "centered": true,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.tq",
+     "comparison": "==",
+     "compare_to": 1
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "translate": "stlboy.journal.t.meteor",
+     "fallback": "Meteor Rain",
+     "color": "aqua",
+     "bold": true
+    },
+    "x": 0,
+    "y": 24,
+    "anchor": "top",
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.tq",
+     "comparison": "==",
+     "compare_to": 2
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.dlg.memory",
+      "fallback": "Memory: ",
+      "color": "gray"
+     },
+     {
+      "translate": "stlboy.memory.meteor.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ],
+    "x": 0,
+    "y": 38,
+    "anchor": "top",
+    "width": 226,
+    "centered": true,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.tq",
+     "comparison": "==",
+     "compare_to": 2
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.dlg.fail",
+      "fallback": "If you fail: ",
+      "color": "gray"
+     },
+     {
+      "translate": "stlboy.trial.cons.2",
+      "fallback": "",
+      "color": "#FF7A6A"
+     }
+    ],
+    "x": 0,
+    "y": 62,
+    "anchor": "top",
+    "width": 226,
+    "centered": true,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.tq",
+     "comparison": "==",
+     "compare_to": 2
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "translate": "stlboy.journal.t.echo",
+     "fallback": "Echo Siege",
+     "color": "aqua",
+     "bold": true
+    },
+    "x": 0,
+    "y": 24,
+    "anchor": "top",
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.tq",
+     "comparison": "==",
+     "compare_to": 3
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.dlg.memory",
+      "fallback": "Memory: ",
+      "color": "gray"
+     },
+     {
+      "translate": "stlboy.memory.echo.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ],
+    "x": 0,
+    "y": 38,
+    "anchor": "top",
+    "width": 226,
+    "centered": true,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.tq",
+     "comparison": "==",
+     "compare_to": 3
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.dlg.fail",
+      "fallback": "If you fail: ",
+      "color": "gray"
+     },
+     {
+      "translate": "stlboy.trial.cons.3",
+      "fallback": "",
+      "color": "#FF7A6A"
+     }
+    ],
+    "x": 0,
+    "y": 62,
+    "anchor": "top",
+    "width": 226,
+    "centered": true,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.tq",
+     "comparison": "==",
+     "compare_to": 3
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "translate": "stlboy.journal.t.horizon",
+     "fallback": "Event Horizon",
+     "color": "aqua",
+     "bold": true
+    },
+    "x": 0,
+    "y": 24,
+    "anchor": "top",
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.tq",
+     "comparison": "==",
+     "compare_to": 4
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.dlg.memory",
+      "fallback": "Memory: ",
+      "color": "gray"
+     },
+     {
+      "translate": "stlboy.memory.horizon.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ],
+    "x": 0,
+    "y": 38,
+    "anchor": "top",
+    "width": 226,
+    "centered": true,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.tq",
+     "comparison": "==",
+     "compare_to": 4
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.dlg.fail",
+      "fallback": "If you fail: ",
+      "color": "gray"
+     },
+     {
+      "translate": "stlboy.trial.cons.4",
+      "fallback": "",
+      "color": "#FF7A6A"
+     }
+    ],
+    "x": 0,
+    "y": 62,
+    "anchor": "top",
+    "width": 226,
+    "centered": true,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.tq",
+     "comparison": "==",
+     "compare_to": 4
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "translate": "stlboy.journal.t.constellation",
+     "fallback": "Constellations",
+     "color": "aqua",
+     "bold": true
+    },
+    "x": 0,
+    "y": 24,
+    "anchor": "top",
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.tq",
+     "comparison": "==",
+     "compare_to": 5
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.dlg.memory",
+      "fallback": "Memory: ",
+      "color": "gray"
+     },
+     {
+      "translate": "stlboy.memory.constellation.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ],
+    "x": 0,
+    "y": 38,
+    "anchor": "top",
+    "width": 226,
+    "centered": true,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.tq",
+     "comparison": "==",
+     "compare_to": 5
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.dlg.fail",
+      "fallback": "If you fail: ",
+      "color": "gray"
+     },
+     {
+      "translate": "stlboy.trial.cons.5",
+      "fallback": "",
+      "color": "#FF7A6A"
+     }
+    ],
+    "x": 0,
+    "y": 62,
+    "anchor": "top",
+    "width": 226,
+    "centered": true,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.tq",
+     "comparison": "==",
+     "compare_to": 5
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "translate": "stlboy.journal.t.motes",
+     "fallback": "The Hunger",
+     "color": "aqua",
+     "bold": true
+    },
+    "x": 0,
+    "y": 24,
+    "anchor": "top",
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.tq",
+     "comparison": "==",
+     "compare_to": 6
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.dlg.memory",
+      "fallback": "Memory: ",
+      "color": "gray"
+     },
+     {
+      "translate": "stlboy.memory.motes.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ],
+    "x": 0,
+    "y": 38,
+    "anchor": "top",
+    "width": 226,
+    "centered": true,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.tq",
+     "comparison": "==",
+     "compare_to": 6
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.dlg.fail",
+      "fallback": "If you fail: ",
+      "color": "gray"
+     },
+     {
+      "translate": "stlboy.trial.cons.6",
+      "fallback": "",
+      "color": "#FF7A6A"
+     }
+    ],
+    "x": 0,
+    "y": 62,
+    "anchor": "top",
+    "width": 226,
+    "centered": true,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.tq",
+     "comparison": "==",
+     "compare_to": 6
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "translate": "stlboy.journal.t.mirror",
+     "fallback": "The Mirror",
+     "color": "aqua",
+     "bold": true
+    },
+    "x": 0,
+    "y": 24,
+    "anchor": "top",
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.tq",
+     "comparison": "==",
+     "compare_to": 7
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.dlg.memory",
+      "fallback": "Memory: ",
+      "color": "gray"
+     },
+     {
+      "translate": "stlboy.memory.mirror.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ],
+    "x": 0,
+    "y": 38,
+    "anchor": "top",
+    "width": 226,
+    "centered": true,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.tq",
+     "comparison": "==",
+     "compare_to": 7
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.dlg.fail",
+      "fallback": "If you fail: ",
+      "color": "gray"
+     },
+     {
+      "translate": "stlboy.trial.cons.7",
+      "fallback": "",
+      "color": "#FF7A6A"
+     }
+    ],
+    "x": 0,
+    "y": 62,
+    "anchor": "top",
+    "width": 226,
+    "centered": true,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.tq",
+     "comparison": "==",
+     "compare_to": 7
+    }
+   },
+   {
+    "type": "apoli:button",
+    "anchor": "bottom",
+    "x": -58,
+    "y": -10,
+    "width": 104,
+    "height": 18,
+    "text": {
+     "translate": "stlboy.dlg.go",
+     "fallback": "Face the trial"
+    },
+    "text_color": "#FFD27A",
+    "hover_text_color": "#FFFFFF",
+    "action_on_press": {
+     "type": "apoli:and",
+     "actions": [
+      {
+       "type": "apoli:close_gui",
+       "gui": "stlboy:altar"
+      },
+      {
+       "type": "apoli:execute_command",
+       "command": "function stlboy:dlg/go"
+      }
+     ]
+    }
+   },
+   {
+    "type": "apoli:button",
+    "anchor": "bottom",
+    "x": 58,
+    "y": -10,
+    "width": 104,
+    "height": 18,
+    "text": {
+     "translate": "stlboy.dlg.later",
+     "fallback": "Later"
+    },
+    "action_on_press": {
+     "type": "apoli:and",
+     "actions": [
+      {
+       "type": "apoli:close_gui",
+       "gui": "stlboy:altar"
+      },
+      {
+       "type": "apoli:execute_command",
+       "command": "title @s actionbar {\"translate\":\"stlboy.dlg.wait\",\"fallback\":\"✦ The shrine will wait for you ✦\",\"color\":\"gray\"}"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "opener": {
+  "type": "apoli:action_over_time",
+  "interval": 1,
+  "condition": {
+   "type": "apoli:has_command_tag",
+   "command_tag": "stlboy_dlg_altar"
+  },
+  "entity_action": {
+   "type": "apoli:and",
+   "actions": [
+    {
+     "type": "apoli:execute_command",
+     "command": "tag @s remove stlboy_dlg_altar"
+    },
+    {
+     "type": "apoli:open_gui",
+     "power": "stlboy:altar"
+    }
+   ]
+  }
+ }
+}

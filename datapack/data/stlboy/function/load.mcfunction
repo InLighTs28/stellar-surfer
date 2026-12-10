@@ -19,6 +19,7 @@ scoreboard players set #9 stlboy.const 9
 scoreboard players set #10 stlboy.const 10
 scoreboard players set #20 stlboy.const 20
 scoreboard players set #4 stlboy.const 4
+scoreboard players set #3 stlboy.const 3
 scoreboard players set #cm1 stlboy.const -1
 scoreboard players set #5 stlboy.const 5
 scoreboard players set #100 stlboy.const 100
@@ -68,6 +69,8 @@ scoreboard objectives add stlboy.deaths deathCount
 scoreboard objectives add stlboy.trr dummy
 # HUD Sigil : menu de reglages (/trigger stlboy.hud) et grains de lumiere
 scoreboard objectives add stlboy.hud trigger
+scoreboard objectives add stlboy.respec trigger
+scoreboard objectives add stlboy.rsp dummy
 kill @e[type=minecraft:item_display,tag=stlboy_mote]
 kill @e[type=minecraft:item_display,tag=stlboy_shard]
 function stlboy:ofx/init
@@ -140,5 +143,11 @@ scoreboard objectives add stlboy.bqz dummy
 scoreboard objectives add stlboy.blast dummy
 scoreboard objectives add stlboy.bstk dummy
 scoreboard objectives add stlboy.bcd dummy
+# 1.2.8 : journal en fenetre, dialogue des sanctuaires, gamerules (miroir dans stlboy.pack)
+scoreboard objectives add stlboy.jn dummy
+scoreboard objectives add stlboy.tq dummy
+scoreboard objectives add stlboy.tpref dummy
+execute unless score #rt stlboy.pack matches -1.. run scoreboard players set #rt stlboy.pack -1
+execute unless score #dlg stlboy.pack matches 0.. run scoreboard players set #dlg stlboy.pack 1
 scoreboard players set #c100 stlboy.const 100
 scoreboard players set #16 stlboy.const 16

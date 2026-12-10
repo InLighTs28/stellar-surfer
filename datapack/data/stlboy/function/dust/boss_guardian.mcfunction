@@ -1,3 +1,4 @@
+# Recompense du Gardien ancien : +150 de Poussiere (declenche par l'advancement dust/boss_guardian, en tant que le joueur)
 scoreboard players operation #own stlboy.tmp = @s stlboy.sid
 # Boss tue : +150 de Poussiere pour le Surfer (en tant que le joueur)
 execute if entity @s[tag=stlboy_surfer] run resource change @s stlboy:stardust_gain 150

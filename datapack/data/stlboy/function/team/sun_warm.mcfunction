@@ -1,0 +1,3 @@
+# Lumiere du foyer (Soleil, equipe) : les autres joueurs a 6 blocs recoivent Resistance au feu (en tant que le Surfer, toutes les 2 s)
+effect give @a[distance=0.01..6,gamemode=!spectator] minecraft:fire_resistance 3 0 true
+execute at @a[distance=0.01..6,gamemode=!spectator] run particle apoli:custom{texture:"stlboy:textures/particle/sun_ember.png",lifetime:14,lifetime_variation:4,size:0.12f,size_variation:0.04f,end_size:0.0f,color:"#FFD27AFF",end_color:"#FF6A2A00",friction:0.9f,gravity:-0.01f,physics:false,emissive:true,blend:"translucent",easing:"ease_out_quad",roll:"rUni(0, 360)",roll_speed:"rNor(0, 3)"} ~ ~1 ~ 0.3 0.5 0.3 0.01 3

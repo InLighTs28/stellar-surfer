@@ -1,3 +1,4 @@
+# Construit le Sanctuaire de la Course d'anneaux ici : arche, faisceau, zone cliquable, anneau flottant, nom
 function stlboy:shrine/arch_ring
 function stlboy:shrine/beam
 summon minecraft:interaction ~ ~ ~ {width:1.6f,height:2.6f,response:1b,Tags:["stlboy_shrine","stlboy_shr_ring","stlboy_shr_new"]}

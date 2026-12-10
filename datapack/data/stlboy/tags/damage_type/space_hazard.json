@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "ad_astra:acid_rain",
+   "required": false
+  },
+  {
+   "id": "stellaris:radiations",
+   "required": false
+  }
+ ]
+}

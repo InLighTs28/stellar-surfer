@@ -1,349 +1,387 @@
 {
- "type": "apoli:multiple",
- "name": {
-  "translate": "power.stlboy.astral_body.name",
-  "fallback": "Astral Body"
- },
- "description": {
-  "translate": "power.stlboy.astral_body.description",
-  "fallback": "A body of starlight that neither burns, freezes nor sickens, and grows stronger with each Rank."
- },
- "badges": [
-  {
-   "type": "origins:tooltip",
-   "sprite": "stlboy:textures/gui/badge/passive.png",
-   "text": {
-    "translate": "badge.stlboy.astral_body.immune",
-    "fallback": "Immune to fire, lava, freezing and poison. Breathes underwater."
-   }
+  "type": "apoli:multiple",
+  "name": {
+    "translate": "power.stlboy.astral_body.name",
+    "fallback": "Astral Body"
   },
-  {
-   "type": "origins:tooltip",
-   "sprite": "stlboy:textures/gui/badge/star.png",
-   "text": {
-    "translate": "badge.stlboy.astral_body.0",
-    "fallback": "§7Every 2 Ranks: §fspeed +2%§7. Ranks 4, 8, 10: §fmax health +2§7. Ranks 2, 6: §fcollision damage -20%§7. Ranks 6, 10: §fluck +1§7. Rank 8: §freach +0.25§7."
-   }
+  "description": {
+    "translate": "power.stlboy.astral_body.description",
+    "fallback": "A body of starlight that neither burns, freezes nor sickens, and grows stronger with each Rank."
   },
-  {
-   "type": "origins:tooltip",
-   "sprite": "stlboy:textures/gui/badge/info.png",
-   "text": {
-    "translate": "badge.stlboy.astral_body.1",
-    "fallback": ""
-   }
-  },
-  {
-   "type": "origins:tooltip",
-   "sprite": "stlboy:textures/gui/badge/star.png",
-   "text": {
-    "translate": "badge.stlboy.astral_body.2",
-    "fallback": ""
-   }
-  },
-  {
-   "type": "origins:tooltip",
-   "sprite": "stlboy:textures/gui/badge/info.png",
-   "text": {
-    "translate": "badge.stlboy.astral_body.3",
-    "fallback": ""
-   }
-  }
- ],
- "rank_2": {
-  "type": "apoli:conditioned_attribute",
-  "tick_rate": 20,
-  "condition": {
-   "type": "apoli:resource",
-   "resource": "stlboy:stardust_rank",
-   "comparison": ">=",
-   "compare_to": 2
-  },
-  "modifiers": [
-   {
-    "attribute": "minecraft:generic.movement_speed",
-    "operation": "multiply_base",
-    "value": 0.02
-   }
-  ]
- },
- "rank_4": {
-  "type": "apoli:conditioned_attribute",
-  "tick_rate": 20,
-  "condition": {
-   "type": "apoli:resource",
-   "resource": "stlboy:stardust_rank",
-   "comparison": ">=",
-   "compare_to": 4
-  },
-  "modifiers": [
-   {
-    "attribute": "minecraft:generic.max_health",
-    "operation": "addition",
-    "value": 2.0
-   },
-   {
-    "attribute": "minecraft:generic.movement_speed",
-    "operation": "multiply_base",
-    "value": 0.02
-   }
-  ]
- },
- "rank_6": {
-  "type": "apoli:conditioned_attribute",
-  "tick_rate": 20,
-  "condition": {
-   "type": "apoli:resource",
-   "resource": "stlboy:stardust_rank",
-   "comparison": ">=",
-   "compare_to": 6
-  },
-  "modifiers": [
-   {
-    "attribute": "minecraft:generic.movement_speed",
-    "operation": "multiply_base",
-    "value": 0.02
-   },
-   {
-    "attribute": "minecraft:generic.luck",
-    "operation": "addition",
-    "value": 1.0
-   }
-  ]
- },
- "rank_8": {
-  "type": "apoli:conditioned_attribute",
-  "tick_rate": 20,
-  "condition": {
-   "type": "apoli:resource",
-   "resource": "stlboy:stardust_rank",
-   "comparison": ">=",
-   "compare_to": 8
-  },
-  "modifiers": [
-   {
-    "attribute": "minecraft:generic.max_health",
-    "operation": "addition",
-    "value": 2.0
-   },
-   {
-    "attribute": "minecraft:generic.movement_speed",
-    "operation": "multiply_base",
-    "value": 0.02
-   },
-   {
-    "attribute": "minecraft:player.entity_interaction_range",
-    "operation": "addition",
-    "value": 0.25
-   }
-  ]
- },
- "rank_10": {
-  "type": "apoli:conditioned_attribute",
-  "tick_rate": 20,
-  "condition": {
-   "type": "apoli:resource",
-   "resource": "stlboy:stardust_rank",
-   "comparison": ">=",
-   "compare_to": 10
-  },
-  "modifiers": [
-   {
-    "attribute": "minecraft:generic.max_health",
-    "operation": "addition",
-    "value": 2.0
-   },
-   {
-    "attribute": "minecraft:generic.movement_speed",
-    "operation": "multiply_base",
-    "value": 0.02
-   },
-   {
-    "attribute": "minecraft:generic.luck",
-    "operation": "addition",
-    "value": 1.0
-   }
-  ]
- },
- "surface_pain": {
-  "type": "apoli:action_when_damage_taken",
-  "cooldown": 10,
-  "damage_condition": {
-   "type": "apoli:or",
-   "conditions": [
+  "badges": [
     {
-     "type": "apoli:type",
-     "damage_type": "minecraft:fall"
+      "type": "origins:tooltip",
+      "sprite": "stlboy:textures/gui/badge/passive.png",
+      "text": {
+        "translate": "badge.stlboy.astral_body.immune",
+        "fallback": "Immune to fire, lava, freezing and poison. Breathes underwater."
+      }
     },
     {
-     "type": "apoli:type",
-     "damage_type": "minecraft:fly_into_wall"
-    }
-   ]
-  },
-  "entity_action": {
-   "type": "apoli:execute_command",
-   "command": "function stlboy:skills/surface_hurt"
-  }
- },
- "collide_2": {
-  "type": "apoli:modify_damage_taken",
-  "condition": {
-   "type": "apoli:resource",
-   "resource": "stlboy:stardust_rank",
-   "comparison": ">=",
-   "compare_to": 2
-  },
-  "damage_condition": {
-   "type": "apoli:type",
-   "damage_type": "minecraft:fly_into_wall"
-  },
-  "modifier": {
-   "operation": "multiply_total_multiplicative",
-   "value": -0.2
-  }
- },
- "collide_6": {
-  "type": "apoli:modify_damage_taken",
-  "condition": {
-   "type": "apoli:resource",
-   "resource": "stlboy:stardust_rank",
-   "comparison": ">=",
-   "compare_to": 6
-  },
-  "damage_condition": {
-   "type": "apoli:type",
-   "damage_type": "minecraft:fly_into_wall"
-  },
-  "modifier": {
-   "operation": "multiply_total_multiplicative",
-   "value": -0.2
-  }
- },
- "size": {
-  "type": "apoli:attribute",
-  "modifiers": [
-   {
-    "attribute": "minecraft:generic.scale",
-    "operation": "multiply_base",
-    "value": -0.25
-   }
-  ]
- },
- "veil_low": {
-  "type": "apoli:modify_damage_taken",
-  "condition": {
-   "type": "apoli:resource",
-   "resource": "stlboy:stardust_rank",
-   "comparison": "<",
-   "compare_to": 3
-  },
-  "damage_condition": {
-   "type": "apoli:in_tag",
-   "tag": "minecraft:is_projectile"
-  },
-  "modifier": {
-   "operation": "multiply_total_multiplicative",
-   "value": -0.4
-  }
- },
- "veil_mid": {
-  "type": "apoli:modify_damage_taken",
-  "condition": {
-   "type": "apoli:and",
-   "conditions": [
-    {
-     "type": "apoli:resource",
-     "resource": "stlboy:stardust_rank",
-     "comparison": ">=",
-     "compare_to": 3
+      "type": "origins:tooltip",
+      "sprite": "stlboy:textures/gui/badge/star.png",
+      "text": {
+        "translate": "badge.stlboy.astral_body.0",
+        "fallback": "§7Every 2 Ranks: §fspeed +2%§7. Ranks 4, 8, 10: §fmax health +2§7. Ranks 2, 6: §fcollision damage -20%§7. Ranks 6, 10: §fluck +1§7. Rank 8: §freach +0.25§7."
+      }
     },
     {
-     "type": "apoli:resource",
-     "resource": "stlboy:stardust_rank",
-     "comparison": "<",
-     "compare_to": 7
+      "type": "origins:tooltip",
+      "sprite": "stlboy:textures/gui/badge/info.png",
+      "text": {
+        "translate": "badge.stlboy.astral_body.1",
+        "fallback": ""
+      }
+    },
+    {
+      "type": "origins:tooltip",
+      "sprite": "stlboy:textures/gui/badge/star.png",
+      "text": {
+        "translate": "badge.stlboy.astral_body.2",
+        "fallback": ""
+      }
+    },
+    {
+      "type": "origins:tooltip",
+      "sprite": "stlboy:textures/gui/badge/info.png",
+      "text": {
+        "translate": "badge.stlboy.astral_body.3",
+        "fallback": ""
+      }
+    },
+    {
+      "type": "origins:tooltip",
+      "sprite": "stlboy:textures/gui/badge/passive.png",
+      "text": {
+        "translate": "badge.stlboy.astral_body.thermo",
+        "fallback": "Frostiful & Scorchful: born of the void, you shrug off part of the ambient cold and heat. Memories of the Horizon and the Meteor, and the Sun and Nebula classes, raise it. Never full immunity."
+      }
+    },
+    {
+      "type": "origins:tooltip",
+      "sprite": "stlboy:textures/gui/badge/passive.png",
+      "text": {
+        "translate": "badge.stlboy.astral_body.space",
+        "fallback": "Space mods: you breathe the void (no oxygen damage), take half damage from acid rain and radiation, and every kill far from Earth gives +1 Stardust."
+      }
     }
-   ]
+  ],
+  "rank_2": {
+    "type": "apoli:conditioned_attribute",
+    "tick_rate": 20,
+    "condition": {
+      "type": "apoli:resource",
+      "resource": "stlboy:stardust_rank",
+      "comparison": ">=",
+      "compare_to": 2
+    },
+    "modifiers": [
+      {
+        "attribute": "minecraft:generic.movement_speed",
+        "operation": "multiply_base",
+        "value": 0.02
+      }
+    ]
   },
-  "damage_condition": {
-   "type": "apoli:in_tag",
-   "tag": "minecraft:is_projectile"
+  "rank_4": {
+    "type": "apoli:conditioned_attribute",
+    "tick_rate": 20,
+    "condition": {
+      "type": "apoli:resource",
+      "resource": "stlboy:stardust_rank",
+      "comparison": ">=",
+      "compare_to": 4
+    },
+    "modifiers": [
+      {
+        "attribute": "minecraft:generic.max_health",
+        "operation": "addition",
+        "value": 2.0
+      },
+      {
+        "attribute": "minecraft:generic.movement_speed",
+        "operation": "multiply_base",
+        "value": 0.02
+      }
+    ]
   },
-  "modifier": {
-   "operation": "multiply_total_multiplicative",
-   "value": -0.25
-  }
- },
- "veil_high": {
-  "type": "apoli:modify_damage_taken",
-  "condition": {
-   "type": "apoli:resource",
-   "resource": "stlboy:stardust_rank",
-   "comparison": ">=",
-   "compare_to": 7
+  "rank_6": {
+    "type": "apoli:conditioned_attribute",
+    "tick_rate": 20,
+    "condition": {
+      "type": "apoli:resource",
+      "resource": "stlboy:stardust_rank",
+      "comparison": ">=",
+      "compare_to": 6
+    },
+    "modifiers": [
+      {
+        "attribute": "minecraft:generic.movement_speed",
+        "operation": "multiply_base",
+        "value": 0.02
+      },
+      {
+        "attribute": "minecraft:generic.luck",
+        "operation": "addition",
+        "value": 1.0
+      }
+    ]
   },
-  "damage_condition": {
-   "type": "apoli:in_tag",
-   "tag": "minecraft:is_projectile"
+  "rank_8": {
+    "type": "apoli:conditioned_attribute",
+    "tick_rate": 20,
+    "condition": {
+      "type": "apoli:resource",
+      "resource": "stlboy:stardust_rank",
+      "comparison": ">=",
+      "compare_to": 8
+    },
+    "modifiers": [
+      {
+        "attribute": "minecraft:generic.max_health",
+        "operation": "addition",
+        "value": 2.0
+      },
+      {
+        "attribute": "minecraft:generic.movement_speed",
+        "operation": "multiply_base",
+        "value": 0.02
+      },
+      {
+        "attribute": "minecraft:player.entity_interaction_range",
+        "operation": "addition",
+        "value": 0.25
+      }
+    ]
   },
-  "modifier": {
-   "operation": "multiply_total_multiplicative",
-   "value": -0.15
-  }
- },
- "parry": {
-  "type": "apoli:action_over_time",
-  "interval": 1,
-  "condition": {
-   "type": "apoli:resource",
-   "resource": "stlboy:float_roll_fx",
-   "comparison": ">",
-   "compare_to": 0
+  "rank_10": {
+    "type": "apoli:conditioned_attribute",
+    "tick_rate": 20,
+    "condition": {
+      "type": "apoli:resource",
+      "resource": "stlboy:stardust_rank",
+      "comparison": ">=",
+      "compare_to": 10
+    },
+    "modifiers": [
+      {
+        "attribute": "minecraft:generic.max_health",
+        "operation": "addition",
+        "value": 2.0
+      },
+      {
+        "attribute": "minecraft:generic.movement_speed",
+        "operation": "multiply_base",
+        "value": 0.02
+      },
+      {
+        "attribute": "minecraft:generic.luck",
+        "operation": "addition",
+        "value": 1.0
+      }
+    ]
   },
-  "entity_action": {
-   "type": "apoli:execute_command",
-   "command": "function stlboy:skills/parry"
-  }
- },
- "immune_fire": {
-  "type": "apoli:fire_immunity",
-  "condition": {
-   "type": "apoli:has_command_tag",
-   "command_tag": "stlboy_m_meteor"
-  }
- },
- "immune_fire_dmg": {
-  "type": "apoli:invulnerability",
-  "damage_condition": {
-   "type": "apoli:in_tag",
-   "tag": "minecraft:is_fire"
+  "surface_pain": {
+    "type": "apoli:action_when_damage_taken",
+    "cooldown": 10,
+    "damage_condition": {
+      "type": "apoli:or",
+      "conditions": [
+        {
+          "type": "apoli:type",
+          "damage_type": "minecraft:fall"
+        },
+        {
+          "type": "apoli:type",
+          "damage_type": "minecraft:fly_into_wall"
+        }
+      ]
+    },
+    "entity_action": {
+      "type": "apoli:execute_command",
+      "command": "function stlboy:skills/surface_hurt"
+    }
   },
-  "condition": {
-   "type": "apoli:has_command_tag",
-   "command_tag": "stlboy_m_meteor"
-  }
- },
- "immune_frost": {
-  "type": "apoli:invulnerability",
-  "damage_condition": {
-   "type": "apoli:in_tag",
-   "tag": "minecraft:is_freezing"
+  "collide_2": {
+    "type": "apoli:modify_damage_taken",
+    "condition": {
+      "type": "apoli:resource",
+      "resource": "stlboy:stardust_rank",
+      "comparison": ">=",
+      "compare_to": 2
+    },
+    "damage_condition": {
+      "type": "apoli:type",
+      "damage_type": "minecraft:fly_into_wall"
+    },
+    "modifier": {
+      "operation": "multiply_total_multiplicative",
+      "value": -0.2
+    }
   },
-  "condition": {
-   "type": "apoli:has_command_tag",
-   "command_tag": "stlboy_m_horizon"
+  "collide_6": {
+    "type": "apoli:modify_damage_taken",
+    "condition": {
+      "type": "apoli:resource",
+      "resource": "stlboy:stardust_rank",
+      "comparison": ">=",
+      "compare_to": 6
+    },
+    "damage_condition": {
+      "type": "apoli:type",
+      "damage_type": "minecraft:fly_into_wall"
+    },
+    "modifier": {
+      "operation": "multiply_total_multiplicative",
+      "value": -0.2
+    }
+  },
+  "size": {
+    "type": "apoli:attribute",
+    "modifiers": [
+      {
+        "attribute": "minecraft:generic.scale",
+        "operation": "multiply_base",
+        "value": -0.25
+      }
+    ]
+  },
+  "veil_low": {
+    "type": "apoli:modify_damage_taken",
+    "condition": {
+      "type": "apoli:resource",
+      "resource": "stlboy:stardust_rank",
+      "comparison": "<",
+      "compare_to": 3
+    },
+    "damage_condition": {
+      "type": "apoli:in_tag",
+      "tag": "minecraft:is_projectile"
+    },
+    "modifier": {
+      "operation": "multiply_total_multiplicative",
+      "value": -0.4
+    }
+  },
+  "veil_mid": {
+    "type": "apoli:modify_damage_taken",
+    "condition": {
+      "type": "apoli:and",
+      "conditions": [
+        {
+          "type": "apoli:resource",
+          "resource": "stlboy:stardust_rank",
+          "comparison": ">=",
+          "compare_to": 3
+        },
+        {
+          "type": "apoli:resource",
+          "resource": "stlboy:stardust_rank",
+          "comparison": "<",
+          "compare_to": 7
+        }
+      ]
+    },
+    "damage_condition": {
+      "type": "apoli:in_tag",
+      "tag": "minecraft:is_projectile"
+    },
+    "modifier": {
+      "operation": "multiply_total_multiplicative",
+      "value": -0.25
+    }
+  },
+  "veil_high": {
+    "type": "apoli:modify_damage_taken",
+    "condition": {
+      "type": "apoli:resource",
+      "resource": "stlboy:stardust_rank",
+      "comparison": ">=",
+      "compare_to": 7
+    },
+    "damage_condition": {
+      "type": "apoli:in_tag",
+      "tag": "minecraft:is_projectile"
+    },
+    "modifier": {
+      "operation": "multiply_total_multiplicative",
+      "value": -0.15
+    }
+  },
+  "parry": {
+    "type": "apoli:action_over_time",
+    "interval": 1,
+    "condition": {
+      "type": "apoli:resource",
+      "resource": "stlboy:float_roll_fx",
+      "comparison": ">",
+      "compare_to": 0
+    },
+    "entity_action": {
+      "type": "apoli:execute_command",
+      "command": "function stlboy:skills/parry"
+    }
+  },
+  "immune_fire": {
+    "type": "apoli:fire_immunity",
+    "condition": {
+      "type": "apoli:has_command_tag",
+      "command_tag": "stlboy_m_meteor"
+    }
+  },
+  "immune_fire_dmg": {
+    "type": "apoli:invulnerability",
+    "damage_condition": {
+      "type": "apoli:in_tag",
+      "tag": "minecraft:is_fire"
+    },
+    "condition": {
+      "type": "apoli:has_command_tag",
+      "command_tag": "stlboy_m_meteor"
+    }
+  },
+  "immune_frost": {
+    "type": "apoli:invulnerability",
+    "damage_condition": {
+      "type": "apoli:in_tag",
+      "tag": "minecraft:is_freezing"
+    },
+    "condition": {
+      "type": "apoli:has_command_tag",
+      "command_tag": "stlboy_m_horizon"
+    }
+  },
+  "immune_poison": {
+    "type": "apoli:effect_immunity",
+    "effect": "minecraft:poison",
+    "condition": {
+      "type": "apoli:has_command_tag",
+      "command_tag": "stlboy_m_motes"
+    }
+  },
+  "immune_breath": {
+    "type": "apoli:water_breathing"
+  },
+  "void_breath": {
+    "type": "apoli:modify_damage_taken",
+    "damage_condition": {
+      "type": "apoli:in_tag",
+      "tag": "stlboy:void_breath"
+    },
+    "modifier": {
+      "operation": "multiply_total_multiplicative",
+      "value": -1.0
+    }
+  },
+  "space_hazard": {
+    "type": "apoli:modify_damage_taken",
+    "damage_condition": {
+      "type": "apoli:in_tag",
+      "tag": "stlboy:space_hazard"
+    },
+    "modifier": {
+      "operation": "multiply_total_multiplicative",
+      "value": -0.5
+    }
   }
- },
- "immune_poison": {
-  "type": "apoli:effect_immunity",
-  "effect": "minecraft:poison",
-  "condition": {
-   "type": "apoli:has_command_tag",
-   "command_tag": "stlboy_m_motes"
-  }
- },
- "immune_breath": {
-  "type": "apoli:water_breathing"
- }
 }

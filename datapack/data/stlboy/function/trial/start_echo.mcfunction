@@ -1,3 +1,4 @@
+# Lance l'epreuve Siege d'echos : 6 echos d'Aster a abattre (en tant que le joueur, au sanctuaire)
 scoreboard players set @s stlboy.tr 3
 scoreboard players set @s stlboy.trt 0
 scoreboard players set @s stlboy.trh 0

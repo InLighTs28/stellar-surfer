@@ -1,3 +1,4 @@
+# Lance l'epreuve Pluie de meteores : arene de 22 blocs, 2 coups = echec (en tant que le joueur, au sanctuaire)
 scoreboard players set @s stlboy.tr 2
 scoreboard players set @s stlboy.trt 0
 scoreboard players set @s stlboy.trh 0

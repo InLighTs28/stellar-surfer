@@ -25,6 +25,8 @@ function stlboy:cosmic/hit with storage stlboy:tmp
 execute if score @a[tag=stlboy_surfer,predicate=stlboy:owner,limit=1] stlboy.chain matches ..2 run scoreboard players add @a[tag=stlboy_surfer,predicate=stlboy:owner,limit=1] stlboy.chain 1
 execute if entity @s[type=!#c:bosses] run function stlboy:breath/exec_check
 advancement grant @a[tag=stlboy_surfer,predicate=stlboy:owner,limit=1] only stlboy:stardust/first_constellation
+# 1.2.8 Etoiles guides (equipe)
+execute as @a[tag=stlboy_surfer,predicate=stlboy:owner,tag=stlboy_sk_guide,limit=1] at @s run function stlboy:team/neb_guide
 execute if entity @a[tag=stlboy_surfer,predicate=stlboy:owner,tag=stlboy_sk_bind,limit=1] run effect give @s minecraft:slowness 3 2 true
 execute if entity @a[tag=stlboy_surfer,predicate=stlboy:owner,tag=stlboy_cstr,limit=1] if entity @a[tag=stlboy_surfer,predicate=stlboy:owner,tag=stlboy_sk_bind,limit=1] run effect give @s minecraft:slowness 5 3 true
 # appartenance (multi-Surfer)

@@ -1,7 +1,7 @@
 {
  "type": "apoli:multiple",
  "skill": {
-  "parent": "stlboy:sk_mag_xp",
+  "parent": "stlboy:sk_aur_style_halo",
   "icon": {
    "item": "minecraft:ender_pearl"
   },

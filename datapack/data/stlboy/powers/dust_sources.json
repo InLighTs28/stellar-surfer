@@ -498,5 +498,39 @@
    ]
   }
  },
+ "neptune_deep": {
+  "type": "apoli:action_on_block_break",
+  "only_when_harvested": true,
+  "block_condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:in_tag",
+     "tag": "c:ores"
+    },
+    {
+     "type": "apoli:block",
+     "block": "minecraft:ancient_debris",
+     "inverted": true
+    }
+   ]
+  },
+  "entity_action": {
+   "type": "apoli:execute_command",
+   "command": "execute if entity @s[tag=stlboy_cls_neptune,y=-64,dy=63] unless items entity @s weapon.mainhand *[minecraft:enchantments~[{enchantments:\"minecraft:silk_touch\"}]] run resource change @s stlboy:stardust_gain 1"
+  }
+ },
+ "nebula_geode": {
+  "type": "apoli:action_on_block_break",
+  "only_when_harvested": true,
+  "block_condition": {
+   "type": "apoli:block",
+   "block": "minecraft:amethyst_cluster"
+  },
+  "entity_action": {
+   "type": "apoli:execute_command",
+   "command": "execute if entity @s[tag=stlboy_cls_nebula] unless items entity @s weapon.mainhand *[minecraft:enchantments~[{enchantments:\"minecraft:silk_touch\"}]] run resource change @s stlboy:stardust_gain 1"
+  }
+ },
  "hidden": true
 }

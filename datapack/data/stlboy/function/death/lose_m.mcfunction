@@ -1,3 +1,4 @@
+# A la mort : retire 10 % de la barre de Poussiere du rang $(r) (jamais le rang lui-meme) (en tant que le joueur) ; macro : $(r) = rang
 $execute store result score #t stlboy.tmp run resource get @s stlboy:stardust_tier_$(r)
 scoreboard players operation #l stlboy.tmp = #t stlboy.tmp
 scoreboard players operation #l stlboy.tmp /= #10 stlboy.const

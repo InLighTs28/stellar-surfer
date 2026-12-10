@@ -1,7 +1,7 @@
 {
  "type": "apoli:multiple",
  "skill": {
-  "parent": "stlboy:sk_move",
+  "parent": "stlboy:sk_aur_style_comet",
   "icon": {
    "item": "minecraft:feather"
   },

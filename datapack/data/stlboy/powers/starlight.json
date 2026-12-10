@@ -255,6 +255,10 @@
            "actions": [
             {
              "type": "apoli:execute_command",
+             "command": "execute anchored eyes positioned ^ ^ ^4 if block ~ ~ ~ #stlboy:orb_passable at @s run function stlboy:fx/depart"
+            },
+            {
+             "type": "apoli:execute_command",
              "command": "execute anchored eyes positioned ^ ^ ^4 if block ~ ~ ~ #stlboy:orb_passable run tp @s ^ ^ ^4"
             },
             {
@@ -993,6 +997,10 @@
           "action": {
            "type": "apoli:and",
            "actions": [
+            {
+             "type": "apoli:execute_command",
+             "command": "execute anchored eyes positioned ^ ^ ^4 if block ~ ~ ~ #stlboy:orb_passable at @s run function stlboy:fx/depart"
+            },
             {
              "type": "apoli:execute_command",
              "command": "execute anchored eyes positioned ^ ^ ^4 if block ~ ~ ~ #stlboy:orb_passable run tp @s ^ ^ ^4"
@@ -1735,6 +1743,10 @@
            "actions": [
             {
              "type": "apoli:execute_command",
+             "command": "execute anchored eyes positioned ^ ^ ^4 if block ~ ~ ~ #stlboy:orb_passable at @s run function stlboy:fx/depart"
+            },
+            {
+             "type": "apoli:execute_command",
              "command": "execute anchored eyes positioned ^ ^ ^4 if block ~ ~ ~ #stlboy:orb_passable run tp @s ^ ^ ^4"
             },
             {
@@ -2473,6 +2485,10 @@
           "action": {
            "type": "apoli:and",
            "actions": [
+            {
+             "type": "apoli:execute_command",
+             "command": "execute anchored eyes positioned ^ ^ ^4 if block ~ ~ ~ #stlboy:orb_passable at @s run function stlboy:fx/depart"
+            },
             {
              "type": "apoli:execute_command",
              "command": "execute anchored eyes positioned ^ ^ ^4 if block ~ ~ ~ #stlboy:orb_passable run tp @s ^ ^ ^4"

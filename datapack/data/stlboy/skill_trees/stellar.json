@@ -4,7 +4,8 @@
     "color": "light_purple"
   },
   "description": {
-    "text": "Ranks and the Trials of Aster grant Skill Points. Five branches, one star: choices are final."
+    "translate": "stlboy.tree.desc",
+    "fallback": "Ranks and the Trials of Aster grant Skill Points. Five classes, two styles each: pick yours. The Journal can realign the stars, for a price."
   },
   "icon": {
     "item": "minecraft:nether_star"

@@ -1,7 +1,7 @@
 {
  "type": "apoli:multiple",
  "skill": {
-  "parent": "stlboy:sk_sun_heat",
+  "parent": "stlboy:sk_sun_style_pyre",
   "icon": {
    "item": "minecraft:magma_block"
   },

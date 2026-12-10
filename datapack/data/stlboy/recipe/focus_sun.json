@@ -29,11 +29,12 @@
    "minecraft:rarity": "epic",
    "minecraft:max_stack_size": 1,
    "minecraft:lore": [
-    "{\"translate\": \"item.stlboy.focus_sun.lore1\", \"fallback\": \"Still warm. It always will be.\", \"italic\": false, \"color\": \"gray\"}",
-    "{\"translate\": \"item.stlboy.focus_sun.lore2\", \"fallback\": \"Fire, Holy - Hazen radiance\", \"italic\": false, \"color\": \"light_purple\"}",
-    "{\"translate\": \"item.stlboy.focus_sun.lore3\", \"fallback\": \"Sun: mana flows under daylight\", \"italic\": false, \"color\": \"gold\"}",
-    "{\"translate\": \"item.stlboy.focus_sun.lore4\", \"fallback\": \"Cosmic damage +10% by day\", \"italic\": false, \"color\": \"aqua\"}",
-    "{\"translate\": \"item.stlboy.focus.offhand\", \"fallback\": \"Hold it in the off hand (Stellar Surfer)\", \"italic\": true, \"color\": \"dark_gray\"}"
+    "{\"translate\": \"item.stlboy.focus_sun.lore1\", \"fallback\": \"Still warm. It always will be.\", \"italic\": true, \"color\": \"gray\"}",
+    "{\"translate\": \"item.stlboy.focus.head\", \"fallback\": \"In the off hand (Stellar Surfer, Rank 2+):\", \"italic\": false, \"color\": \"gray\"}",
+    "{\"translate\": \"item.stlboy.focus_sun.s1\", \"fallback\": \"+7.5% Fire, Holy and Radiance (Hazen) spell power\", \"italic\": false, \"color\": \"blue\"}",
+    "{\"translate\": \"item.stlboy.focus_sun.s2\", \"fallback\": \"+10% cosmic damage by day\", \"italic\": false, \"color\": \"blue\"}",
+    "{\"translate\": \"item.stlboy.focus_sun.s3\", \"fallback\": \"-10% cosmic damage at night\", \"italic\": false, \"color\": \"red\"}",
+    "{\"translate\": \"item.stlboy.focus_sun.s4\", \"fallback\": \"Sun class: spell bonuses doubled, +40% mana regen by day\", \"italic\": false, \"color\": \"gold\"}"
    ]
   }
  },

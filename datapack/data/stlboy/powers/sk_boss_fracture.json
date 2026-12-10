@@ -1,7 +1,7 @@
 {
  "type": "apoli:multiple",
  "skill": {
-  "parent": "stlboy:sk_ray_pen2",
+  "parent": "stlboy:sk_ray_far",
   "icon": {
    "item": "minecraft:dragon_head"
   },

@@ -243,28 +243,10 @@
   "type": "apoli:action_over_time",
   "interval": 1,
   "condition": {
-   "type": "apoli:and",
-   "conditions": [
-    {
-     "type": "apoli:key_pressed",
-     "key": {
-      "key": "key.attack"
-     }
-    },
-    {
-     "type": "apoli:equipped_item",
-     "equipment_slot": "mainhand",
-     "item_condition": {
-      "type": "apoli:empty"
-     }
-    },
-    {
-     "type": "apoli:resource",
-     "resource": "stlboy:shard_aim_block",
-     "comparison": "==",
-     "compare_to": 0
-    }
-   ]
+   "type": "apoli:key_pressed",
+   "key": {
+    "key": "key.stlboy.shard"
+   }
   },
   "entity_action": {
    "type": "apoli:and",
@@ -355,28 +337,10 @@
   "type": "apoli:action_over_time",
   "interval": 1,
   "condition": {
-   "type": "apoli:and",
-   "conditions": [
-    {
-     "type": "apoli:key_pressed",
-     "key": {
-      "key": "key.attack"
-     }
-    },
-    {
-     "type": "apoli:equipped_item",
-     "equipment_slot": "mainhand",
-     "item_condition": {
-      "type": "apoli:empty"
-     }
-    },
-    {
-     "type": "apoli:resource",
-     "resource": "stlboy:shard_aim_block",
-     "comparison": "==",
-     "compare_to": 0
-    }
-   ],
+   "type": "apoli:key_pressed",
+   "key": {
+    "key": "key.stlboy.shard"
+   },
    "inverted": true
   },
   "entity_action": {

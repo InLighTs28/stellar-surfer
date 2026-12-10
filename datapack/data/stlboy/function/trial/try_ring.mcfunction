@@ -1,5 +1,5 @@
 # Creatif (tests) : l'epreuve demarre sans condition de Rang, de competence ni de ciel ouvert
-execute if entity @s[gamemode=creative] run return run function stlboy:trial/start_ring
+execute if entity @s[gamemode=creative] run return run function stlboy:dlg/ask {t:1}
 execute if score #rk stlboy.tmp matches ..0 run return run title @s actionbar {"text":"✦ The Ring Run — reach Rank 1 to face this trial ✦","color":"dark_purple"}
 execute unless predicate stlboy:trial_sky run return run title @s actionbar {"text":"✦ A trial needs open sky above you ✦","color":"dark_purple"}
-function stlboy:trial/start_ring
+function stlboy:dlg/ask {t:1}

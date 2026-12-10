@@ -1,7 +1,7 @@
 {
  "type": "apoli:multiple",
  "skill": {
-  "parent": "stlboy:sk_ult_flare",
+  "parent": "stlboy:sk_sun_crown",
   "icon": {
    "item": "minecraft:tnt"
   },

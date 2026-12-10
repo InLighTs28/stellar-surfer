@@ -4,6 +4,17 @@ tag @s remove stlboy_aim
 tag @s remove stlboy_bt
 tag @s remove stlboy_chron
 tag @s remove stlboy_compat
+tag @s remove stlboy_compat2
+tag @s remove stlboy_compat3
+tag @s remove stlboy_compat4
+# pouvoirs de compat accordes a part (source stlboy:compat) : un ex-Surfer ne doit pas les garder
+power revoke @s stlboy:compat_irons stlboy:compat
+power revoke @s stlboy:compat_hazen stlboy:compat
+power revoke @s stlboy:compat_temp stlboy:compat
+power revoke @s stlboy:compat_thermoo stlboy:compat
+power revoke @s stlboy:focus stlboy:compat
+power revoke @s stlboy:focus_irons stlboy:compat
+power revoke @s stlboy:focus_hazen stlboy:compat
 tag @s remove stlboy_dying
 tag @s remove stlboy_free
 tag @s remove stlboy_frozen
@@ -136,3 +147,15 @@ execute unless entity @a[tag=stlboy_surfer] run kill @e[tag=stlboy_shrine]
 execute unless entity @a[tag=stlboy_surfer] run kill @e[tag=stlboy_beam]
 scoreboard players operation #own stlboy.tmp = @s stlboy.sid
 function stlboy:grace/glow_off
+# 1.2.8 styles et noeuds d'equipe
+tag @s remove stlboy_style_photo
+tag @s remove stlboy_style_pyre
+tag @s remove stlboy_sk_pyre
+tag @s remove stlboy_style_weave
+tag @s remove stlboy_style_hunt
+tag @s remove stlboy_sk_guide
+tag @s remove stlboy_style_well
+tag @s remove stlboy_style_fount
+tag @s remove stlboy_sk_ferry
+tag @s remove stlboy_style_comet
+tag @s remove stlboy_style_halo

@@ -1,3 +1,4 @@
+# Lance l'epreuve Horizon : echapper 40 s a un trou noir (en tant que le joueur, au sanctuaire)
 scoreboard players set @s stlboy.tr 4
 scoreboard players set @s stlboy.trt 0
 scoreboard players set @s stlboy.trh 0

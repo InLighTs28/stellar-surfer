@@ -45,7 +45,13 @@
   "stlboy:sk_nova",
   "stlboy:sk_sn",
   "stlboy:sk_anchor",
-  "stlboy:pack_difficulty"
+  "stlboy:pack_difficulty",
+  "stlboy:journal_gui",
+  "stlboy:dialogs",
+  "stlboy:sky_events",
+  "stlboy:comet",
+  "stlboy:reward",
+  "stlboy:firmament"
  ],
  "name": {
   "translate": "origin.stlboy.stellarsurfer.name",

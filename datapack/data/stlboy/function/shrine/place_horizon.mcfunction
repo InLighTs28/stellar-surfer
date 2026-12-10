@@ -1,3 +1,4 @@
+# Construit le Sanctuaire de l'Horizon ici : arche, faisceau, zone cliquable, oeil flottant, nom
 function stlboy:shrine/arch_horizon
 function stlboy:shrine/beam
 summon minecraft:interaction ~ ~ ~ {width:1.6f,height:2.6f,response:1b,Tags:["stlboy_shrine","stlboy_shr_horizon","stlboy_shr_new"]}

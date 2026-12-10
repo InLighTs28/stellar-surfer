@@ -100,46 +100,10 @@
       "type": "apoli:and",
       "conditions": [
        {
-        "type": "apoli:or",
-        "conditions": [
-         {
-          "type": "apoli:key_pressed",
-          "key": {
-           "key": "key.apoli.primary_active"
-          }
-         },
-         {
-          "type": "apoli:and",
-          "conditions": [
-           {
-            "type": "apoli:key_pressed",
-            "key": {
-             "key": "key.use"
-            }
-           },
-           {
-            "type": "apoli:equipped_item",
-            "equipment_slot": "mainhand",
-            "item_condition": {
-             "type": "apoli:empty"
-            }
-           },
-           {
-            "type": "apoli:equipped_item",
-            "equipment_slot": "offhand",
-            "item_condition": {
-             "type": "apoli:empty"
-            }
-           },
-           {
-            "type": "apoli:resource",
-            "resource": "stlboy:shard_aim_block",
-            "comparison": "==",
-            "compare_to": 0
-           }
-          ]
-         }
-        ]
+        "type": "apoli:key_pressed",
+        "key": {
+         "key": "key.apoli.primary_active"
+        }
        },
        {
         "type": "apoli:resource",
@@ -208,8 +172,13 @@
             "compare_to": 1
            },
            "action": {
-            "type": "apoli:execute_command",
-            "command": "playsound stlboy:cosmic.buildup player @a ~ ~ ~ 0.63 1.0"
+            "type": "apoli:and",
+            "actions": [
+             {
+              "type": "apoli:execute_command",
+              "command": "playsound stlboy:cosmic.buildup player @a ~ ~ ~ 0.8 1.0"
+             }
+            ]
            }
           },
           {
@@ -220,8 +189,17 @@
             "compare_to": 15
            },
            "action": {
-            "type": "apoli:execute_command",
-            "command": "playsound stlboy:cosmic.pulse player @a ~ ~ ~ 0.21 0.7"
+            "type": "apoli:and",
+            "actions": [
+             {
+              "type": "apoli:execute_command",
+              "command": "playsound stlboy:cosmic.pulse player @a ~ ~ ~ 0.4 0.75"
+             },
+             {
+              "type": "apoli:execute_command",
+              "command": "playsound minecraft:block.amethyst_block.chime player @a ~ ~ ~ 0.5 0.9"
+             }
+            ]
            }
           },
           {
@@ -232,8 +210,17 @@
             "compare_to": 30
            },
            "action": {
-            "type": "apoli:execute_command",
-            "command": "playsound stlboy:cosmic.pulse player @a ~ ~ ~ 0.24 0.75"
+            "type": "apoli:and",
+            "actions": [
+             {
+              "type": "apoli:execute_command",
+              "command": "playsound stlboy:cosmic.pulse player @a ~ ~ ~ 0.55 0.95"
+             },
+             {
+              "type": "apoli:execute_command",
+              "command": "playsound minecraft:block.amethyst_block.chime player @a ~ ~ ~ 0.6 1.2"
+             }
+            ]
            }
           },
           {
@@ -244,8 +231,38 @@
             "compare_to": 45
            },
            "action": {
-            "type": "apoli:execute_command",
-            "command": "playsound stlboy:cosmic.pulse player @a ~ ~ ~ 0.28 0.8"
+            "type": "apoli:and",
+            "actions": [
+             {
+              "type": "apoli:execute_command",
+              "command": "playsound stlboy:cosmic.pulse player @a ~ ~ ~ 0.7 1.2"
+             },
+             {
+              "type": "apoli:execute_command",
+              "command": "playsound minecraft:block.amethyst_block.chime player @a ~ ~ ~ 0.7 1.5"
+             }
+            ]
+           }
+          },
+          {
+           "condition": {
+            "type": "apoli:resource",
+            "resource": "stlboy:stellar_breath_charge",
+            "comparison": "==",
+            "compare_to": 52
+           },
+           "action": {
+            "type": "apoli:and",
+            "actions": [
+             {
+              "type": "apoli:execute_command",
+              "command": "playsound stlboy:cosmic.awaken player @a ~ ~ ~ 0.6 1.6"
+             },
+             {
+              "type": "apoli:execute_command",
+              "command": "playsound minecraft:block.beacon.activate player @s ~ ~ ~ 0.35 2.0"
+             }
+            ]
            }
           }
          ]
@@ -323,15 +340,23 @@
            },
            {
             "type": "apoli:execute_command",
-            "command": "playsound stlboy:cosmic.beam_burst player @a ~ ~ ~ 1.2 1.0"
+            "command": "playsound stlboy:cosmic.beam_burst player @a ~ ~ ~ 0.7 1.15"
            },
            {
             "type": "apoli:execute_command",
-            "command": "playsound minecraft:entity.warden.sonic_boom player @a ~ ~ ~ 0.41 1.6"
+            "command": "playsound minecraft:block.beacon.power_select player @a ~ ~ ~ 0.45 1.7"
            },
            {
             "type": "apoli:execute_command",
-            "command": "playsound minecraft:item.trident.thunder player @a ~ ~ ~ 0.22 1.2"
+            "command": "playsound stlboy:cosmic.wh_impact player @a ~ ~ ~ 0.55 1.45"
+           },
+           {
+            "type": "apoli:execute_command",
+            "command": "function stlboy:breath/fire_wave"
+           },
+           {
+            "type": "apoli:execute_command",
+            "command": "playsound minecraft:block.amethyst_block.resonate player @a ~ ~ ~ 0.6 1.5"
            },
            {
             "type": "apoli:execute_command",
@@ -797,37 +822,6 @@
         "key": {
          "key": "key.apoli.primary_active"
         }
-       },
-       {
-        "type": "apoli:and",
-        "conditions": [
-         {
-          "type": "apoli:key_pressed",
-          "key": {
-           "key": "key.use"
-          }
-         },
-         {
-          "type": "apoli:equipped_item",
-          "equipment_slot": "mainhand",
-          "item_condition": {
-           "type": "apoli:empty"
-          }
-         },
-         {
-          "type": "apoli:equipped_item",
-          "equipment_slot": "offhand",
-          "item_condition": {
-           "type": "apoli:empty"
-          }
-         },
-         {
-          "type": "apoli:resource",
-          "resource": "stlboy:shard_aim_block",
-          "comparison": "==",
-          "compare_to": 0
-         }
-        ]
        }
       ]
      },
@@ -959,46 +953,10 @@
    "type": "apoli:and",
    "conditions": [
     {
-     "type": "apoli:or",
-     "conditions": [
-      {
-       "type": "apoli:key_pressed",
-       "key": {
-        "key": "key.apoli.primary_active"
-       }
-      },
-      {
-       "type": "apoli:and",
-       "conditions": [
-        {
-         "type": "apoli:key_pressed",
-         "key": {
-          "key": "key.use"
-         }
-        },
-        {
-         "type": "apoli:equipped_item",
-         "equipment_slot": "mainhand",
-         "item_condition": {
-          "type": "apoli:empty"
-         }
-        },
-        {
-         "type": "apoli:equipped_item",
-         "equipment_slot": "offhand",
-         "item_condition": {
-          "type": "apoli:empty"
-         }
-        },
-        {
-         "type": "apoli:resource",
-         "resource": "stlboy:shard_aim_block",
-         "comparison": "==",
-         "compare_to": 0
-        }
-       ]
-      }
-     ]
+     "type": "apoli:key_pressed",
+     "key": {
+      "key": "key.apoli.primary_active"
+     }
     },
     {
      "type": "apoli:resource",
@@ -1312,46 +1270,10 @@
      "type": "apoli:and",
      "conditions": [
       {
-       "type": "apoli:or",
-       "conditions": [
-        {
-         "type": "apoli:key_pressed",
-         "key": {
-          "key": "key.apoli.primary_active"
-         }
-        },
-        {
-         "type": "apoli:and",
-         "conditions": [
-          {
-           "type": "apoli:key_pressed",
-           "key": {
-            "key": "key.use"
-           }
-          },
-          {
-           "type": "apoli:equipped_item",
-           "equipment_slot": "mainhand",
-           "item_condition": {
-            "type": "apoli:empty"
-           }
-          },
-          {
-           "type": "apoli:equipped_item",
-           "equipment_slot": "offhand",
-           "item_condition": {
-            "type": "apoli:empty"
-           }
-          },
-          {
-           "type": "apoli:resource",
-           "resource": "stlboy:shard_aim_block",
-           "comparison": "==",
-           "compare_to": 0
-          }
-         ]
-        }
-       ]
+       "type": "apoli:key_pressed",
+       "key": {
+        "key": "key.apoli.primary_active"
+       }
       },
       {
        "type": "apoli:resource",
@@ -1422,46 +1344,10 @@
      "type": "apoli:and",
      "conditions": [
       {
-       "type": "apoli:or",
-       "conditions": [
-        {
-         "type": "apoli:key_pressed",
-         "key": {
-          "key": "key.apoli.primary_active"
-         }
-        },
-        {
-         "type": "apoli:and",
-         "conditions": [
-          {
-           "type": "apoli:key_pressed",
-           "key": {
-            "key": "key.use"
-           }
-          },
-          {
-           "type": "apoli:equipped_item",
-           "equipment_slot": "mainhand",
-           "item_condition": {
-            "type": "apoli:empty"
-           }
-          },
-          {
-           "type": "apoli:equipped_item",
-           "equipment_slot": "offhand",
-           "item_condition": {
-            "type": "apoli:empty"
-           }
-          },
-          {
-           "type": "apoli:resource",
-           "resource": "stlboy:shard_aim_block",
-           "comparison": "==",
-           "compare_to": 0
-          }
-         ]
-        }
-       ]
+       "type": "apoli:key_pressed",
+       "key": {
+        "key": "key.apoli.primary_active"
+       }
       },
       {
        "type": "apoli:resource",
@@ -1532,46 +1418,10 @@
      "type": "apoli:and",
      "conditions": [
       {
-       "type": "apoli:or",
-       "conditions": [
-        {
-         "type": "apoli:key_pressed",
-         "key": {
-          "key": "key.apoli.primary_active"
-         }
-        },
-        {
-         "type": "apoli:and",
-         "conditions": [
-          {
-           "type": "apoli:key_pressed",
-           "key": {
-            "key": "key.use"
-           }
-          },
-          {
-           "type": "apoli:equipped_item",
-           "equipment_slot": "mainhand",
-           "item_condition": {
-            "type": "apoli:empty"
-           }
-          },
-          {
-           "type": "apoli:equipped_item",
-           "equipment_slot": "offhand",
-           "item_condition": {
-            "type": "apoli:empty"
-           }
-          },
-          {
-           "type": "apoli:resource",
-           "resource": "stlboy:shard_aim_block",
-           "comparison": "==",
-           "compare_to": 0
-          }
-         ]
-        }
-       ]
+       "type": "apoli:key_pressed",
+       "key": {
+        "key": "key.apoli.primary_active"
+       }
       },
       {
        "type": "apoli:resource",
@@ -1826,46 +1676,10 @@
      "type": "apoli:and",
      "conditions": [
       {
-       "type": "apoli:or",
-       "conditions": [
-        {
-         "type": "apoli:key_pressed",
-         "key": {
-          "key": "key.apoli.primary_active"
-         }
-        },
-        {
-         "type": "apoli:and",
-         "conditions": [
-          {
-           "type": "apoli:key_pressed",
-           "key": {
-            "key": "key.use"
-           }
-          },
-          {
-           "type": "apoli:equipped_item",
-           "equipment_slot": "mainhand",
-           "item_condition": {
-            "type": "apoli:empty"
-           }
-          },
-          {
-           "type": "apoli:equipped_item",
-           "equipment_slot": "offhand",
-           "item_condition": {
-            "type": "apoli:empty"
-           }
-          },
-          {
-           "type": "apoli:resource",
-           "resource": "stlboy:shard_aim_block",
-           "comparison": "==",
-           "compare_to": 0
-          }
-         ]
-        }
-       ]
+       "type": "apoli:key_pressed",
+       "key": {
+        "key": "key.apoli.primary_active"
+       }
       },
       {
        "type": "apoli:resource",
@@ -1912,6 +1726,19 @@
    "resource": "stlboy:stellar_breath_charge",
    "change": 1,
    "operation": "add"
+  }
+ },
+ "charge_fov": {
+  "type": "apoli:modify_fov",
+  "condition": {
+   "type": "apoli:resource",
+   "resource": "stlboy:stellar_breath_charge",
+   "comparison": ">",
+   "compare_to": 0
+  },
+  "modifier": {
+   "operation": "multiply_total_multiplicative",
+   "value": "-0.10 * stlboy:stellar_breath_charge / 60"
   }
  }
 }

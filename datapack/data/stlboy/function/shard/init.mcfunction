@@ -1,3 +1,4 @@
+# Initialise un Eclat qui vient d'etre tire : proprietaire, modele, duree de vie (en tant que l'item_display)
 scoreboard players operation @s stlboy.own = #own stlboy.tmp
 # Nouvel eclat (en tant que l'eclat, oriente comme le regard du Surfer)
 tag @s add stlboy_shard

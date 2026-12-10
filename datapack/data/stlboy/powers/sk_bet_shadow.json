@@ -1,0 +1,48 @@
+{
+ "type": "apoli:multiple",
+ "skill": {
+  "parent": "stlboy:cls_betelgeuse",
+  "icon": {
+   "item": "minecraft:shield"
+  },
+  "cost": 2,
+  "frame": "goal",
+  "condition": {
+   "type": "apoli:resource",
+   "resource": "stlboy:stardust_rank",
+   "comparison": ">=",
+   "compare_to": 5
+  },
+  "order": 5,
+  "placement": [
+   -2.73,
+   -3.44
+  ]
+ },
+ "name": {
+  "translate": "power.stlboy.sk_bet_shadow.name",
+  "fallback": "Giant's Shadow"
+ },
+ "description": {
+  "translate": "power.stlboy.sk_bet_shadow.description",
+  "fallback": "Giant's Shadow"
+ },
+ "badges": [
+  {
+   "type": "origins:tooltip",
+   "sprite": "stlboy:textures/gui/badge/skill.png",
+   "text": {
+    "translate": "badge.stlboy.sk_bet_shadow.0",
+    "fallback": "Giant's Shadow"
+   }
+  }
+ ],
+ "aura": {
+  "type": "apoli:action_over_time",
+  "interval": 40,
+  "entity_action": {
+   "type": "apoli:execute_command",
+   "command": "function stlboy:team/bet_shadow"
+  }
+ }
+}

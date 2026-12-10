@@ -1,3 +1,4 @@
+# Remet l'epreuve a zero : scores, barre de boss, entites et poussieres de l'epreuve (en tant que le joueur)
 scoreboard players set @s stlboy.tr 0
 scoreboard players set @s stlboy.trt 0
 scoreboard players set @s stlboy.trh 0

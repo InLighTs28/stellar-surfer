@@ -29,11 +29,12 @@
    "minecraft:rarity": "epic",
    "minecraft:max_stack_size": 1,
    "minecraft:lore": [
-    "{\"translate\": \"item.stlboy.focus_aurora.lore1\", \"fallback\": \"Light that ripples like silk.\", \"italic\": false, \"color\": \"gray\"}",
-    "{\"translate\": \"item.stlboy.focus_aurora.lore2\", \"fallback\": \"Lightning, Nature, Holy\", \"italic\": false, \"color\": \"light_purple\"}",
-    "{\"translate\": \"item.stlboy.focus_aurora.lore3\", \"fallback\": \"Aurora: mana flows while you surf\", \"italic\": false, \"color\": \"gold\"}",
-    "{\"translate\": \"item.stlboy.focus_aurora.lore4\", \"fallback\": \"Heals you slowly while you surf\", \"italic\": false, \"color\": \"aqua\"}",
-    "{\"translate\": \"item.stlboy.focus.offhand\", \"fallback\": \"Hold it in the off hand (Stellar Surfer)\", \"italic\": true, \"color\": \"dark_gray\"}"
+    "{\"translate\": \"item.stlboy.focus_aurora.lore1\", \"fallback\": \"Light that ripples like silk.\", \"italic\": true, \"color\": \"gray\"}",
+    "{\"translate\": \"item.stlboy.focus.head\", \"fallback\": \"In the off hand (Stellar Surfer, Rank 2+):\", \"italic\": false, \"color\": \"gray\"}",
+    "{\"translate\": \"item.stlboy.focus_aurora.s1\", \"fallback\": \"+7.5% Lightning and Nature, +5% Holy spell power\", \"italic\": false, \"color\": \"blue\"}",
+    "{\"translate\": \"item.stlboy.focus_aurora.s2\", \"fallback\": \"Slowly heals you while you run on the ground\", \"italic\": false, \"color\": \"blue\"}",
+    "{\"translate\": \"item.stlboy.focus_aurora.s3\", \"fallback\": \"-2 max health\", \"italic\": false, \"color\": \"red\"}",
+    "{\"translate\": \"item.stlboy.focus_aurora.s4\", \"fallback\": \"Aurora class: spell bonuses doubled, +60% mana regen while running on the ground\", \"italic\": false, \"color\": \"gold\"}"
    ]
   }
  },

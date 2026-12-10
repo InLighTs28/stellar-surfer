@@ -11,4 +11,16 @@ $resource change @s stlboy:stardust_gain $(n)
 $function stlboy:pack/dust {n:$(n)}
 execute if entity @s[tag=stlboy_sk_scholar] run resource change @s stlboy:stardust_gain 1
 execute if entity @s[tag=stlboy_t_motes] run resource change @s stlboy:stardust_gain 1
+# 1.2.8 affinites de classe (hors plafond, comme Scholar) : chaque classe gagne sa poussiere autrement
+execute if entity @s[tag=stlboy_cls_sun] if predicate stlboy:day run resource change @s stlboy:stardust_gain 1
+$scoreboard players set #kn stlboy.tmp $(n)
+execute if entity @s[tag=stlboy_cls_betelgeuse] if score #kn stlboy.tmp matches 4.. run resource change @s stlboy:stardust_gain 2
+execute if entity @s[tag=stlboy_cls_aurora] if entity @a[distance=0.1..16,gamemode=!spectator] run resource change @s stlboy:stardust_gain 1
+# 1.2.8 pluie d'etoiles filantes reelle : +1 la nuit (hors plafond)
+execute if entity @s[tag=stlboy_shower] unless predicate stlboy:day run resource change @s stlboy:stardust_gain 1
+# 1.2.8 compat Enhanced Celestials 2 : nuits de lune speciale (+1, Lune de sang +2), hors plafond
+execute if predicate stlboy:lunar_event run resource change @s stlboy:stardust_gain 1
+execute if predicate stlboy:blood_moon run resource change @s stlboy:stardust_gain 1
+# 1.2.8 compat Ad Astra / Stellaris : loin de la Terre, chaque kill rapporte +1 (hors plafond)
+execute if predicate stlboy:in_space run resource change @s stlboy:stardust_gain 1
 $title @s actionbar {"text":"✦ +$(n) Stardust ✦","color":"light_purple"}

@@ -7,4 +7,4 @@ scoreboard players operation #vmax stlboy.tmp = #st stlboy.tmp
 scoreboard players operation #vmin stlboy.tmp = #vmax stlboy.tmp
 scoreboard players set #cm1 stlboy.tmp -1
 scoreboard players operation #vmin stlboy.tmp *= #cm1 stlboy.tmp
-$execute at @s as @e[type=minecraft:item,distance=..$(rad),nbt={PickupDelay:0s}] run function stlboy:magnet/vel
+$execute at @s as @e[type=minecraft:item,distance=..$(rad),nbt={PickupDelay:0s}] run function stlboy:magnet/gate

@@ -1,3 +1,4 @@
+# Construit le Sanctuaire des Constellations ici : arche, faisceau, zone cliquable, etoile flottante, nom
 function stlboy:shrine/arch_const
 function stlboy:shrine/beam
 summon minecraft:interaction ~ ~ ~ {width:1.6f,height:2.6f,response:1b,Tags:["stlboy_shrine","stlboy_shr_const","stlboy_shr_new"]}

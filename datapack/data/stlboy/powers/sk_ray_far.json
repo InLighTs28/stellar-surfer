@@ -1,7 +1,7 @@
 {
  "type": "apoli:multiple",
  "skill": {
-  "parent": "stlboy:sk_ray",
+  "parent": "stlboy:sk_neb_style_hunt",
   "icon": {
    "item": "minecraft:ender_eye"
   },

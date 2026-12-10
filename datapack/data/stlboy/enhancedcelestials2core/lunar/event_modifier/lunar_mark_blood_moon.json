@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enhancedcelestials2core"
+    }
+  ],
+  "type": "enhancedcelestials2core:mob_effects",
+  "settings": {
+    "effects": [
+      {
+        "filter": {
+          "type": "corgilib:is_type",
+          "id": "minecraft:player"
+        },
+        "mob_effect": {
+          "ambient": true,
+          "amplifier": 10,
+          "duration_in_ticks": 1210,
+          "effect": "minecraft:dolphins_grace",
+          "show_icon": false,
+          "visible": false
+        }
+      }
+    ]
+  }
+}

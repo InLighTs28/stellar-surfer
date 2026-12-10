@@ -1,0 +1,89 @@
+{
+ "type": "apoli:multiple",
+ "hidden": true,
+ "void_born": {
+  "type": "apoli:attribute",
+  "modifiers": [
+   {
+    "attribute": "thermoo:generic.environment_frost_resistance",
+    "operation": "addition",
+    "value": 0.25
+   },
+   {
+    "attribute": "thermoo:generic.environment_heat_resistance",
+    "operation": "addition",
+    "value": 0.15
+   }
+  ]
+ },
+ "horizon": {
+  "type": "apoli:conditioned_attribute",
+  "tick_rate": 20,
+  "condition": {
+   "type": "apoli:has_command_tag",
+   "command_tag": "stlboy_m_horizon"
+  },
+  "modifiers": [
+   {
+    "attribute": "thermoo:generic.environment_frost_resistance",
+    "operation": "addition",
+    "value": 0.25
+   },
+   {
+    "attribute": "thermoo:generic.frost_resistance",
+    "operation": "addition",
+    "value": 2
+   }
+  ]
+ },
+ "meteor": {
+  "type": "apoli:conditioned_attribute",
+  "tick_rate": 20,
+  "condition": {
+   "type": "apoli:has_command_tag",
+   "command_tag": "stlboy_m_meteor"
+  },
+  "modifiers": [
+   {
+    "attribute": "thermoo:generic.environment_heat_resistance",
+    "operation": "addition",
+    "value": 0.25
+   },
+   {
+    "attribute": "thermoo:generic.heat_resistance",
+    "operation": "addition",
+    "value": 2
+   }
+  ]
+ },
+ "sun": {
+  "type": "apoli:conditioned_attribute",
+  "tick_rate": 20,
+  "condition": {
+   "type": "apoli:has_command_tag",
+   "command_tag": "stlboy_cls_sun"
+  },
+  "modifiers": [
+   {
+    "attribute": "thermoo:generic.environment_heat_resistance",
+    "operation": "addition",
+    "value": 0.2
+   }
+  ]
+ },
+ "nebula": {
+  "type": "apoli:conditioned_attribute",
+  "tick_rate": 20,
+  "condition": {
+   "type": "apoli:has_command_tag",
+   "command_tag": "stlboy_cls_nebula"
+  },
+  "modifiers": [
+   {
+    "attribute": "thermoo:generic.environment_frost_resistance",
+    "operation": "addition",
+    "value": 0.2
+   }
+  ]
+ }
+}

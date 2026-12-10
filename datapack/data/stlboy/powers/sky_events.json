@@ -1,0 +1,395 @@
+{
+ "type": "apoli:multiple",
+ "hidden": true,
+ "name": {
+  "translate": "power.stlboy.sky_events.name",
+  "fallback": "Living Sky"
+ },
+ "description": {
+  "translate": "power.stlboy.sky_events.description",
+  "fallback": "Real meteor showers, lasting trial scars, server rules."
+ },
+ "shower": {
+  "type": "apoli:action_over_time",
+  "interval": 100,
+  "entity_action": {
+   "type": "apoli:if_else",
+   "condition": {
+    "type": "apoli:or",
+    "conditions": [
+     {
+      "type": "apoli:has_command_tag",
+      "command_tag": "stlboy_shower_force"
+     },
+     {
+      "type": "apoli:and",
+      "conditions": [
+       {
+        "type": "apoli:gamerule",
+        "gamerule": "stlboy:meteor_showers"
+       },
+       {
+        "type": "apoli:or",
+        "conditions": [
+         {
+          "type": "apoli:and",
+          "conditions": [
+           {
+            "type": "apoli:real_time",
+            "time": "month",
+            "comparison": "==",
+            "compare_to": 1
+           },
+           {
+            "type": "apoli:real_time",
+            "time": "day",
+            "comparison": ">=",
+            "compare_to": 2
+           },
+           {
+            "type": "apoli:real_time",
+            "time": "day",
+            "comparison": "<=",
+            "compare_to": 4
+           }
+          ]
+         },
+         {
+          "type": "apoli:and",
+          "conditions": [
+           {
+            "type": "apoli:real_time",
+            "time": "month",
+            "comparison": "==",
+            "compare_to": 4
+           },
+           {
+            "type": "apoli:real_time",
+            "time": "day",
+            "comparison": ">=",
+            "compare_to": 21
+           },
+           {
+            "type": "apoli:real_time",
+            "time": "day",
+            "comparison": "<=",
+            "compare_to": 23
+           }
+          ]
+         },
+         {
+          "type": "apoli:and",
+          "conditions": [
+           {
+            "type": "apoli:real_time",
+            "time": "month",
+            "comparison": "==",
+            "compare_to": 5
+           },
+           {
+            "type": "apoli:real_time",
+            "time": "day",
+            "comparison": ">=",
+            "compare_to": 5
+           },
+           {
+            "type": "apoli:real_time",
+            "time": "day",
+            "comparison": "<=",
+            "compare_to": 7
+           }
+          ]
+         },
+         {
+          "type": "apoli:and",
+          "conditions": [
+           {
+            "type": "apoli:real_time",
+            "time": "month",
+            "comparison": "==",
+            "compare_to": 8
+           },
+           {
+            "type": "apoli:real_time",
+            "time": "day",
+            "comparison": ">=",
+            "compare_to": 11
+           },
+           {
+            "type": "apoli:real_time",
+            "time": "day",
+            "comparison": "<=",
+            "compare_to": 13
+           }
+          ]
+         },
+         {
+          "type": "apoli:and",
+          "conditions": [
+           {
+            "type": "apoli:real_time",
+            "time": "month",
+            "comparison": "==",
+            "compare_to": 10
+           },
+           {
+            "type": "apoli:real_time",
+            "time": "day",
+            "comparison": ">=",
+            "compare_to": 20
+           },
+           {
+            "type": "apoli:real_time",
+            "time": "day",
+            "comparison": "<=",
+            "compare_to": 22
+           }
+          ]
+         },
+         {
+          "type": "apoli:and",
+          "conditions": [
+           {
+            "type": "apoli:real_time",
+            "time": "month",
+            "comparison": "==",
+            "compare_to": 11
+           },
+           {
+            "type": "apoli:real_time",
+            "time": "day",
+            "comparison": ">=",
+            "compare_to": 16
+           },
+           {
+            "type": "apoli:real_time",
+            "time": "day",
+            "comparison": "<=",
+            "compare_to": 18
+           }
+          ]
+         },
+         {
+          "type": "apoli:and",
+          "conditions": [
+           {
+            "type": "apoli:real_time",
+            "time": "month",
+            "comparison": "==",
+            "compare_to": 12
+           },
+           {
+            "type": "apoli:real_time",
+            "time": "day",
+            "comparison": ">=",
+            "compare_to": 13
+           },
+           {
+            "type": "apoli:real_time",
+            "time": "day",
+            "comparison": "<=",
+            "compare_to": 15
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "if_action": {
+    "type": "apoli:execute_command",
+    "command": "function stlboy:shower/on"
+   },
+   "else_action": {
+    "type": "apoli:execute_command",
+    "command": "tag @s remove stlboy_shower"
+   }
+  }
+ },
+ "shower_fx": {
+  "type": "apoli:action_over_time",
+  "interval": 8,
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_shower"
+    },
+    {
+     "type": "apoli:daytime",
+     "inverted": true
+    },
+    {
+     "type": "apoli:exposed_to_sky"
+    }
+   ]
+  },
+  "entity_action": {
+   "type": "apoli:execute_command",
+   "command": "function stlboy:shower/fx"
+  }
+ },
+ "scar_milk": {
+  "type": "apoli:milk_immunity",
+  "effects": [
+   "minecraft:slowness",
+   "minecraft:weakness",
+   "minecraft:darkness",
+   "minecraft:mining_fatigue",
+   "minecraft:hunger"
+  ],
+  "condition": {
+   "type": "apoli:has_command_tag",
+   "command_tag": "stlboy_scar"
+  }
+ },
+ "scar_clear": {
+  "type": "apoli:action_over_time",
+  "interval": 20,
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_scar"
+    },
+    {
+     "type": "apoli:status_effect",
+     "effect": "minecraft:slowness",
+     "inverted": true
+    },
+    {
+     "type": "apoli:status_effect",
+     "effect": "minecraft:weakness",
+     "inverted": true
+    },
+    {
+     "type": "apoli:status_effect",
+     "effect": "minecraft:darkness",
+     "inverted": true
+    },
+    {
+     "type": "apoli:status_effect",
+     "effect": "minecraft:mining_fatigue",
+     "inverted": true
+    },
+    {
+     "type": "apoli:status_effect",
+     "effect": "minecraft:hunger",
+     "inverted": true
+    }
+   ]
+  },
+  "entity_action": {
+   "type": "apoli:execute_command",
+   "command": "tag @s remove stlboy_scar"
+  }
+ },
+ "rules": {
+  "type": "apoli:action_over_time",
+  "interval": 100,
+  "entity_action": {
+   "type": "apoli:and",
+   "actions": [
+    {
+     "type": "apoli:if_else_list",
+     "actions": [
+      {
+       "condition": {
+        "type": "apoli:gamerule",
+        "gamerule": "stlboy:sky_tier",
+        "comparison": "==",
+        "compare_to": -1
+       },
+       "action": {
+        "type": "apoli:execute_command",
+        "command": "function stlboy:pack/rule {t:-1}"
+       }
+      },
+      {
+       "condition": {
+        "type": "apoli:gamerule",
+        "gamerule": "stlboy:sky_tier",
+        "comparison": "==",
+        "compare_to": 0
+       },
+       "action": {
+        "type": "apoli:execute_command",
+        "command": "function stlboy:pack/rule {t:0}"
+       }
+      },
+      {
+       "condition": {
+        "type": "apoli:gamerule",
+        "gamerule": "stlboy:sky_tier",
+        "comparison": "==",
+        "compare_to": 1
+       },
+       "action": {
+        "type": "apoli:execute_command",
+        "command": "function stlboy:pack/rule {t:1}"
+       }
+      },
+      {
+       "condition": {
+        "type": "apoli:gamerule",
+        "gamerule": "stlboy:sky_tier",
+        "comparison": "==",
+        "compare_to": 2
+       },
+       "action": {
+        "type": "apoli:execute_command",
+        "command": "function stlboy:pack/rule {t:2}"
+       }
+      },
+      {
+       "condition": {
+        "type": "apoli:gamerule",
+        "gamerule": "stlboy:sky_tier",
+        "comparison": "==",
+        "compare_to": 3
+       },
+       "action": {
+        "type": "apoli:execute_command",
+        "command": "function stlboy:pack/rule {t:3}"
+       }
+      }
+     ]
+    },
+    {
+     "type": "apoli:if_else",
+     "condition": {
+      "type": "apoli:gamerule",
+      "gamerule": "stlboy:altar_dialogs"
+     },
+     "if_action": {
+      "type": "apoli:execute_command",
+      "command": "scoreboard players set #dlg stlboy.pack 1"
+     },
+     "else_action": {
+      "type": "apoli:execute_command",
+      "command": "scoreboard players set #dlg stlboy.pack 0"
+     }
+    },
+    {
+     "type": "apoli:if_else",
+     "condition": {
+      "type": "apoli:gamerule",
+      "gamerule": "stlboy:cosmic_pvp"
+     },
+     "if_action": {
+      "type": "apoli:execute_command",
+      "command": "scoreboard players set #pvp stlboy.pack 1"
+     },
+     "else_action": {
+      "type": "apoli:execute_command",
+      "command": "scoreboard players set #pvp stlboy.pack 0"
+     }
+    }
+   ]
+  }
+ }
+}

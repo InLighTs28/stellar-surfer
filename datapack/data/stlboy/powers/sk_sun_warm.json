@@ -1,0 +1,48 @@
+{
+ "type": "apoli:multiple",
+ "skill": {
+  "parent": "stlboy:cls_sun",
+  "icon": {
+   "item": "minecraft:lantern"
+  },
+  "cost": 2,
+  "frame": "goal",
+  "condition": {
+   "type": "apoli:resource",
+   "resource": "stlboy:stardust_rank",
+   "comparison": ">=",
+   "compare_to": 5
+  },
+  "order": 5,
+  "placement": [
+   4.84,
+   0.33
+  ]
+ },
+ "name": {
+  "translate": "power.stlboy.sk_sun_warm.name",
+  "fallback": "Hearthlight"
+ },
+ "description": {
+  "translate": "power.stlboy.sk_sun_warm.description",
+  "fallback": "Hearthlight"
+ },
+ "badges": [
+  {
+   "type": "origins:tooltip",
+   "sprite": "stlboy:textures/gui/badge/skill.png",
+   "text": {
+    "translate": "badge.stlboy.sk_sun_warm.0",
+    "fallback": "Hearthlight"
+   }
+  }
+ ],
+ "aura": {
+  "type": "apoli:action_over_time",
+  "interval": 40,
+  "entity_action": {
+   "type": "apoli:execute_command",
+   "command": "function stlboy:team/sun_warm"
+  }
+ }
+}

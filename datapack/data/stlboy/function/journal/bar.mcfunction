@@ -1,3 +1,4 @@
+# Dessine la barre de progression du rang dans le chat : #pc = pourcentage, #bar / #mx = valeur / maximum
 execute if score #pc stlboy.tmp matches 0..9 run tellraw @s ["",{"text":"  ▱▱▱▱▱▱▱▱▱▱ ","color":"light_purple"},{"score":{"name":"#bar","objective":"stlboy.tmp"},"color":"white"},{"text":" / ","color":"gray"},{"score":{"name":"#mx","objective":"stlboy.tmp"},"color":"white"}]
 execute if score #pc stlboy.tmp matches 10..19 run tellraw @s ["",{"text":"  ▰▱▱▱▱▱▱▱▱▱ ","color":"light_purple"},{"score":{"name":"#bar","objective":"stlboy.tmp"},"color":"white"},{"text":" / ","color":"gray"},{"score":{"name":"#mx","objective":"stlboy.tmp"},"color":"white"}]
 execute if score #pc stlboy.tmp matches 20..29 run tellraw @s ["",{"text":"  ▰▰▱▱▱▱▱▱▱▱ ","color":"light_purple"},{"score":{"name":"#bar","objective":"stlboy.tmp"},"color":"white"},{"text":" / ","color":"gray"},{"score":{"name":"#mx","objective":"stlboy.tmp"},"color":"white"}]

@@ -1,0 +1,3544 @@
+{
+ "type": "apoli:multiple",
+ "hidden": true,
+ "name": {
+  "translate": "power.stlboy.journal_gui.name",
+  "fallback": "Aster's Journal"
+ },
+ "description": {
+  "translate": "power.stlboy.journal_gui.description",
+  "fallback": "Your journal, in its own window."
+ },
+ "anim": {
+  "type": "apoli:resource",
+  "min": 0,
+  "max": 8,
+  "start_value": 8,
+  "hud_render": {
+   "should_render": false
+  }
+ },
+ "np": {
+  "type": "apoli:resource",
+  "min": 0,
+  "max": 9,
+  "start_value": 0,
+  "hud_render": {
+   "should_render": false
+  }
+ },
+ "nt": {
+  "type": "apoli:resource",
+  "min": 0,
+  "max": 10,
+  "start_value": 0,
+  "hud_render": {
+   "should_render": false
+  }
+ },
+ "sp": {
+  "type": "apoli:resource",
+  "min": 0,
+  "max": 99,
+  "start_value": 0,
+  "hud_render": {
+   "should_render": false
+  }
+ },
+ "welcome": {
+  "type": "apoli:action_over_time",
+  "interval": 60,
+  "condition": {
+   "type": "apoli:and",
+   "conditions": [
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_surfer"
+    },
+    {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_welcomed",
+     "inverted": true
+    }
+   ]
+  },
+  "entity_action": {
+   "type": "apoli:execute_command",
+   "command": "function stlboy:journal/welcome"
+  }
+ },
+ "anim_tick": {
+  "type": "apoli:action_over_time",
+  "interval": 1,
+  "condition": {
+   "type": "apoli:resource",
+   "resource": "stlboy:journal_gui_anim",
+   "comparison": "<",
+   "compare_to": 8
+  },
+  "entity_action": {
+   "type": "apoli:execute_command",
+   "command": "resource change @s stlboy:journal_gui_anim 1"
+  }
+ },
+ "menu": {
+  "type": "apoli:gui",
+  "id": "stlboy:journal",
+  "open_with_key": false,
+  "show_inventory": false,
+  "memory": false,
+  "width": 300,
+  "height": 170,
+  "condition": {
+   "type": "apoli:has_command_tag",
+   "command_tag": "stlboy_surfer"
+  },
+  "elements": [
+   {
+    "type": "apoli:image",
+    "texture_location": "stlboy:textures/gui/journal/card.png",
+    "x": 0,
+    "y": "0 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "width": 300,
+    "height": 170,
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)"
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "✦ ",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.journal.title",
+      "fallback": "Aster's Journal",
+      "color": "gold",
+      "bold": true
+     },
+     {
+      "text": " ✦",
+      "color": "gold"
+     }
+    ],
+    "x": 0,
+    "y": "8 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "anchor": "top"
+   },
+   {
+    "type": "apoli:entity",
+    "selector": "@s",
+    "follow_mouse": true,
+    "x": 12,
+    "y": "27 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "width": 72,
+    "height": 98
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "$(player)",
+     "color": "white",
+     "bold": true
+    },
+    "x": 10,
+    "y": "132 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 76,
+    "centered": true,
+    "scale": 0.85
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.journal.card.class",
+      "fallback": "Class",
+      "color": "light_purple"
+     },
+     {
+      "text": "  "
+     },
+     {
+      "translate": "stlboy.journal.card.cls.nebula",
+      "fallback": "Nebula",
+      "color": "#9EC8FF",
+      "bold": true
+     }
+    ],
+    "x": 96,
+    "y": "26 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_nebula"
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.journal.card.class",
+      "fallback": "Class",
+      "color": "light_purple"
+     },
+     {
+      "text": "  "
+     },
+     {
+      "translate": "stlboy.journal.card.cls.sun",
+      "fallback": "Sun",
+      "color": "#FFC14D",
+      "bold": true
+     }
+    ],
+    "x": 96,
+    "y": "26 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_sun"
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.journal.card.class",
+      "fallback": "Class",
+      "color": "light_purple"
+     },
+     {
+      "text": "  "
+     },
+     {
+      "translate": "stlboy.journal.card.cls.neptune",
+      "fallback": "Neptune",
+      "color": "#5FD3E8",
+      "bold": true
+     }
+    ],
+    "x": 96,
+    "y": "26 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_neptune"
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.journal.card.class",
+      "fallback": "Class",
+      "color": "light_purple"
+     },
+     {
+      "text": "  "
+     },
+     {
+      "translate": "stlboy.journal.card.cls.aurora",
+      "fallback": "Aurora",
+      "color": "#8CFFB5",
+      "bold": true
+     }
+    ],
+    "x": 96,
+    "y": "26 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_aurora"
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.journal.card.class",
+      "fallback": "Class",
+      "color": "light_purple"
+     },
+     {
+      "text": "  "
+     },
+     {
+      "translate": "stlboy.journal.card.cls.betelgeuse",
+      "fallback": "Betelgeuse",
+      "color": "#FF7A5C",
+      "bold": true
+     }
+    ],
+    "x": 96,
+    "y": "26 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_cls_betelgeuse"
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.journal.card.class",
+      "fallback": "Class",
+      "color": "light_purple"
+     },
+     {
+      "text": "  "
+     },
+     {
+      "translate": "stlboy.journal.card.cls.none",
+      "fallback": "none yet (sworn at Rank 1)",
+      "color": "dark_gray",
+      "italic": true
+     }
+    ],
+    "x": 96,
+    "y": "26 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:and",
+     "conditions": [
+      {
+       "type": "apoli:has_command_tag",
+       "command_tag": "stlboy_cls_nebula",
+       "inverted": true
+      },
+      {
+       "type": "apoli:has_command_tag",
+       "command_tag": "stlboy_cls_sun",
+       "inverted": true
+      },
+      {
+       "type": "apoli:has_command_tag",
+       "command_tag": "stlboy_cls_neptune",
+       "inverted": true
+      },
+      {
+       "type": "apoli:has_command_tag",
+       "command_tag": "stlboy_cls_aurora",
+       "inverted": true
+      },
+      {
+       "type": "apoli:has_command_tag",
+       "command_tag": "stlboy_cls_betelgeuse",
+       "inverted": true
+      }
+     ]
+    }
+   },
+   {
+    "type": "apoli:image",
+    "texture_location": "stlboy:textures/gui/journal/bar_bg.png",
+    "x": 96,
+    "y": "52 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "width": 130,
+    "height": 7,
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)"
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.journal.rank",
+      "fallback": "Rank",
+      "color": "light_purple"
+     },
+     {
+      "text": " 0  ",
+      "color": "light_purple"
+     },
+     {
+      "translate": "stlboy.rank.0",
+      "fallback": "?",
+      "color": "gold",
+      "bold": true
+     }
+    ],
+    "x": 96,
+    "y": "39 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 0
+    }
+   },
+   {
+    "type": "apoli:image",
+    "texture_location": "stlboy:textures/gui/journal/bar_fill.png",
+    "x": 96,
+    "y": "52 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "width": 130,
+    "height": 7,
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "progress": "resource(stlboy:stardust_tier_0) / 200",
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 0
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "$(resource(stlboy:stardust_tier_0))/200",
+     "color": "gray"
+    },
+    "x": 230,
+    "y": "52 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "scale": 0.7,
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 0
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.card.dust.tip",
+      "fallback": "Stardust in this rank",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.journal.rank",
+      "fallback": "Rank",
+      "color": "light_purple"
+     },
+     {
+      "text": " 1  ",
+      "color": "light_purple"
+     },
+     {
+      "translate": "stlboy.rank.1",
+      "fallback": "?",
+      "color": "gold",
+      "bold": true
+     }
+    ],
+    "x": 96,
+    "y": "39 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 1
+    }
+   },
+   {
+    "type": "apoli:image",
+    "texture_location": "stlboy:textures/gui/journal/bar_fill.png",
+    "x": 96,
+    "y": "52 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "width": 130,
+    "height": 7,
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "progress": "resource(stlboy:stardust_tier_1) / 400",
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 1
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "$(resource(stlboy:stardust_tier_1))/400",
+     "color": "gray"
+    },
+    "x": 230,
+    "y": "52 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "scale": 0.7,
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 1
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.card.dust.tip",
+      "fallback": "Stardust in this rank",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.journal.rank",
+      "fallback": "Rank",
+      "color": "light_purple"
+     },
+     {
+      "text": " 2  ",
+      "color": "light_purple"
+     },
+     {
+      "translate": "stlboy.rank.2",
+      "fallback": "?",
+      "color": "gold",
+      "bold": true
+     }
+    ],
+    "x": 96,
+    "y": "39 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 2
+    }
+   },
+   {
+    "type": "apoli:image",
+    "texture_location": "stlboy:textures/gui/journal/bar_fill.png",
+    "x": 96,
+    "y": "52 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "width": 130,
+    "height": 7,
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "progress": "resource(stlboy:stardust_tier_2) / 650",
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 2
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "$(resource(stlboy:stardust_tier_2))/650",
+     "color": "gray"
+    },
+    "x": 230,
+    "y": "52 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "scale": 0.7,
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 2
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.card.dust.tip",
+      "fallback": "Stardust in this rank",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.journal.rank",
+      "fallback": "Rank",
+      "color": "light_purple"
+     },
+     {
+      "text": " 3  ",
+      "color": "light_purple"
+     },
+     {
+      "translate": "stlboy.rank.3",
+      "fallback": "?",
+      "color": "gold",
+      "bold": true
+     }
+    ],
+    "x": 96,
+    "y": "39 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 3
+    }
+   },
+   {
+    "type": "apoli:image",
+    "texture_location": "stlboy:textures/gui/journal/bar_fill.png",
+    "x": 96,
+    "y": "52 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "width": 130,
+    "height": 7,
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "progress": "resource(stlboy:stardust_tier_3) / 1000",
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 3
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "$(resource(stlboy:stardust_tier_3))/1000",
+     "color": "gray"
+    },
+    "x": 230,
+    "y": "52 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "scale": 0.7,
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 3
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.card.dust.tip",
+      "fallback": "Stardust in this rank",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.journal.rank",
+      "fallback": "Rank",
+      "color": "light_purple"
+     },
+     {
+      "text": " 4  ",
+      "color": "light_purple"
+     },
+     {
+      "translate": "stlboy.rank.4",
+      "fallback": "?",
+      "color": "gold",
+      "bold": true
+     }
+    ],
+    "x": 96,
+    "y": "39 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 4
+    }
+   },
+   {
+    "type": "apoli:image",
+    "texture_location": "stlboy:textures/gui/journal/bar_fill.png",
+    "x": 96,
+    "y": "52 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "width": 130,
+    "height": 7,
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "progress": "resource(stlboy:stardust_tier_4) / 1400",
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 4
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "$(resource(stlboy:stardust_tier_4))/1400",
+     "color": "gray"
+    },
+    "x": 230,
+    "y": "52 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "scale": 0.7,
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 4
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.card.dust.tip",
+      "fallback": "Stardust in this rank",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.journal.rank",
+      "fallback": "Rank",
+      "color": "light_purple"
+     },
+     {
+      "text": " 5  ",
+      "color": "light_purple"
+     },
+     {
+      "translate": "stlboy.rank.5",
+      "fallback": "?",
+      "color": "gold",
+      "bold": true
+     }
+    ],
+    "x": 96,
+    "y": "39 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 5
+    }
+   },
+   {
+    "type": "apoli:image",
+    "texture_location": "stlboy:textures/gui/journal/bar_fill.png",
+    "x": 96,
+    "y": "52 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "width": 130,
+    "height": 7,
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "progress": "resource(stlboy:stardust_tier_5) / 1900",
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 5
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "$(resource(stlboy:stardust_tier_5))/1900",
+     "color": "gray"
+    },
+    "x": 230,
+    "y": "52 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "scale": 0.7,
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 5
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.card.dust.tip",
+      "fallback": "Stardust in this rank",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.journal.rank",
+      "fallback": "Rank",
+      "color": "light_purple"
+     },
+     {
+      "text": " 6  ",
+      "color": "light_purple"
+     },
+     {
+      "translate": "stlboy.rank.6",
+      "fallback": "?",
+      "color": "gold",
+      "bold": true
+     }
+    ],
+    "x": 96,
+    "y": "39 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 6
+    }
+   },
+   {
+    "type": "apoli:image",
+    "texture_location": "stlboy:textures/gui/journal/bar_fill.png",
+    "x": 96,
+    "y": "52 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "width": 130,
+    "height": 7,
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "progress": "resource(stlboy:stardust_tier_6) / 2500",
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 6
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "$(resource(stlboy:stardust_tier_6))/2500",
+     "color": "gray"
+    },
+    "x": 230,
+    "y": "52 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "scale": 0.7,
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 6
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.card.dust.tip",
+      "fallback": "Stardust in this rank",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.journal.rank",
+      "fallback": "Rank",
+      "color": "light_purple"
+     },
+     {
+      "text": " 7  ",
+      "color": "light_purple"
+     },
+     {
+      "translate": "stlboy.rank.7",
+      "fallback": "?",
+      "color": "gold",
+      "bold": true
+     }
+    ],
+    "x": 96,
+    "y": "39 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 7
+    }
+   },
+   {
+    "type": "apoli:image",
+    "texture_location": "stlboy:textures/gui/journal/bar_fill.png",
+    "x": 96,
+    "y": "52 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "width": 130,
+    "height": 7,
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "progress": "resource(stlboy:stardust_tier_7) / 3200",
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 7
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "$(resource(stlboy:stardust_tier_7))/3200",
+     "color": "gray"
+    },
+    "x": 230,
+    "y": "52 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "scale": 0.7,
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 7
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.card.dust.tip",
+      "fallback": "Stardust in this rank",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.journal.rank",
+      "fallback": "Rank",
+      "color": "light_purple"
+     },
+     {
+      "text": " 8  ",
+      "color": "light_purple"
+     },
+     {
+      "translate": "stlboy.rank.8",
+      "fallback": "?",
+      "color": "gold",
+      "bold": true
+     }
+    ],
+    "x": 96,
+    "y": "39 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 8
+    }
+   },
+   {
+    "type": "apoli:image",
+    "texture_location": "stlboy:textures/gui/journal/bar_fill.png",
+    "x": 96,
+    "y": "52 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "width": 130,
+    "height": 7,
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "progress": "resource(stlboy:stardust_tier_8) / 4000",
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 8
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "$(resource(stlboy:stardust_tier_8))/4000",
+     "color": "gray"
+    },
+    "x": 230,
+    "y": "52 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "scale": 0.7,
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 8
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.card.dust.tip",
+      "fallback": "Stardust in this rank",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.journal.rank",
+      "fallback": "Rank",
+      "color": "light_purple"
+     },
+     {
+      "text": " 9  ",
+      "color": "light_purple"
+     },
+     {
+      "translate": "stlboy.rank.9",
+      "fallback": "?",
+      "color": "gold",
+      "bold": true
+     }
+    ],
+    "x": 96,
+    "y": "39 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 9
+    }
+   },
+   {
+    "type": "apoli:image",
+    "texture_location": "stlboy:textures/gui/journal/bar_fill.png",
+    "x": 96,
+    "y": "52 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "width": 130,
+    "height": 7,
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "progress": "resource(stlboy:stardust_tier_9) / 5000",
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 9
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "$(resource(stlboy:stardust_tier_9))/5000",
+     "color": "gray"
+    },
+    "x": 230,
+    "y": "52 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "scale": 0.7,
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 9
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.card.dust.tip",
+      "fallback": "Stardust in this rank",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "translate": "stlboy.journal.rank",
+      "fallback": "Rank",
+      "color": "light_purple"
+     },
+     {
+      "text": " 10  ",
+      "color": "light_purple"
+     },
+     {
+      "translate": "stlboy.rank.10",
+      "fallback": "?",
+      "color": "gold",
+      "bold": true
+     }
+    ],
+    "x": 96,
+    "y": "39 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 10
+    }
+   },
+   {
+    "type": "apoli:image",
+    "texture_location": "stlboy:textures/gui/journal/bar_fill.png",
+    "x": 96,
+    "y": "52 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "width": 130,
+    "height": 7,
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "progress": "(resource(stlboy:stardust_total) - 20250) / 4750",
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 10
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "$(resource(stlboy:stardust_total))/25000",
+     "color": "gray"
+    },
+    "x": 230,
+    "y": "52 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "scale": 0.7,
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:stardust_rank",
+     "comparison": "==",
+     "compare_to": 10
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.card.dust.tip",
+      "fallback": "Stardust in this rank",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "translate": "stlboy.journal.card.powers",
+     "fallback": "Powers",
+     "color": "light_purple"
+    },
+    "x": 96,
+    "y": "68 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "scale": 0.85
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "$(stlboy:journal_gui_np)/9",
+     "color": "gray"
+    },
+    "x": 248,
+    "y": "68 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "scale": 0.7
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "✦",
+     "color": "#B9A4FF"
+    },
+    "x": 148,
+    "y": "67 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_sk_orb"
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.p.orb",
+      "fallback": "Gravity Sense",
+      "color": "white"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "✧",
+     "color": "#3E3366"
+    },
+    "x": 148,
+    "y": "67 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_sk_orb",
+     "inverted": true
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.p.orb",
+      "fallback": "Gravity Sense",
+      "color": "white"
+     },
+     {
+      "translate": "stlboy.journal.locked.tip",
+      "fallback": "Locked: learn it in the constellation tree",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "✦",
+     "color": "#B9A4FF"
+    },
+    "x": 159,
+    "y": "67 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_sk_well"
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.p.well",
+      "fallback": "Gravity Well",
+      "color": "white"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "✧",
+     "color": "#3E3366"
+    },
+    "x": 159,
+    "y": "67 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_sk_well",
+     "inverted": true
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.p.well",
+      "fallback": "Gravity Well",
+      "color": "white"
+     },
+     {
+      "translate": "stlboy.journal.locked.tip",
+      "fallback": "Locked: learn it in the constellation tree",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "✦",
+     "color": "#B9A4FF"
+    },
+    "x": 170,
+    "y": "67 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_sk_nova"
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.p.nova",
+      "fallback": "White Hole",
+      "color": "white"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "✧",
+     "color": "#3E3366"
+    },
+    "x": 170,
+    "y": "67 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_sk_nova",
+     "inverted": true
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.p.nova",
+      "fallback": "White Hole",
+      "color": "white"
+     },
+     {
+      "translate": "stlboy.journal.locked.tip",
+      "fallback": "Locked: learn it in the constellation tree",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "✦",
+     "color": "#B9A4FF"
+    },
+    "x": 181,
+    "y": "67 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_sk_sn"
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.p.sn",
+      "fallback": "Wormhole",
+      "color": "white"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "✧",
+     "color": "#3E3366"
+    },
+    "x": 181,
+    "y": "67 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_sk_sn",
+     "inverted": true
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.p.sn",
+      "fallback": "Wormhole",
+      "color": "white"
+     },
+     {
+      "translate": "stlboy.journal.locked.tip",
+      "fallback": "Locked: learn it in the constellation tree",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "✦",
+     "color": "#B9A4FF"
+    },
+    "x": 192,
+    "y": "67 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_sk_ray"
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.p.ray",
+      "fallback": "Stellar Lens",
+      "color": "white"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "✧",
+     "color": "#3E3366"
+    },
+    "x": 192,
+    "y": "67 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_sk_ray",
+     "inverted": true
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.p.ray",
+      "fallback": "Stellar Lens",
+      "color": "white"
+     },
+     {
+      "translate": "stlboy.journal.locked.tip",
+      "fallback": "Locked: learn it in the constellation tree",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "✦",
+     "color": "#B9A4FF"
+    },
+    "x": 203,
+    "y": "67 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_sk_mag"
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.p.mag",
+      "fallback": "Stellar Magnetism",
+      "color": "white"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "✧",
+     "color": "#3E3366"
+    },
+    "x": 203,
+    "y": "67 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_sk_mag",
+     "inverted": true
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.p.mag",
+      "fallback": "Stellar Magnetism",
+      "color": "white"
+     },
+     {
+      "translate": "stlboy.journal.locked.tip",
+      "fallback": "Locked: learn it in the constellation tree",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "✦",
+     "color": "#B9A4FF"
+    },
+    "x": 214,
+    "y": "67 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_sk_mv"
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.p.mv",
+      "fallback": "Slipstream",
+      "color": "white"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "✧",
+     "color": "#3E3366"
+    },
+    "x": 214,
+    "y": "67 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_sk_mv",
+     "inverted": true
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.p.mv",
+      "fallback": "Slipstream",
+      "color": "white"
+     },
+     {
+      "translate": "stlboy.journal.locked.tip",
+      "fallback": "Locked: learn it in the constellation tree",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "✦",
+     "color": "#B9A4FF"
+    },
+    "x": 225,
+    "y": "67 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_sk_absorb"
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.p.absorb",
+      "fallback": "Matter Feast",
+      "color": "white"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "✧",
+     "color": "#3E3366"
+    },
+    "x": 225,
+    "y": "67 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_sk_absorb",
+     "inverted": true
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.p.absorb",
+      "fallback": "Matter Feast",
+      "color": "white"
+     },
+     {
+      "translate": "stlboy.journal.locked.tip",
+      "fallback": "Locked: learn it in the constellation tree",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "✦",
+     "color": "#B9A4FF"
+    },
+    "x": 236,
+    "y": "67 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_sk_anchor"
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.p.anchor",
+      "fallback": "Air Anchor",
+      "color": "white"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "✧",
+     "color": "#3E3366"
+    },
+    "x": 236,
+    "y": "67 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_sk_anchor",
+     "inverted": true
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.p.anchor",
+      "fallback": "Air Anchor",
+      "color": "white"
+     },
+     {
+      "translate": "stlboy.journal.locked.tip",
+      "fallback": "Locked: learn it in the constellation tree",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "translate": "stlboy.journal.card.trials",
+     "fallback": "Trials",
+     "color": "gold"
+    },
+    "x": 96,
+    "y": "82 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "scale": 0.85
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "$(stlboy:journal_gui_nt)/10",
+     "color": "gray"
+    },
+    "x": 259,
+    "y": "82 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "scale": 0.7
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "★",
+     "color": "#FFD27A"
+    },
+    "x": 148,
+    "y": "81 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_t_ring"
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.t.ring",
+      "fallback": "The Ring Run",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.memory.ring.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "☆",
+     "color": "#4A3F2A"
+    },
+    "x": 148,
+    "y": "81 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_t_ring",
+     "inverted": true
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.t.ring",
+      "fallback": "The Ring Run",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.memory.ring.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "★",
+     "color": "#FFD27A"
+    },
+    "x": 159,
+    "y": "81 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_t_meteor"
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.t.meteor",
+      "fallback": "Meteor Rain",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.memory.meteor.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "☆",
+     "color": "#4A3F2A"
+    },
+    "x": 159,
+    "y": "81 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_t_meteor",
+     "inverted": true
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.t.meteor",
+      "fallback": "Meteor Rain",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.memory.meteor.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "★",
+     "color": "#FFD27A"
+    },
+    "x": 170,
+    "y": "81 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_t_constellation"
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.t.constellation",
+      "fallback": "Constellations",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.memory.constellation.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "☆",
+     "color": "#4A3F2A"
+    },
+    "x": 170,
+    "y": "81 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_t_constellation",
+     "inverted": true
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.t.constellation",
+      "fallback": "Constellations",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.memory.constellation.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "★",
+     "color": "#FFD27A"
+    },
+    "x": 181,
+    "y": "81 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_t_motes"
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.t.motes",
+      "fallback": "The Hunger",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.memory.motes.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "☆",
+     "color": "#4A3F2A"
+    },
+    "x": 181,
+    "y": "81 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_t_motes",
+     "inverted": true
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.t.motes",
+      "fallback": "The Hunger",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.memory.motes.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "★",
+     "color": "#FFD27A"
+    },
+    "x": 192,
+    "y": "81 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_t_mirror"
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.t.mirror",
+      "fallback": "The Mirror",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.memory.mirror.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "☆",
+     "color": "#4A3F2A"
+    },
+    "x": 192,
+    "y": "81 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_t_mirror",
+     "inverted": true
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.t.mirror",
+      "fallback": "The Mirror",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.memory.mirror.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "★",
+     "color": "#FFD27A"
+    },
+    "x": 203,
+    "y": "81 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_t_echo"
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.t.echo",
+      "fallback": "Echo Siege",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.memory.echo.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "☆",
+     "color": "#4A3F2A"
+    },
+    "x": 203,
+    "y": "81 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_t_echo",
+     "inverted": true
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.t.echo",
+      "fallback": "Echo Siege",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.memory.echo.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "★",
+     "color": "#FFD27A"
+    },
+    "x": 214,
+    "y": "81 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_t_horizon"
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.t.horizon",
+      "fallback": "Event Horizon",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.memory.horizon.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "☆",
+     "color": "#4A3F2A"
+    },
+    "x": 214,
+    "y": "81 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_t_horizon",
+     "inverted": true
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.t.horizon",
+      "fallback": "Event Horizon",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.memory.horizon.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "★",
+     "color": "#FFD27A"
+    },
+    "x": 225,
+    "y": "81 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_t_wither"
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.t.wither",
+      "fallback": "The Wither",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.memory.wither.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "☆",
+     "color": "#4A3F2A"
+    },
+    "x": 225,
+    "y": "81 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_t_wither",
+     "inverted": true
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.t.wither",
+      "fallback": "The Wither",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.memory.wither.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "★",
+     "color": "#FFD27A"
+    },
+    "x": 236,
+    "y": "81 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_t_supernova"
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.t.supernova",
+      "fallback": "First Wormhole",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.memory.supernova.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "☆",
+     "color": "#4A3F2A"
+    },
+    "x": 236,
+    "y": "81 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_t_supernova",
+     "inverted": true
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.t.supernova",
+      "fallback": "First Wormhole",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.memory.supernova.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "★",
+     "color": "#FFD27A"
+    },
+    "x": 247,
+    "y": "81 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_t_dragon"
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.t.dragon",
+      "fallback": "The Dragon",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.memory.dragon.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "text": "☆",
+     "color": "#4A3F2A"
+    },
+    "x": 247,
+    "y": "81 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_t_dragon",
+     "inverted": true
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.t.dragon",
+      "fallback": "The Dragon",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.memory.dragon.fx",
+      "fallback": "",
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "✧ ",
+      "color": "yellow"
+     },
+     {
+      "translate": "stlboy.journal.offer",
+      "fallback": "Offering needed:",
+      "color": "yellow"
+     },
+     {
+      "text": " "
+     },
+     {
+      "translate": "stlboy.journal.o.astral",
+      "fallback": "Astral Crystal",
+      "color": "white"
+     }
+    ],
+    "x": 96,
+    "y": "98 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 192,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:and",
+     "conditions": [
+      {
+       "type": "apoli:resource",
+       "resource": "stlboy:stardust_rank",
+       "comparison": "==",
+       "compare_to": 2
+      },
+      {
+       "type": "apoli:resource",
+       "resource": "stlboy:stardust_lock_3",
+       "comparison": "==",
+       "compare_to": 0
+      }
+     ]
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.o.astral.tip",
+      "fallback": "Recipe: 4 amethyst shards, 2 glowstone dust, an ender pearl, a diamond. Needs the Memories of the Ring and the Meteor.",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "✧ ",
+      "color": "yellow"
+     },
+     {
+      "translate": "stlboy.journal.offer",
+      "fallback": "Offering needed:",
+      "color": "yellow"
+     },
+     {
+      "text": " "
+     },
+     {
+      "translate": "stlboy.journal.o.core",
+      "fallback": "Dead Star Core",
+      "color": "white"
+     }
+    ],
+    "x": 96,
+    "y": "98 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 192,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:and",
+     "conditions": [
+      {
+       "type": "apoli:resource",
+       "resource": "stlboy:stardust_rank",
+       "comparison": "==",
+       "compare_to": 4
+      },
+      {
+       "type": "apoli:resource",
+       "resource": "stlboy:stardust_lock_5",
+       "comparison": "==",
+       "compare_to": 0
+      }
+     ]
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.o.core.tip",
+      "fallback": "Recipe: a nether star, 3 netherite scraps, 2 blaze rods, magma cream, a ghast tear. Needs the Memories of the Constellations, the Hunger and the Echo.",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "✧ ",
+      "color": "yellow"
+     },
+     {
+      "translate": "stlboy.journal.offer",
+      "fallback": "Offering needed:",
+      "color": "yellow"
+     },
+     {
+      "text": " "
+     },
+     {
+      "translate": "stlboy.journal.o.echo",
+      "fallback": "Void Echo",
+      "color": "white"
+     }
+    ],
+    "x": 96,
+    "y": "98 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 192,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:and",
+     "conditions": [
+      {
+       "type": "apoli:resource",
+       "resource": "stlboy:stardust_rank",
+       "comparison": "==",
+       "compare_to": 5
+      },
+      {
+       "type": "apoli:resource",
+       "resource": "stlboy:stardust_lock_6",
+       "comparison": "==",
+       "compare_to": 0
+      }
+     ]
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.o.echo.tip",
+      "fallback": "Recipe: 4 echo shards, 2 eyes of ender, an amethyst block, a sculk catalyst. Needs the Memories of the Mirror and the Wither.",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "✧ ",
+      "color": "yellow"
+     },
+     {
+      "translate": "stlboy.journal.offer",
+      "fallback": "Offering needed:",
+      "color": "yellow"
+     },
+     {
+      "text": " "
+     },
+     {
+      "translate": "stlboy.journal.o.heart",
+      "fallback": "Supernova Heart",
+      "color": "white"
+     }
+    ],
+    "x": 96,
+    "y": "98 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 192,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:and",
+     "conditions": [
+      {
+       "type": "apoli:resource",
+       "resource": "stlboy:stardust_rank",
+       "comparison": "==",
+       "compare_to": 6
+      },
+      {
+       "type": "apoli:resource",
+       "resource": "stlboy:stardust_lock_7",
+       "comparison": "==",
+       "compare_to": 0
+      }
+     ]
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.o.heart.tip",
+      "fallback": "Recipe: dragon's breath, 2 nether stars, a heart of the sea, 2 netherite ingots, an echo shard, a totem. Needs the Memories of the Horizon and the Dragon.",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "✧ ",
+      "color": "yellow"
+     },
+     {
+      "translate": "stlboy.journal.offer",
+      "fallback": "Offering needed:",
+      "color": "yellow"
+     },
+     {
+      "text": " "
+     },
+     {
+      "translate": "stlboy.journal.offer10",
+      "fallback": "the ten Memories of Aster",
+      "color": "white"
+     }
+    ],
+    "x": 96,
+    "y": "98 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 192,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:and",
+     "conditions": [
+      {
+       "type": "apoli:resource",
+       "resource": "stlboy:stardust_rank",
+       "comparison": "==",
+       "compare_to": 9
+      },
+      {
+       "type": "apoli:resource",
+       "resource": "stlboy:stardust_lock_10",
+       "comparison": "==",
+       "compare_to": 0
+      }
+     ]
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.o.ten.tip",
+      "fallback": "No item here: awaken all ten Memories (every trial, the Wither, the Dragon, your first Wormhole) and the way opens by itself.",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "➤ ",
+      "color": "aqua"
+     },
+     {
+      "translate": "stlboy.journal.aim",
+      "fallback": "Trial sought at the next Fallen Altar:",
+      "color": "aqua"
+     },
+     {
+      "text": " "
+     },
+     {
+      "translate": "stlboy.journal.t.ring",
+      "fallback": "The Ring Run",
+      "color": "white",
+      "bold": true
+     }
+    ],
+    "x": 96,
+    "y": "112 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 160,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.jn",
+     "comparison": "==",
+     "compare_to": 1
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.aim.tip",
+      "fallback": "Use the arrows to pick another open trial: any order you like.",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "➤ ",
+      "color": "aqua"
+     },
+     {
+      "translate": "stlboy.journal.aim",
+      "fallback": "Trial sought at the next Fallen Altar:",
+      "color": "aqua"
+     },
+     {
+      "text": " "
+     },
+     {
+      "translate": "stlboy.journal.t.meteor",
+      "fallback": "Meteor Rain",
+      "color": "white",
+      "bold": true
+     }
+    ],
+    "x": 96,
+    "y": "112 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 160,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.jn",
+     "comparison": "==",
+     "compare_to": 2
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.aim.tip",
+      "fallback": "Use the arrows to pick another open trial: any order you like.",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "➤ ",
+      "color": "aqua"
+     },
+     {
+      "translate": "stlboy.journal.aim",
+      "fallback": "Trial sought at the next Fallen Altar:",
+      "color": "aqua"
+     },
+     {
+      "text": " "
+     },
+     {
+      "translate": "stlboy.journal.t.echo",
+      "fallback": "Echo Siege",
+      "color": "white",
+      "bold": true
+     }
+    ],
+    "x": 96,
+    "y": "112 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 160,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.jn",
+     "comparison": "==",
+     "compare_to": 3
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.aim.tip",
+      "fallback": "Use the arrows to pick another open trial: any order you like.",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "➤ ",
+      "color": "aqua"
+     },
+     {
+      "translate": "stlboy.journal.aim",
+      "fallback": "Trial sought at the next Fallen Altar:",
+      "color": "aqua"
+     },
+     {
+      "text": " "
+     },
+     {
+      "translate": "stlboy.journal.t.horizon",
+      "fallback": "Event Horizon",
+      "color": "white",
+      "bold": true
+     }
+    ],
+    "x": 96,
+    "y": "112 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 160,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.jn",
+     "comparison": "==",
+     "compare_to": 4
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.aim.tip",
+      "fallback": "Use the arrows to pick another open trial: any order you like.",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "➤ ",
+      "color": "aqua"
+     },
+     {
+      "translate": "stlboy.journal.aim",
+      "fallback": "Trial sought at the next Fallen Altar:",
+      "color": "aqua"
+     },
+     {
+      "text": " "
+     },
+     {
+      "translate": "stlboy.journal.t.constellation",
+      "fallback": "Constellations",
+      "color": "white",
+      "bold": true
+     }
+    ],
+    "x": 96,
+    "y": "112 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 160,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.jn",
+     "comparison": "==",
+     "compare_to": 5
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.aim.tip",
+      "fallback": "Use the arrows to pick another open trial: any order you like.",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "➤ ",
+      "color": "aqua"
+     },
+     {
+      "translate": "stlboy.journal.aim",
+      "fallback": "Trial sought at the next Fallen Altar:",
+      "color": "aqua"
+     },
+     {
+      "text": " "
+     },
+     {
+      "translate": "stlboy.journal.t.motes",
+      "fallback": "The Hunger",
+      "color": "white",
+      "bold": true
+     }
+    ],
+    "x": 96,
+    "y": "112 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 160,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.jn",
+     "comparison": "==",
+     "compare_to": 6
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.aim.tip",
+      "fallback": "Use the arrows to pick another open trial: any order you like.",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "➤ ",
+      "color": "aqua"
+     },
+     {
+      "translate": "stlboy.journal.aim",
+      "fallback": "Trial sought at the next Fallen Altar:",
+      "color": "aqua"
+     },
+     {
+      "text": " "
+     },
+     {
+      "translate": "stlboy.journal.t.mirror",
+      "fallback": "The Mirror",
+      "color": "white",
+      "bold": true
+     }
+    ],
+    "x": 96,
+    "y": "112 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 160,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.jn",
+     "comparison": "==",
+     "compare_to": 7
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.aim.tip",
+      "fallback": "Use the arrows to pick another open trial: any order you like.",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:button",
+    "x": 260,
+    "y": "110 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "width": 12,
+    "height": 12,
+    "text": {
+     "text": "◀"
+    },
+    "condition": {
+     "type": "apoli:and",
+     "conditions": [
+      {
+       "type": "apoli:scoreboard",
+       "objective": "stlboy.jn",
+       "comparison": ">=",
+       "compare_to": 1
+      },
+      {
+       "type": "apoli:scoreboard",
+       "objective": "stlboy.jn",
+       "comparison": "<=",
+       "compare_to": 7
+      }
+     ]
+    },
+    "action_on_press": {
+     "type": "apoli:execute_command",
+     "command": "function stlboy:shrine/cycle {d:-1}"
+    }
+   },
+   {
+    "type": "apoli:button",
+    "x": 274,
+    "y": "110 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "width": 12,
+    "height": 12,
+    "text": {
+     "text": "▶"
+    },
+    "condition": {
+     "type": "apoli:and",
+     "conditions": [
+      {
+       "type": "apoli:scoreboard",
+       "objective": "stlboy.jn",
+       "comparison": ">=",
+       "compare_to": 1
+      },
+      {
+       "type": "apoli:scoreboard",
+       "objective": "stlboy.jn",
+       "comparison": "<=",
+       "compare_to": 7
+      }
+     ]
+    },
+    "action_on_press": {
+     "type": "apoli:execute_command",
+     "command": "function stlboy:shrine/cycle {d:1}"
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "✦ ",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.journal.firm",
+      "fallback": "Stars of the Firmament",
+      "color": "gold"
+     },
+     {
+      "text": "  $(stlboy:firmament_stars)/12",
+      "color": "white"
+     }
+    ],
+    "x": 96,
+    "y": "98 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:and",
+     "conditions": [
+      {
+       "type": "apoli:resource",
+       "resource": "stlboy:stardust_rank",
+       "comparison": "==",
+       "compare_to": 10
+      },
+      {
+       "type": "apoli:resource",
+       "resource": "stlboy:stardust_total",
+       "comparison": ">=",
+       "compare_to": 25000
+      }
+     ]
+    },
+    "tooltip": [
+     {
+      "translate": "power.stlboy.firmament.description",
+      "fallback": "",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:image",
+    "texture_location": "stlboy:textures/gui/journal/bar_bg.png",
+    "x": 246,
+    "y": "98 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "width": 40,
+    "height": 7,
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:and",
+     "conditions": [
+      {
+       "type": "apoli:resource",
+       "resource": "stlboy:stardust_rank",
+       "comparison": "==",
+       "compare_to": 10
+      },
+      {
+       "type": "apoli:resource",
+       "resource": "stlboy:stardust_total",
+       "comparison": ">=",
+       "compare_to": 25000
+      }
+     ]
+    }
+   },
+   {
+    "type": "apoli:image",
+    "texture_location": "stlboy:textures/gui/journal/bar_fill.png",
+    "x": 246,
+    "y": "98 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "width": 40,
+    "height": 7,
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "condition": {
+     "type": "apoli:and",
+     "conditions": [
+      {
+       "type": "apoli:resource",
+       "resource": "stlboy:stardust_rank",
+       "comparison": "==",
+       "compare_to": 10
+      },
+      {
+       "type": "apoli:resource",
+       "resource": "stlboy:stardust_total",
+       "comparison": ">=",
+       "compare_to": 25000
+      }
+     ]
+    },
+    "progress": "stlboy:firmament_glow / 2500"
+   },
+   {
+    "type": "apoli:button",
+    "x": 10,
+    "y": "146 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "width": 76,
+    "height": 14,
+    "text": {
+     "translate": "stlboy.journal.reward",
+     "fallback": "✦ Reward waiting"
+    },
+    "text_color": "#FFD27A",
+    "condition": {
+     "type": "apoli:resource",
+     "resource": "stlboy:reward_gift",
+     "comparison": ">",
+     "compare_to": 0
+    },
+    "action_on_press": {
+     "type": "apoli:and",
+     "actions": [
+      {
+       "type": "apoli:close_gui",
+       "gui": "stlboy:journal"
+      },
+      {
+       "type": "apoli:open_gui",
+       "power": "stlboy:reward"
+      }
+     ]
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "➤ ",
+      "color": "aqua"
+     },
+     {
+      "translate": "stlboy.journal.next.well",
+      "fallback": "Next: learn Gravity Well to awaken The Hunger.",
+      "color": "aqua"
+     }
+    ],
+    "x": 96,
+    "y": "112 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 192,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.jn",
+     "comparison": "==",
+     "compare_to": 8
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "➤ ",
+      "color": "aqua"
+     },
+     {
+      "translate": "stlboy.journal.next.nova",
+      "fallback": "Next: learn White Hole to awaken The Mirror.",
+      "color": "aqua"
+     }
+    ],
+    "x": 96,
+    "y": "112 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 192,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.jn",
+     "comparison": "==",
+     "compare_to": 9
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "➤ ",
+      "color": "aqua"
+     },
+     {
+      "translate": "stlboy.journal.next.dust",
+      "fallback": "Next: gather Stardust — hunt, fly, burn the night.",
+      "color": "aqua"
+     }
+    ],
+    "x": 96,
+    "y": "112 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 192,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.jn",
+     "comparison": "==",
+     "compare_to": 10
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "➤ ",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.journal.next.end",
+      "fallback": "Firmament. Carry the light to 25,000 Stardust, then light your own stars: one every 2,500.",
+      "color": "gold"
+     }
+    ],
+    "x": 96,
+    "y": "112 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 192,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.jn",
+     "comparison": "==",
+     "compare_to": 11
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "➤ ",
+      "color": "aqua"
+     },
+     {
+      "translate": "stlboy.journal.next.class",
+      "fallback": "Next: swear your class. Open the Skill Tree",
+      "color": "aqua"
+     },
+     {
+      "text": " [",
+      "color": "aqua"
+     },
+     {
+      "keybind": "key.apoli.skill_tree",
+      "color": "white",
+      "bold": true
+     },
+     {
+      "text": "]",
+      "color": "aqua"
+     }
+    ],
+    "x": 96,
+    "y": "112 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 192,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:and",
+     "conditions": [
+      {
+       "type": "apoli:scoreboard",
+       "objective": "stlboy.jn",
+       "comparison": "==",
+       "compare_to": 12
+      },
+      {
+       "type": "apoli:and",
+       "conditions": [
+        {
+         "type": "apoli:has_command_tag",
+         "command_tag": "stlboy_cls_nebula",
+         "inverted": true
+        },
+        {
+         "type": "apoli:has_command_tag",
+         "command_tag": "stlboy_cls_sun",
+         "inverted": true
+        },
+        {
+         "type": "apoli:has_command_tag",
+         "command_tag": "stlboy_cls_neptune",
+         "inverted": true
+        },
+        {
+         "type": "apoli:has_command_tag",
+         "command_tag": "stlboy_cls_aurora",
+         "inverted": true
+        },
+        {
+         "type": "apoli:has_command_tag",
+         "command_tag": "stlboy_cls_betelgeuse",
+         "inverted": true
+        }
+       ]
+      }
+     ]
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.next.class.tip",
+      "fallback": "Five classes, one point each. Pick the one that matches how you like to play.",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "➤ ",
+      "color": "aqua"
+     },
+     {
+      "translate": "stlboy.journal.next.sp",
+      "fallback": "Next: spend your Skill Points",
+      "color": "aqua"
+     },
+     {
+      "text": " ($(stlboy:journal_gui_sp))",
+      "color": "white"
+     },
+     {
+      "text": " — ",
+      "color": "aqua"
+     },
+     {
+      "translate": "stlboy.journal.next.sp2",
+      "fallback": "Skill Tree",
+      "color": "aqua"
+     },
+     {
+      "text": " [",
+      "color": "aqua"
+     },
+     {
+      "keybind": "key.apoli.skill_tree",
+      "color": "white",
+      "bold": true
+     },
+     {
+      "text": "]",
+      "color": "aqua"
+     }
+    ],
+    "x": 96,
+    "y": "112 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 192,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:and",
+     "conditions": [
+      {
+       "type": "apoli:scoreboard",
+       "objective": "stlboy.jn",
+       "comparison": "==",
+       "compare_to": 12
+      },
+      {
+       "type": "apoli:or",
+       "conditions": [
+        {
+         "type": "apoli:has_command_tag",
+         "command_tag": "stlboy_cls_nebula"
+        },
+        {
+         "type": "apoli:has_command_tag",
+         "command_tag": "stlboy_cls_sun"
+        },
+        {
+         "type": "apoli:has_command_tag",
+         "command_tag": "stlboy_cls_neptune"
+        },
+        {
+         "type": "apoli:has_command_tag",
+         "command_tag": "stlboy_cls_aurora"
+        },
+        {
+         "type": "apoli:has_command_tag",
+         "command_tag": "stlboy_cls_betelgeuse"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "➤ ",
+      "color": "aqua"
+     },
+     {
+      "translate": "stlboy.journal.next.offer",
+      "fallback": "Next: craft the",
+      "color": "aqua"
+     },
+     {
+      "text": " "
+     },
+     {
+      "translate": "stlboy.journal.o.astral",
+      "fallback": "Astral Crystal",
+      "color": "white",
+      "bold": true
+     },
+     {
+      "text": " "
+     },
+     {
+      "translate": "stlboy.journal.next.offer2",
+      "fallback": "and right-click with it in hand.",
+      "color": "aqua"
+     }
+    ],
+    "x": 96,
+    "y": "112 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 192,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:and",
+     "conditions": [
+      {
+       "type": "apoli:scoreboard",
+       "objective": "stlboy.jn",
+       "comparison": "==",
+       "compare_to": 13
+      },
+      {
+       "type": "apoli:resource",
+       "resource": "stlboy:stardust_rank",
+       "comparison": "==",
+       "compare_to": 2
+      }
+     ]
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.o.astral.tip",
+      "fallback": "Recipe: 4 amethyst shards, 2 glowstone dust, an ender pearl, a diamond. Needs the Memories of the Ring and the Meteor.",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "➤ ",
+      "color": "aqua"
+     },
+     {
+      "translate": "stlboy.journal.next.offer",
+      "fallback": "Next: craft the",
+      "color": "aqua"
+     },
+     {
+      "text": " "
+     },
+     {
+      "translate": "stlboy.journal.o.core",
+      "fallback": "Dead Star Core",
+      "color": "white",
+      "bold": true
+     },
+     {
+      "text": " "
+     },
+     {
+      "translate": "stlboy.journal.next.offer2",
+      "fallback": "and right-click with it in hand.",
+      "color": "aqua"
+     }
+    ],
+    "x": 96,
+    "y": "112 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 192,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:and",
+     "conditions": [
+      {
+       "type": "apoli:scoreboard",
+       "objective": "stlboy.jn",
+       "comparison": "==",
+       "compare_to": 13
+      },
+      {
+       "type": "apoli:resource",
+       "resource": "stlboy:stardust_rank",
+       "comparison": "==",
+       "compare_to": 4
+      }
+     ]
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.o.core.tip",
+      "fallback": "Recipe: a nether star, 3 netherite scraps, 2 blaze rods, magma cream, a ghast tear. Needs the Memories of the Constellations, the Hunger and the Echo.",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "➤ ",
+      "color": "aqua"
+     },
+     {
+      "translate": "stlboy.journal.next.offer",
+      "fallback": "Next: craft the",
+      "color": "aqua"
+     },
+     {
+      "text": " "
+     },
+     {
+      "translate": "stlboy.journal.o.echo",
+      "fallback": "Void Echo",
+      "color": "white",
+      "bold": true
+     },
+     {
+      "text": " "
+     },
+     {
+      "translate": "stlboy.journal.next.offer2",
+      "fallback": "and right-click with it in hand.",
+      "color": "aqua"
+     }
+    ],
+    "x": 96,
+    "y": "112 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 192,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:and",
+     "conditions": [
+      {
+       "type": "apoli:scoreboard",
+       "objective": "stlboy.jn",
+       "comparison": "==",
+       "compare_to": 13
+      },
+      {
+       "type": "apoli:resource",
+       "resource": "stlboy:stardust_rank",
+       "comparison": "==",
+       "compare_to": 5
+      }
+     ]
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.o.echo.tip",
+      "fallback": "Recipe: 4 echo shards, 2 eyes of ender, an amethyst block, a sculk catalyst. Needs the Memories of the Mirror and the Wither.",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "➤ ",
+      "color": "aqua"
+     },
+     {
+      "translate": "stlboy.journal.next.offer",
+      "fallback": "Next: craft the",
+      "color": "aqua"
+     },
+     {
+      "text": " "
+     },
+     {
+      "translate": "stlboy.journal.o.heart",
+      "fallback": "Supernova Heart",
+      "color": "white",
+      "bold": true
+     },
+     {
+      "text": " "
+     },
+     {
+      "translate": "stlboy.journal.next.offer2",
+      "fallback": "and right-click with it in hand.",
+      "color": "aqua"
+     }
+    ],
+    "x": 96,
+    "y": "112 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 192,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:and",
+     "conditions": [
+      {
+       "type": "apoli:scoreboard",
+       "objective": "stlboy.jn",
+       "comparison": "==",
+       "compare_to": 13
+      },
+      {
+       "type": "apoli:resource",
+       "resource": "stlboy:stardust_rank",
+       "comparison": "==",
+       "compare_to": 6
+      }
+     ]
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.o.heart.tip",
+      "fallback": "Recipe: dragon's breath, 2 nether stars, a heart of the sea, 2 netherite ingots, an echo shard, a totem. Needs the Memories of the Horizon and the Dragon.",
+      "color": "gray"
+     }
+    ]
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "➤ ",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.journal.next.wither",
+      "fallback": "Next: defeat the Wither to awaken its Memory.",
+      "color": "gold"
+     }
+    ],
+    "x": 96,
+    "y": "112 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 192,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.jn",
+     "comparison": "==",
+     "compare_to": 14
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "➤ ",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.journal.next.dragon",
+      "fallback": "Next: defeat the Ender Dragon to awaken its Memory.",
+      "color": "gold"
+     }
+    ],
+    "x": 96,
+    "y": "112 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 192,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.jn",
+     "comparison": "==",
+     "compare_to": 15
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": [
+     "",
+     {
+      "text": "➤ ",
+      "color": "gold"
+     },
+     {
+      "translate": "stlboy.journal.next.wormhole",
+      "fallback": "Next: crash your White Hole into your Black Hole. Your first Wormhole awakens a Memory.",
+      "color": "gold"
+     }
+    ],
+    "x": 96,
+    "y": "112 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 192,
+    "scale": 0.8,
+    "condition": {
+     "type": "apoli:scoreboard",
+     "objective": "stlboy.jn",
+     "comparison": "==",
+     "compare_to": 16
+    }
+   },
+   {
+    "type": "apoli:text",
+    "text": {
+     "translate": "stlboy.journal.shower",
+     "fallback": "☄ Meteor shower tonight: +1 Stardust per kill after dark",
+     "color": "#FFD27A"
+    },
+    "x": 96,
+    "y": "134 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "alpha": "clamp(stlboy:journal_gui_anim / 6, 0, 1)",
+    "width": 192,
+    "scale": 0.75,
+    "condition": {
+     "type": "apoli:has_command_tag",
+     "command_tag": "stlboy_shower"
+    }
+   },
+   {
+    "type": "apoli:button",
+    "anchor": "bottom_right",
+    "x": -84,
+    "y": "-8 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "width": 72,
+    "height": 14,
+    "text": {
+     "translate": "stlboy.journal.btn.details",
+     "fallback": "Details"
+    },
+    "tooltip": [
+     {
+      "translate": "stlboy.journal.btn.details.tip",
+      "fallback": "The full journal, in the chat",
+      "color": "gray"
+     }
+    ],
+    "action_on_press": {
+     "type": "apoli:and",
+     "actions": [
+      {
+       "type": "apoli:close_gui",
+       "gui": "stlboy:journal"
+      },
+      {
+       "type": "apoli:execute_command",
+       "command": "scoreboard players operation #own stlboy.tmp = @s stlboy.sid"
+      },
+      {
+       "type": "apoli:execute_command",
+       "command": "function stlboy:journal/open"
+      }
+     ]
+    }
+   },
+   {
+    "type": "apoli:button",
+    "anchor": "bottom_right",
+    "x": -8,
+    "y": "-8 + 12 * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1)) * (1 - clamp(stlboy:journal_gui_anim / 8, 0, 1))",
+    "width": 72,
+    "height": 14,
+    "text": {
+     "translate": "stlboy.journal.btn.close",
+     "fallback": "Close"
+    },
+    "action_on_press": {
+     "type": "apoli:and",
+     "actions": [
+      {
+       "type": "apoli:execute_command",
+       "command": "playsound stlboy:cosmic.off player @s ~ ~ ~ 0.3 1.4"
+      },
+      {
+       "type": "apoli:close_gui",
+       "gui": "stlboy:journal"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

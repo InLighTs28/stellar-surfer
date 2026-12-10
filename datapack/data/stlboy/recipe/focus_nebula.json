@@ -29,11 +29,13 @@
    "minecraft:rarity": "epic",
    "minecraft:max_stack_size": 1,
    "minecraft:lore": [
-    "{\"translate\": \"item.stlboy.focus_nebula.lore1\", \"fallback\": \"A shard of the dark between stars. It hums in the off hand.\", \"italic\": false, \"color\": \"gray\"}",
-    "{\"translate\": \"item.stlboy.focus_nebula.lore2\", \"fallback\": \"Eldritch, Ender, cast time - Hazen shadow\", \"italic\": false, \"color\": \"light_purple\"}",
-    "{\"translate\": \"item.stlboy.focus_nebula.lore3\", \"fallback\": \"Nebula: mana flows while your feet leave the ground\", \"italic\": false, \"color\": \"gold\"}",
-    "{\"translate\": \"item.stlboy.focus_nebula.lore4\", \"fallback\": \"Quiet steps, softer falls\", \"italic\": false, \"color\": \"aqua\"}",
-    "{\"translate\": \"item.stlboy.focus.offhand\", \"fallback\": \"Hold it in the off hand (Stellar Surfer)\", \"italic\": true, \"color\": \"dark_gray\"}"
+    "{\"translate\": \"item.stlboy.focus_nebula.lore1\", \"fallback\": \"A shard of the dark between stars. It hums in the off hand.\", \"italic\": true, \"color\": \"gray\"}",
+    "{\"translate\": \"item.stlboy.focus.head\", \"fallback\": \"In the off hand (Stellar Surfer, Rank 2+):\", \"italic\": false, \"color\": \"gray\"}",
+    "{\"translate\": \"item.stlboy.focus_nebula.s1\", \"fallback\": \"+7.5% Eldritch, Ender and Shadow (Hazen) spell power\", \"italic\": false, \"color\": \"blue\"}",
+    "{\"translate\": \"item.stlboy.focus_nebula.s2\", \"fallback\": \"+4% cast time reduction\", \"italic\": false, \"color\": \"blue\"}",
+    "{\"translate\": \"item.stlboy.focus_nebula.s3\", \"fallback\": \"+0.3 sneaking speed, +3 safe fall distance\", \"italic\": false, \"color\": \"blue\"}",
+    "{\"translate\": \"item.stlboy.focus_nebula.s4\", \"fallback\": \"-2 armor\", \"italic\": false, \"color\": \"red\"}",
+    "{\"translate\": \"item.stlboy.focus_nebula.s5\", \"fallback\": \"Nebula class: spell bonuses doubled, +30% mana regen on the ground\", \"italic\": false, \"color\": \"gold\"}"
    ]
   }
  },

@@ -1,37 +1,57 @@
 {
-  "replace": true,
-  "values": [
-    {
-      "id": "minecraft:amethyst_shard",
-      "required": false
-    },
-    {
-      "id": "minecraft:ender_pearl",
-      "required": false
-    },
-    {
-      "id": "minecraft:blaze_powder",
-      "required": false
-    },
-    {
-      "id": "minecraft:prismarine_shard",
-      "required": false
-    },
-    {
-      "id": "minecraft:breeze_rod",
-      "required": false
-    },
-    {
-      "id": "minecraft:wind_charge",
-      "required": false
-    },
-    {
-      "id": "minecraft:emerald",
-      "required": false
-    },
-    {
-      "id": "minecraft:magma_cream",
-      "required": false
-    }
-  ]
+ "replace": true,
+ "values": [
+  {
+   "id": "minecraft:amethyst_shard",
+   "required": false
+  },
+  {
+   "id": "minecraft:ender_pearl",
+   "required": false
+  },
+  {
+   "id": "minecraft:blaze_powder",
+   "required": false
+  },
+  {
+   "id": "minecraft:prismarine_shard",
+   "required": false
+  },
+  {
+   "id": "minecraft:breeze_rod",
+   "required": false
+  },
+  {
+   "id": "minecraft:wind_charge",
+   "required": false
+  },
+  {
+   "id": "minecraft:emerald",
+   "required": false
+  },
+  {
+   "id": "minecraft:magma_cream",
+   "required": false
+  },
+  {
+   "id": "astralsorcery:rock_crystal",
+   "required": false
+  },
+  {
+   "id": "astralsorcery:resonating_gem",
+   "required": false
+  },
+  {
+   "id": "stellaris:meteorite",
+   "required": false
+  },
+  {
+   "id": "ad_astra:cheese",
+   "required": false
+  },
+  {
+   "id": "stellaris:cheese",
+   "required": false
+  }
+ ]
 }

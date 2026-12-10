@@ -1,0 +1,60 @@
+{
+ "type": "apoli:multiple",
+ "name": {
+  "translate": "power.stlboy.firmament.name",
+  "fallback": "Stars of the Firmament"
+ },
+ "description": {
+  "translate": "power.stlboy.firmament.description",
+  "fallback": "Past Rank 10 and 25,000 Stardust, every 2,500 more lights a star of your own in the Firmament (12 at most). Each one: +1.5% cosmic damage."
+ },
+ "glow": {
+  "type": "apoli:resource",
+  "min": 0,
+  "max": 2500,
+  "start_value": 0,
+  "hud_render": {
+   "should_render": false
+  }
+ },
+ "stars": {
+  "type": "apoli:resource",
+  "min": 0,
+  "max": 12,
+  "start_value": 0,
+  "hud_render": {
+   "should_render": false
+  }
+ },
+ "light": {
+  "type": "apoli:action_over_time",
+  "interval": 5,
+  "condition": {
+   "type": "apoli:resource",
+   "resource": "stlboy:firmament_glow",
+   "comparison": ">=",
+   "compare_to": 2500
+  },
+  "entity_action": {
+   "type": "apoli:execute_command",
+   "command": "function stlboy:firmament/star"
+  }
+ },
+ "power": {
+  "type": "apoli:modify_damage_dealt",
+  "condition": {
+   "type": "apoli:resource",
+   "resource": "stlboy:firmament_stars",
+   "comparison": ">",
+   "compare_to": 0
+  },
+  "damage_condition": {
+   "type": "apoli:type",
+   "damage_type": "stlboy:cosmic"
+  },
+  "modifier": {
+   "operation": "multiply_total_multiplicative",
+   "value": "0.015 * stlboy:firmament_stars"
+  }
+ }
+}

@@ -1,7 +1,7 @@
 {
  "type": "apoli:multiple",
  "skill": {
-  "parent": "stlboy:sk_bet_shell",
+  "parent": "stlboy:sk_self_guard",
   "icon": {
    "item": "minecraft:anvil"
   },

@@ -1,3 +1,4 @@
+# Chaque tick pendant une epreuve : echec hors Overworld, a la mort ou loin de l'arene, sinon tick de l'epreuve stlboy.tr (1..7) (en tant que le joueur, depuis cosmic_fx)
 execute unless dimension minecraft:overworld run return run function stlboy:trial/fail
 # mort pendant l'epreuve, ou trop loin de l'arene : l'epreuve est ratee (on ne peut plus la valider de loin)
 execute if score @s stlboy.trd matches 1.. run return run function stlboy:trial/fail

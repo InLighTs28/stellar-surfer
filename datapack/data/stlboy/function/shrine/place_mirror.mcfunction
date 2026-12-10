@@ -1,3 +1,4 @@
+# Construit le Sanctuaire du Miroir ici : arche, faisceau, zone cliquable, coeur de la mer flottant, nom
 function stlboy:shrine/arch_mirror
 function stlboy:shrine/beam
 summon minecraft:interaction ~ ~ ~ {width:1.6f,height:2.6f,response:1b,Tags:["stlboy_shrine","stlboy_shr_mirror","stlboy_shr_new"]}

@@ -1,0 +1,76 @@
+{
+ "type": "apoli:multiple",
+ "skill": {
+  "parent": "stlboy:cls_neptune",
+  "icon": {
+   "item": "minecraft:end_crystal"
+  },
+  "cost": 2,
+  "frame": "goal",
+  "condition": {
+   "type": "apoli:resource",
+   "resource": "stlboy:stardust_rank",
+   "comparison": ">=",
+   "compare_to": 3
+  },
+  "order": 5,
+  "placement": [
+   0.16,
+   2.93
+  ],
+  "excludes": [
+   "stlboy:sk_nep_style_well"
+  ]
+ },
+ "name": {
+  "translate": "power.stlboy.sk_nep_style_fount.name",
+  "fallback": "White Fountain"
+ },
+ "description": {
+  "translate": "power.stlboy.sk_nep_style_fount.description",
+  "fallback": "White Fountain"
+ },
+ "badges": [
+  {
+   "type": "origins:tooltip",
+   "sprite": "stlboy:textures/gui/badge/skill.png",
+   "text": {
+    "translate": "badge.stlboy.sk_nep_style_fount.0",
+    "fallback": "White Fountain"
+   }
+  }
+ ],
+ "mark": {
+  "type": "apoli:action_on_callback",
+  "entity_action_gained": {
+   "type": "apoli:and",
+   "actions": [
+    {
+     "type": "apoli:execute_command",
+     "command": "tag @s add stlboy_style_fount"
+    },
+    {
+     "type": "apoli:execute_command",
+     "command": "playsound stlboy:cosmic.ring player @s ~ ~ ~ 0.63 1.12"
+    },
+    {
+     "type": "apoli:execute_command",
+     "command": "playsound stlboy:cosmic.sparkle player @s ~ ~ ~ 0.56 1.02"
+    },
+    {
+     "type": "apoli:execute_command",
+     "command": "particle apoli:custom{texture:\"stlboy:textures/particle/twinkle.png\",lifetime:20,lifetime_variation:5,size:0.14f,size_variation:0.042f,end_size:0.0f,color:\"#F4F8FFFF\",end_color:\"#B07CFF00\",friction:0.92f,gravity:0.0f,physics:false,emissive:true,blend:\"translucent\",easing:\"ease_out_quad\",roll:\"rUni(0, 360)\",roll_speed:\"rNor(0, 3)\"} ~ ~1 ~ 0.35 0.6 0.35 0.06 14"
+    }
+   ]
+  },
+  "entity_action_lost": {
+   "type": "apoli:and",
+   "actions": [
+    {
+     "type": "apoli:execute_command",
+     "command": "tag @s remove stlboy_style_fount"
+    }
+   ]
+  }
+ }
+}

@@ -18,7 +18,7 @@
    },
    {
     "type": "apoli:command",
-    "command": "execute if entity @e[type=marker,tag=stlboy_sn,distance=..7]",
+    "command": "execute if entity @e[type=marker,tag=stlboy_sn,distance=..9]",
     "comparison": ">=",
     "compare_to": 1
    }
