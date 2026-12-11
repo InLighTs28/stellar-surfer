@@ -7,14 +7,6 @@ tag @s remove stlboy_compat
 tag @s remove stlboy_compat2
 tag @s remove stlboy_compat3
 tag @s remove stlboy_compat4
-# pouvoirs de compat accordes a part (source stlboy:compat) : un ex-Surfer ne doit pas les garder
-power revoke @s stlboy:compat_irons stlboy:compat
-power revoke @s stlboy:compat_hazen stlboy:compat
-power revoke @s stlboy:compat_temp stlboy:compat
-power revoke @s stlboy:compat_thermoo stlboy:compat
-power revoke @s stlboy:focus stlboy:compat
-power revoke @s stlboy:focus_irons stlboy:compat
-power revoke @s stlboy:focus_hazen stlboy:compat
 tag @s remove stlboy_dying
 tag @s remove stlboy_free
 tag @s remove stlboy_frozen
