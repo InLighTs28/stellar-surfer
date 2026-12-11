@@ -143,6 +143,12 @@ scoreboard objectives add stlboy.bqz dummy
 scoreboard objectives add stlboy.blast dummy
 scoreboard objectives add stlboy.bstk dummy
 scoreboard objectives add stlboy.bcd dummy
+# 1.2.9 : elan du Souffle stellaire - position a la pulsation precedente (mm), instant, pulsations immobiles
+scoreboard objectives add stlboy.mvx dummy
+scoreboard objectives add stlboy.mvy dummy
+scoreboard objectives add stlboy.mvz dummy
+scoreboard objectives add stlboy.mvt dummy
+scoreboard objectives add stlboy.still dummy
 # 1.2.8 : journal en fenetre, dialogue des sanctuaires, gamerules (miroir dans stlboy.pack)
 scoreboard objectives add stlboy.jn dummy
 scoreboard objectives add stlboy.tq dummy

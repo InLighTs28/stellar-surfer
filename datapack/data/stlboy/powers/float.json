@@ -3037,7 +3037,7 @@
    "actions": [
     {
      "type": "apoli:execute_command",
-     "command": "playsound minecraft:block.conduit.ambient.short player @a ~ ~ ~ 0.22 1.4"
+     "command": "playsound stlboy:cosmic.glide player @a ~ ~ ~ 0.3 0.95"
     },
     {
      "type": "apoli:execute_command",

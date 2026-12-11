@@ -7,6 +7,29 @@ Format: one section per version, newest first. `DP` = datapack, `RP` = resource 
 
 ---
 
+## [1.2.9] — 2026-12-11
+
+### Datapack
+#### Combat rewards movement
+- **Stellar Breath now feeds on momentum.** Moving fast (1.5 blocks or more between two pulses) adds +0.1 damage per pulse. Nearly standing still halves the damage and removes the flight bonus. After 1 second without moving, the beam stops hurting (no damage, no constellation stars, no prism) until you move again. Hovering above a target and lasering it forever is over.
+
+#### Origin screen
+- The origin description is rewritten in a more mysterious tone, and the ROLE / POWERS / PATH / IMMUNITIES / WEAKNESS summary box is gone. The badges below still give the clear facts.
+
+#### Fixes
+- Losing the Stellar Surfer origin cleans everything up again: the cleanup function failed to load since 1.2.8, so an ex-Surfer kept some tags and compatibility powers.
+
+### Resource pack
+- New, softer **flight and hover sound** (a stellar wind) instead of the resonance + conduit mix, played a little less often to avoid the phasing effect.
+- Texts (EN/FR): the new origin description, and the message shown when a still beam fades.
+
+### Mod
+- Contains datapack 1.2.9 and resource pack 1.2.9: Stellar Breath rewards movement, softer flight sound, new origin description, origin cleanup fix.
+- Built against Apoli 1.147.0 and Origins 1.55.0.
+
+
+---
+
 ## [1.2.8] — 2026-12-10 — "Living Sky"
 
 ### Datapack

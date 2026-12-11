@@ -30,7 +30,7 @@
    "sprite": "stlboy:textures/gui/badge/swap.png",
    "text": {
     "translate": "badge.stlboy.stellar_breath.3",
-    "fallback": "§7While flying: §f×1.5 damage§7, a wider beam, +3 blocks of range; your heading locks as you fire (comet-like)."
+    "fallback": "§7While flying: §f×1.5 damage§7, a wider beam, +3 blocks of range; your heading locks as you fire (comet-like). Standing still halves the damage, then stops it after 1 s: keep moving."
    }
   }
  ],

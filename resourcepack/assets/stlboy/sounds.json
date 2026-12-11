@@ -57,6 +57,16 @@
    }
   ]
  },
+ "cosmic.glide": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "stlboy:cosmic/glide",
+    "stream": false
+   }
+  ],
+  "subtitle": "subtitles.stlboy.cosmic.glide"
+ },
  "cosmic.hum": {
   "replace": true,
   "sounds": [

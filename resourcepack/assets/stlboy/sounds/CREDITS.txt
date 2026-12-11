@@ -10,3 +10,5 @@ Pixabay Content License:
 - "Star Shower" by SoundReality
 - "Ethereal Choir Voices" by yodguard
 - "Simple Swoosh" by zehendrew
+
+cosmic/glide.ogg (soft flight / float wind, 1.2.9) is synthesized with ffmpeg (filtered pink noise and two quiet sine tones), no sample.

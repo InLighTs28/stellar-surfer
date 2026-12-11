@@ -1,9 +1,9 @@
 # Index des fonctions (genere par doc_index.py, ne pas editer a la main)
 
-619 fonctions dans `data/stlboy/function/`. La phrase de chaque ligne est la premiere ligne (`# ...`) du fichier.
+621 fonctions dans `data/stlboy/function/`. La phrase de chaque ligne est la premiere ligne (`# ...`) du fichier.
 Un nom qui finit par `_m` est une **fonction macro** (lignes `$...`, appelee avec `function ... with storage ...` ou `{cle:valeur}`).
 
-## breath/ (93)
+## breath/ (95)
 
 - `stlboy:breath/beam` : Rayon (en tant que le joueur, chaque tick de tir)
 - `stlboy:breath/beam_die1` : Extinction du rayon, etape 1 (en tant qu'une piece)
@@ -42,6 +42,8 @@ Un nom qui finit par `_m` est une **fonction macro** (lignes `$...`, appelee ave
 - `stlboy:breath/lose` : Cette cible n'est plus touchee : sa constellation s'eteint (en tant que la cible)
 - `stlboy:breath/measure` : Mesure la hitbox de la cible au quart de bloc pres (en tant que la cible)
 - `stlboy:breath/miss` : Rate : toutes les constellations s'eteignent (en tant que le joueur)
+- `stlboy:breath/momentum` : Elan du Souffle stellaire : le combat recompense le mouvement (en tant que le joueur, a chaque pulsation = 0,25 s).
+- `stlboy:breath/momentum_store` : Elan : memorise la position et l'instant de cette pulsation (en tant que le joueur)
 - `stlboy:breath/new_target` : Nouvelle cible : identifiant propre, compteur d'etoiles a zero (en tant que la cible)
 - `stlboy:breath/orbit` : Chaque constellation tourne lentement autour de sa propre cible (en tant que le joueur)
 - `stlboy:breath/orbit_m` : Place les etoiles puis oriente les traits (macro, en tant que la cible)

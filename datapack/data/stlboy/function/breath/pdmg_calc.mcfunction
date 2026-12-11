@@ -11,3 +11,7 @@ execute if score #fly stlboy.tmp matches 1 run scoreboard players operation #pd 
 execute if entity @a[tag=stlboy_surfer,predicate=stlboy:owner,tag=stlboy_sk_hunter,limit=1] run scoreboard players add #pd stlboy.tmp 2
 execute if entity @a[tag=stlboy_surfer,predicate=stlboy:owner,tag=stlboy_sk_comb,limit=1] if predicate stlboy:on_fire run scoreboard players add #pd stlboy.tmp 1
 execute if entity @a[tag=stlboy_surfer,predicate=stlboy:owner,tag=stlboy_sk_photo,limit=1] run scoreboard players add #pd stlboy.tmp 1
+# Elan (breath/momentum) : rapide = +0,1 degat, immobile = moitie (au moins 1)
+execute if score #mv stlboy.tmp matches 3 run scoreboard players add #pd stlboy.tmp 1
+execute if score #mv stlboy.tmp matches ..1 run scoreboard players operation #pd stlboy.tmp /= #c2 stlboy.tmp
+execute if score #pd stlboy.tmp matches ..0 run scoreboard players set #pd stlboy.tmp 1

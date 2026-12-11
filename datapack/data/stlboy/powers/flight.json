@@ -2789,7 +2789,7 @@
  },
  "wind_slow": {
   "type": "apoli:action_over_time",
-  "interval": 30,
+  "interval": 40,
   "condition": {
    "type": "apoli:and",
    "conditions": [
@@ -2818,18 +2818,14 @@
    "actions": [
     {
      "type": "apoli:execute_command",
-     "command": "playsound stlboy:cosmic.resonate player @a ~ ~ ~ 0.24 0.9"
-    },
-    {
-     "type": "apoli:execute_command",
-     "command": "playsound minecraft:block.conduit.ambient.short player @s ~ ~ ~ 0.15 1.6"
+     "command": "playsound stlboy:cosmic.glide player @a ~ ~ ~ 0.35 0.9"
     }
    ]
   }
  },
  "wind_mid": {
   "type": "apoli:action_over_time",
-  "interval": 20,
+  "interval": 34,
   "condition": {
    "type": "apoli:and",
    "conditions": [
@@ -2858,18 +2854,14 @@
    "actions": [
     {
      "type": "apoli:execute_command",
-     "command": "playsound stlboy:cosmic.resonate player @a ~ ~ ~ 0.32 1.05"
-    },
-    {
-     "type": "apoli:execute_command",
-     "command": "playsound stlboy:cosmic.hum player @s ~ ~ ~ 0.14 1.23"
+     "command": "playsound stlboy:cosmic.glide player @a ~ ~ ~ 0.42 1.0"
     }
    ]
   }
  },
  "wind_fast": {
   "type": "apoli:action_over_time",
-  "interval": 12,
+  "interval": 28,
   "condition": {
    "type": "apoli:and",
    "conditions": [
@@ -2892,11 +2884,7 @@
    "actions": [
     {
      "type": "apoli:execute_command",
-     "command": "playsound stlboy:cosmic.resonate player @a ~ ~ ~ 0.42 1.15"
-    },
-    {
-     "type": "apoli:execute_command",
-     "command": "playsound stlboy:cosmic.hum player @s ~ ~ ~ 0.1 1.2"
+     "command": "playsound stlboy:cosmic.glide player @a ~ ~ ~ 0.5 1.12"
     }
    ]
   }
