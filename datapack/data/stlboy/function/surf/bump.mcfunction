@@ -1,6 +1,7 @@
 # Surf : heurter un mur, un arbre, un plafond (en tant que le Surfer, chaque tick ou le surf le propulse).
 # On compare la vitesse voulue par le surf (resources flight_vx/vy/vz, en millieme de bloc/tick) au deplacement reel
-# (position du serveur). Bloque a moins de 45 % pendant 2 ticks d'affilee = collision -> surf/crash.
+# (position du serveur). Bloque a moins de 45 % pendant 2 ticks d affilee ET un bloc touche du cote ou il pousse
+# (surf.wall_hit, drapeaux poses par flight.json) = collision -> surf/crash. Sans bloc, c est du lag serveur.
 execute store result score #px stlboy.tmp run data get entity @s Pos[0] 1000
 execute store result score #py stlboy.tmp run data get entity @s Pos[1] 1000
 execute store result score #pz stlboy.tmp run data get entity @s Pos[2] 1000
@@ -41,5 +42,5 @@ scoreboard players operation #w45 stlboy.tmp *= #c45 stlboy.tmp
 execute if score #want stlboy.tmp matches 300.. if score #g100 stlboy.tmp < #w45 stlboy.tmp run scoreboard players add @s stlboy.bstk 1
 execute unless score #want stlboy.tmp matches 300.. run scoreboard players set @s stlboy.bstk 0
 execute if score #g100 stlboy.tmp >= #w45 stlboy.tmp run scoreboard players set @s stlboy.bstk 0
-execute if score @s stlboy.bstk matches 2.. run function stlboy:surf/crash_try
+execute if score @s stlboy.bstk matches 2.. run function stlboy:surf/wall_hit
 function stlboy:surf/bump_store

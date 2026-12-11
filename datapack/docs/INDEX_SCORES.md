@@ -15,7 +15,7 @@ Les faux joueurs `#nom` sont des variables (ex. `#own stlboy.tmp` = identifiant 
 | `stlboy.bqy` | dummy | surf : position precedente y (milliemes) | function/surf (2), function/load.mcfunction (1) |
 | `stlboy.bqz` | dummy | surf : position precedente z (milliemes) | function/surf (2), function/load.mcfunction (1) |
 | `stlboy.bstars` | dummy |  | function/load.mcfunction (1), function/origin (1), powers (1) |
-| `stlboy.bstk` | dummy | surf : serie de ticks bloque contre un mur | function/surf (2), function/load.mcfunction (1) |
+| `stlboy.bstk` | dummy | surf : serie de ticks bloque contre un mur | function/surf (3), function/load.mcfunction (1) |
 | `stlboy.cad` | dummy |  | function/load.mcfunction (1), function/breath (1), function/origin (1), powers (1) |
 | `stlboy.chain` | dummy |  | function/breath (4), function/load.mcfunction (1), function/origin (1) |
 | `stlboy.cid` | dummy |  | function/breath (14), function/load.mcfunction (1), function/origin (1) |

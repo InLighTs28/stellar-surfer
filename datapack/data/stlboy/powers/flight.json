@@ -3414,8 +3414,95 @@
    ]
   },
   "entity_action": {
-   "type": "apoli:execute_command",
-   "command": "function stlboy:surf/bump"
+   "type": "apoli:and",
+   "actions": [
+    {
+     "type": "apoli:execute_command",
+     "command": "function stlboy:surf/wall_reset"
+    },
+    {
+     "type": "apoli:if_else",
+     "condition": {
+      "type": "apoli:block_collision",
+      "offset_x": 0.15,
+      "offset_y": 0,
+      "offset_z": 0
+     },
+     "if_action": {
+      "type": "apoli:execute_command",
+      "command": "scoreboard players set #wxp stlboy.tmp 1"
+     }
+    },
+    {
+     "type": "apoli:if_else",
+     "condition": {
+      "type": "apoli:block_collision",
+      "offset_x": -0.15,
+      "offset_y": 0,
+      "offset_z": 0
+     },
+     "if_action": {
+      "type": "apoli:execute_command",
+      "command": "scoreboard players set #wxn stlboy.tmp 1"
+     }
+    },
+    {
+     "type": "apoli:if_else",
+     "condition": {
+      "type": "apoli:block_collision",
+      "offset_x": 0,
+      "offset_y": 0.1,
+      "offset_z": 0
+     },
+     "if_action": {
+      "type": "apoli:execute_command",
+      "command": "scoreboard players set #wyp stlboy.tmp 1"
+     }
+    },
+    {
+     "type": "apoli:if_else",
+     "condition": {
+      "type": "apoli:block_collision",
+      "offset_x": 0,
+      "offset_y": -0.1,
+      "offset_z": 0
+     },
+     "if_action": {
+      "type": "apoli:execute_command",
+      "command": "scoreboard players set #wyn stlboy.tmp 1"
+     }
+    },
+    {
+     "type": "apoli:if_else",
+     "condition": {
+      "type": "apoli:block_collision",
+      "offset_x": 0,
+      "offset_y": 0,
+      "offset_z": 0.15
+     },
+     "if_action": {
+      "type": "apoli:execute_command",
+      "command": "scoreboard players set #wzp stlboy.tmp 1"
+     }
+    },
+    {
+     "type": "apoli:if_else",
+     "condition": {
+      "type": "apoli:block_collision",
+      "offset_x": 0,
+      "offset_y": 0,
+      "offset_z": -0.15
+     },
+     "if_action": {
+      "type": "apoli:execute_command",
+      "command": "scoreboard players set #wzn stlboy.tmp 1"
+     }
+    },
+    {
+     "type": "apoli:execute_command",
+     "command": "function stlboy:surf/bump"
+    }
+   ]
   }
  }
 }

@@ -1,6 +1,6 @@
 # Index des fonctions (genere par doc_index.py, ne pas editer a la main)
 
-621 fonctions dans `data/stlboy/function/`. La phrase de chaque ligne est la premiere ligne (`# ...`) du fichier.
+623 fonctions dans `data/stlboy/function/`. La phrase de chaque ligne est la premiere ligne (`# ...`) du fichier.
 Un nom qui finit par `_m` est une **fonction macro** (lignes `$...`, appelee avec `function ... with storage ...` ou `{cle:valeur}`).
 
 ## breath/ (95)
@@ -597,6 +597,18 @@ Un nom qui finit par `_m` est une **fonction macro** (lignes `$...`, appelee ave
 - `stlboy:hud/sync` : Recopie la vie restante des orbes et du champ de Supernova dans des jauges (en tant que le joueur)
 - `stlboy:hud/tick` : HUD Sigil + effets (en tant que le Surfer, chaque tick)
 
+## surf/ (9)
+
+- `stlboy:surf/bump` : Surf : heurter un mur, un arbre, un plafond (en tant que le Surfer, chaque tick ou le surf le propulse).
+- `stlboy:surf/bump_store` : Memorise la position (#px,#py,#pz) et le tick du dernier choc de surf (en tant que le joueur)
+- `stlboy:surf/crash` : Collision en surf (en tant que le Surfer). #want = vitesse voulue (millieme de bloc/tick) au moment du choc.
+- `stlboy:surf/crash_m` : Degats d'ecrasement de surf ($(d) PV, type fly_into_wall) (en tant que le joueur) ; macro : $(d)
+- `stlboy:surf/crash_try` : une seule collision par seconde (stlboy.bcd = gametime du dernier choc)
+- `stlboy:surf/land` : Le surf touche le sol (en tant que le Surfer, appele par flight.land avant la fin du surf) :
+- `stlboy:surf/stun_tick` : Sonne apres un crash (en tant que le Surfer, chaque tick) : plus de surf, des etoiles tournent autour de la tete
+- `stlboy:surf/wall_hit` : 1.2.10 Un vrai mur ? (en tant que le Surfer, appele par surf.bump quand le deplacement reel s'effondre)
+- `stlboy:surf/wall_reset` : Remet a zero les drapeaux de contact bloc (#wxp/#wxn/#wyp/#wyn/#wzp/#wzn) avant que surf.bump les teste
+
 ## aura/ (7)
 
 - `stlboy:aura/aurora` : Aura de classe Aurore : un arc de voiles d'aurore boreale ondule derriere le Surfer ; la palette glisse lentement
@@ -616,16 +628,6 @@ Un nom qui finit par `_m` est une **fonction macro** (lignes `$...`, appelee ave
 - `stlboy:magnet/tick` : Aimant a objets (en tant que le joueur) : portee et vitesse selon le Rang + competences
 - `stlboy:magnet/vel` : Glisse doucement l'objet vers le joueur (en tant que l'objet) : vitesse visee = 8 % de l'ecart par tick,
 - `stlboy:magnet/xp_m` : Orbes d'experience (macro : rad)
-
-## surf/ (7)
-
-- `stlboy:surf/bump` : Surf : heurter un mur, un arbre, un plafond (en tant que le Surfer, chaque tick ou le surf le propulse).
-- `stlboy:surf/bump_store` : Memorise la position (#px,#py,#pz) et le tick du dernier choc de surf (en tant que le joueur)
-- `stlboy:surf/crash` : Collision en surf (en tant que le Surfer). #want = vitesse voulue (millieme de bloc/tick) au moment du choc.
-- `stlboy:surf/crash_m` : Degats d'ecrasement de surf ($(d) PV, type fly_into_wall) (en tant que le joueur) ; macro : $(d)
-- `stlboy:surf/crash_try` : une seule collision par seconde (stlboy.bcd = gametime du dernier choc)
-- `stlboy:surf/land` : Le surf touche le sol (en tant que le Surfer, appele par flight.land avant la fin du surf) :
-- `stlboy:surf/stun_tick` : Sonne apres un crash (en tant que le Surfer, chaque tick) : plus de surf, des etoiles tournent autour de la tete
 
 ## compat/ (6)
 
