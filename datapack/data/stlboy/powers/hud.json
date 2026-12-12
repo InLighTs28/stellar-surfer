@@ -1300,7 +1300,7 @@
     "texture_height": 1728,
     "width": 96,
     "height": 96,
-    "v": "floor(resource(stlboy:stellar_breath_charge) * 12 / 60) * 96",
+    "v": "floor(resource(stlboy:stellar_breath_charge) * 12 / 20) * 96",
     "condition": {
      "type": "apoli:and",
      "conditions": [
@@ -3862,7 +3862,7 @@
     "texture_height": 1728,
     "width": 96,
     "height": 96,
-    "v": "floor(resource(stlboy:stellar_breath_charge) * 12 / 60) * 96",
+    "v": "floor(resource(stlboy:stellar_breath_charge) * 12 / 20) * 96",
     "condition": {
      "type": "apoli:and",
      "conditions": [
@@ -5626,7 +5626,7 @@
     "texture_height": 336,
     "width": 16,
     "height": 16,
-    "v": "floor(resource(stlboy:stellar_breath_charge) * 20 / 60) * 16",
+    "v": "floor(resource(stlboy:stellar_breath_charge)) * 16",
     "condition": {
      "type": "apoli:and",
      "conditions": [

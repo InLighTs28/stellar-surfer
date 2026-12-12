@@ -16,8 +16,7 @@ tag @e[tag=stlboy_hit,sort=nearest,limit=1] add stlboy_prim
 execute if score #mv stlboy.tmp matches 1.. as @e[tag=stlboy_prim] at @s run function stlboy:breath/hit
 execute if score #mv stlboy.tmp matches 1.. as @e[tag=stlboy_hit,tag=!stlboy_prim] at @s run function stlboy:breath/hit_side
 execute if score #mv stlboy.tmp matches 1.. if score #prism stlboy.tmp matches 1 run function stlboy:breath/prism
-# les cibles qui ne sont plus touchees perdent leur constellation ; la jauge affiche celle de la cible principale
-execute as @e[tag=stlboy_bt,tag=!stlboy_hit,predicate=stlboy:cowned] at @s run function stlboy:breath/lose
+# les cibles qui ne sont plus touchees gardent leurs etoiles 5 s (breath/cexp) ; la jauge affiche celle de la cible principale
 scoreboard players set #ps stlboy.tmp 0
 execute as @e[tag=stlboy_prim,limit=1] run scoreboard players operation #ps stlboy.tmp = @s stlboy.stars
 scoreboard players operation @s stlboy.stars = #ps stlboy.tmp

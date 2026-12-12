@@ -97,6 +97,8 @@ scoreboard objectives add stlboy.palx dummy
 scoreboard objectives add stlboy.own dummy
 scoreboard objectives add stlboy.oid dummy
 scoreboard objectives add stlboy.cown dummy
+scoreboard objectives add stlboy.cexp dummy
+scoreboard objectives add stlboy.glow dummy
 scoreboard objectives add stlboy.bl dummy
 scoreboard objectives add stlboy.rr dummy
 scoreboard players set #taxp stlboy.const 0
@@ -157,3 +159,5 @@ execute unless score #rt stlboy.pack matches -1.. run scoreboard players set #rt
 execute unless score #dlg stlboy.pack matches 0.. run scoreboard players set #dlg stlboy.pack 1
 scoreboard players set #c100 stlboy.const 100
 scoreboard players set #16 stlboy.const 16
+# 1.2.11 : l'ancien +32 de detection permanent (stlboy:star_glare) est retire des monstres charges (les autres a l'approche, memory/tick)
+execute as @e[tag=stlboy_glared] run function stlboy:aura/unglare_old

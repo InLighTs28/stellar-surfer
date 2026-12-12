@@ -7,11 +7,13 @@ execute store result score #py stlboy.tmp run data get entity @s Pos[1] 1000
 execute store result score #pz stlboy.tmp run data get entity @s Pos[2] 1000
 execute store result score #gt stlboy.tmp run time query gametime
 scoreboard players set #mv stlboy.tmp 2
-# premiere pulsation d'un tir (ou longue pause) : on memorise seulement
+scoreboard players set #mvf stlboy.tmp 0
+# premiere pulsation d'un tir (ou longue pause) : on memorise ; lance en plein surf rapide = pulsation rapide + bonus (breath/momentum_first)
 scoreboard players operation #gap stlboy.tmp = #gt stlboy.tmp
 scoreboard players operation #gap stlboy.tmp -= @s stlboy.mvt
 execute unless score @s stlboy.mvt matches -2147483648.. run scoreboard players set #gap stlboy.tmp 99
 execute unless score #gap stlboy.tmp matches ..10 run scoreboard players set @s stlboy.still 0
+execute unless score #gap stlboy.tmp matches ..10 run function stlboy:breath/momentum_first
 execute unless score #gap stlboy.tmp matches ..10 run return run function stlboy:breath/momentum_store
 scoreboard players operation #dx stlboy.tmp = #px stlboy.tmp
 scoreboard players operation #dx stlboy.tmp -= @s stlboy.mvx

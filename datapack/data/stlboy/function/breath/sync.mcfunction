@@ -7,6 +7,8 @@ tag @e[tag=stlboy_grow1] remove stlboy_grow1
 tag @e[tag=stlboy_grow0] add stlboy_grow1
 tag @e[tag=stlboy_grow0] remove stlboy_grow0
 execute as @e[tag=stlboy_cst,tag=!stlboy_cdone,predicate=stlboy:owned] run function stlboy:breath/owner_check
+# 1.2.11 : les etoiles d'une cible s'eteignent 5 s apres le dernier coup (on peut passer, virer, repasser et cumuler)
+execute as @e[tag=stlboy_bt,predicate=stlboy:cowned] at @s run function stlboy:breath/cexp
 # pause de 0,25 s entre deux constellations (la 4e etoile reste allumee au HUD), puis la jauge repart de zero
 execute as @e[tag=stlboy_bt,scores={stlboy.cwait=1..},predicate=stlboy:cowned] run function stlboy:breath/cwait
 execute if score @s stlboy.stars matches 4.. unless entity @e[tag=stlboy_bt,scores={stlboy.cwait=1..},predicate=stlboy:cowned] run scoreboard players set @s stlboy.stars 0

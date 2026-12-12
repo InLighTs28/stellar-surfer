@@ -16,8 +16,13 @@ execute if entity @s[tag=stlboy_t_echo] run effect clear @s minecraft:darkness
 execute if entity @s[tag=stlboy_t_constellation] run effect clear @s minecraft:darkness
 execute if entity @s[tag=stlboy_t_wither] run effect clear @s minecraft:wither
 execute if entity @s[tag=stlboy_t_supernova] run effect give @s minecraft:fire_resistance 5 0 true
-# passif : tu brilles comme une etoile, les monstres te reperent de loin
-execute as @e[type=#stlboy:glare,distance=..48,tag=!stlboy_glared] run function stlboy:aura/glare
+# passif : la nuit a ciel ouvert (ou traque), tu brilles comme une etoile : les monstres proches te reperent de plus loin (+12)
+execute as @e[type=#stlboy:glare,distance=..48,tag=stlboy_glared] run function stlboy:aura/unglare_old
+scoreboard players set #gl stlboy.tmp 0
+execute unless predicate stlboy:day if predicate stlboy:trial_sky run scoreboard players set #gl stlboy.tmp 1
+execute store result score #ht stlboy.tmp run resource get @s stlboy:hunted_timer
+execute if score #ht stlboy.tmp matches 1.. run scoreboard players set #gl stlboy.tmp 1
+execute if score #gl stlboy.tmp matches 1 as @e[type=#stlboy:glare,distance=..48] run function stlboy:aura/glare
 # resistances des Memoires (une seule fois)
 execute unless entity @s[tag=stlboy_guard] run function stlboy:memory/grant_guard
 execute store result score #rk stlboy.tmp run resource get @s stlboy:stardust_rank

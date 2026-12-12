@@ -1,6 +1,6 @@
 # Index des scores (genere par doc_index.py, ne pas editer a la main)
 
-95 objectifs crees par `scoreboard objectives add` (surtout dans `load.mcfunction`).
+97 objectifs crees par `scoreboard objectives add` (surtout dans `load.mcfunction`).
 Colonne « utilise dans » : les dossiers qui citent l'objectif le plus souvent (nombre de fichiers).
 Les faux joueurs `#nom` sont des variables (ex. `#own stlboy.tmp` = identifiant du Surfer en cours) ; `stlboy.const` ne contient que des constantes.
 
@@ -17,10 +17,11 @@ Les faux joueurs `#nom` sont des variables (ex. `#own stlboy.tmp` = identifiant 
 | `stlboy.bstars` | dummy |  | function/load.mcfunction (1), function/origin (1), powers (1) |
 | `stlboy.bstk` | dummy | surf : serie de ticks bloque contre un mur | function/surf (3), function/load.mcfunction (1) |
 | `stlboy.cad` | dummy |  | function/load.mcfunction (1), function/breath (1), function/origin (1), powers (1) |
+| `stlboy.cexp` | dummy |  | function/breath (3), function/load.mcfunction (1) |
 | `stlboy.chain` | dummy |  | function/breath (4), function/load.mcfunction (1), function/origin (1) |
 | `stlboy.cid` | dummy |  | function/breath (14), function/load.mcfunction (1), function/origin (1) |
 | `stlboy.clast` | dummy |  | function/load.mcfunction (1), function/cosmic (1) |
-| `stlboy.const` | dummy | constantes (#10 = 10, #-1 = -1 ...) pour multiplier / diviser | function/orb (10), function/breath (7), function/anchor (3), function/cls (2) |
+| `stlboy.const` | dummy | constantes (#10 = 10, #-1 = -1 ...) pour multiplier / diviser | function/orb (10), function/breath (8), function/anchor (3), function/cls (2) |
 | `stlboy.cown` | dummy |  | function/breath (2), function/load.mcfunction (1), predicate (1) |
 | `stlboy.cwait` | dummy |  | function/breath (6), function/load.mcfunction (1) |
 | `stlboy.deaths` | deathCount | morts du joueur (critere deathCount), lu par death/ pour la perte de Poussiere | function/load.mcfunction (1), function/death (1), function/trial (1), powers (1) |
@@ -37,6 +38,7 @@ Les faux joueurs `#nom` sont des variables (ex. `#own stlboy.tmp` = identifiant 
 | `stlboy.fpl` | dummy |  | function/load.mcfunction (1) |
 | `stlboy.fv` | dummy | projete par une orbe : vitesse mesuree (au carre) pour savoir si le choc blesse | function/orb (4), function/load.mcfunction (1) |
 | `stlboy.gate` | dummy |  | function/end (2), function/load.mcfunction (1) |
+| `stlboy.glow` | dummy |  | function/aura (2), function/load.mcfunction (1) |
 | `stlboy.hch` | dummy | chance de Traque par coup, en % | function/load.mcfunction (1), function/hunt (1), predicate (1) |
 | `stlboy.hud` | trigger | trigger du menu de reglages du HUD (/trigger stlboy.hud) | function/hud (3), function/load.mcfunction (1), function/aura (1) |
 | `stlboy.inf` | dummy | competence Distance infinie : duree restante | function/skills (3), function/load.mcfunction (1) |
@@ -79,14 +81,14 @@ Les faux joueurs `#nom` sont des variables (ex. `#own stlboy.tmp` = identifiant 
 | `stlboy.sfo` | dummy |  | function/cls (3), function/load.mcfunction (1) |
 | `stlboy.sfw` | dummy |  | function/cls (3), function/load.mcfunction (1) |
 | `stlboy.shc` | dummy |  | function/fig (2), function/load.mcfunction (1) |
-| `stlboy.sid` | dummy | identifiant du Surfer, 1 a 5 (multijoueur), donne par mp/assign | powers (14), function/mp (7), function/dust (4), function/trial (3) |
+| `stlboy.sid` | dummy | identifiant du Surfer, 1 a 5 (multijoueur), donne par mp/assign | powers (15), function/mp (7), function/dust (4), function/trial (3) |
 | `stlboy.slot` | dummy |  | function/load.mcfunction (1), function/origin (1), powers (1) |
 | `stlboy.sntot` | dummy |  | function/orb (2), function/load.mcfunction (1), function/hud (1), function/origin (1) |
 | `stlboy.stars` | dummy |  | function/breath (10), function/load.mcfunction (1), function/origin (1), powers (1) |
 | `stlboy.still` | dummy |  | function/load.mcfunction (1), function/breath (1) |
 | `stlboy.throw` | dummy |  | function/load.mcfunction (1), function/origin (1), powers (1) |
 | `stlboy.tick` | dummy |  | function/load.mcfunction (1), function/origin (1) |
-| `stlboy.tmp` | dummy | variables de calcul (#nom), jamais gardees d'un tick a l'autre | function/breath (46), function/orb (35), function/trial (27), powers (16) |
+| `stlboy.tmp` | dummy | variables de calcul (#nom), jamais gardees d'un tick a l'autre | function/breath (47), function/orb (35), function/trial (27), powers (17) |
 | `stlboy.total` | dummy | affichage : Poussiere totale | function/debug (1), function/origin (1) |
 | `stlboy.tpref` | dummy | epreuve choisie avec les fleches du Journal | function/shrine (2), function/load.mcfunction (1) |
 | `stlboy.tq` | dummy |  | function/dlg (2), function/load.mcfunction (1), powers (1) |

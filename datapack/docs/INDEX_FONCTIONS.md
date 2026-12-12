@@ -1,9 +1,9 @@
 # Index des fonctions (genere par doc_index.py, ne pas editer a la main)
 
-623 fonctions dans `data/stlboy/function/`. La phrase de chaque ligne est la premiere ligne (`# ...`) du fichier.
+634 fonctions dans `data/stlboy/function/`. La phrase de chaque ligne est la premiere ligne (`# ...`) du fichier.
 Un nom qui finit par `_m` est une **fonction macro** (lignes `$...`, appelee avec `function ... with storage ...` ou `{cle:valeur}`).
 
-## breath/ (95)
+## breath/ (97)
 
 - `stlboy:breath/beam` : Rayon (en tant que le joueur, chaque tick de tir)
 - `stlboy:breath/beam_die1` : Extinction du rayon, etape 1 (en tant qu'une piece)
@@ -15,6 +15,7 @@ Un nom qui finit par `_m` est une **fonction macro** (lignes `$...`, appelee ave
 - `stlboy:breath/beam_rot_m` : Copie le quaternion n° $(i) de la table stlboy:rot dans stlboy:beam (oriente le modele du rayon) ; macro : $(i) = index
 - `stlboy:breath/beam_spawn` : Rayon : corps "monde" monte sur le joueur (vu par les autres) + rayon et eclat de 1re personne (vus par le tireur) + cube d'impact
 - `stlboy:breath/cadence` : Cadence du rayon : FIXE, 1 coup (= 1 etoile) toutes les 0,25 s quel que soit le Rang -> constellation complete en 1 s (en tant que le joueur)
+- `stlboy:breath/cexp` : Vie des etoiles d'une cible (en tant que la cible, chaque tick, #own = son Surfer) : 5 s apres le dernier coup, elles s'eteignent
 - `stlboy:breath/charge_conv` : Charge du Souffle : des etincelles naissent sur une sphere autour de la main et convergent en un point (genere par chargeconv.py)
 - `stlboy:breath/charge_fx` : Charge du Souffle (en tant que le joueur) : un noyau de lumiere discret dans la main
 - `stlboy:breath/check_lens` : Lentille retiree : le rayon n'interagit plus avec la Singularite
@@ -41,8 +42,9 @@ Un nom qui finit par `_m` est une **fonction macro** (lignes `$...`, appelee ave
 - `stlboy:breath/lock_new` : Memorise la direction de vol au debut du tir, avec la zone morte de flight (en tant que le joueur)
 - `stlboy:breath/lose` : Cette cible n'est plus touchee : sa constellation s'eteint (en tant que la cible)
 - `stlboy:breath/measure` : Mesure la hitbox de la cible au quart de bloc pres (en tant que la cible)
-- `stlboy:breath/miss` : Rate : toutes les constellations s'eteignent (en tant que le joueur)
+- `stlboy:breath/miss` : Rate ou fin du tir (en tant que le joueur) : la jauge se vide ; les etoiles posees restent 5 s sur leur cible (breath/cexp)
 - `stlboy:breath/momentum` : Elan du Souffle stellaire : le combat recompense le mouvement (en tant que le joueur, a chaque pulsation = 0,25 s).
+- `stlboy:breath/momentum_first` : 1re pulsation d'un tir (en tant que le joueur) : lance en surf rapide = pulsation rapide (#mv 3) + bonus net (#mvf, +0,4 en plus du +0,1)
 - `stlboy:breath/momentum_store` : Elan : memorise la position et l'instant de cette pulsation (en tant que le joueur)
 - `stlboy:breath/new_target` : Nouvelle cible : identifiant propre, compteur d'etoiles a zero (en tant que la cible)
 - `stlboy:breath/orbit` : Chaque constellation tourne lentement autour de sa propre cible (en tant que le joueur)
@@ -585,6 +587,18 @@ Un nom qui finit par `_m` est une **fonction macro** (lignes `$...`, appelee ave
 - `stlboy:blessing/scan` : Cherche un anneau lie a ce joueur (main secondaire, inventaire, emplacement Curios) (macro : u)
 - `stlboy:blessing/tick` : Tick global (tag minecraft:tick) : Star Blessing. Verifie toutes les 10 ticks, pour tous les joueurs.
 
+## aura/ (9)
+
+- `stlboy:aura/aurora` : Aura de classe Aurore : un arc de voiles d'aurore boreale ondule derriere le Surfer ; la palette glisse lentement
+- `stlboy:aura/betelgeuse` : Aura de classe betelgeuse (en tant que le Surfer, a ses pieds ; genere par auras.py)
+- `stlboy:aura/glare` : Les monstres reperent le Surfer de plus loin (en tant que le monstre, chaque seconde tant qu'un Surfer brille a 48 blocs)
+- `stlboy:aura/glow_decay` : Fin de la lueur (en tant que le monstre, toutes les 10 ticks) : plus de Surfer brillant a proximite = detection normale
+- `stlboy:aura/nebula` : Aura de classe Nebula : nuages de gaz en spirale qui naissent autour du Surfer, grossissent et changent de couleur
+- `stlboy:aura/neptune` : Aura de classe Neptune : maitrise de l'espace (plis qui se replient en orbite autour du Surfer, grand pli sous les pieds)
+- `stlboy:aura/sun` : Aura de classe sun (en tant que le Surfer, a ses pieds ; genere par auras.py)
+- `stlboy:aura/tick` : Aura de classe (en tant que le Surfer, a sa position, chaque tick) : particules propres au theme de la classe
+- `stlboy:aura/unglare_old` : 1.2.11 (en tant que le monstre) : retire l'ancien +32 de detection permanent pose avant la 1.2.11
+
 ## hud/ (9)
 
 - `stlboy:hud/alt` : Altitude du joueur -> jauge (macro : y)
@@ -609,16 +623,6 @@ Un nom qui finit par `_m` est une **fonction macro** (lignes `$...`, appelee ave
 - `stlboy:surf/wall_hit` : 1.2.10 Un vrai mur ? (en tant que le Surfer, appele par surf.bump quand le deplacement reel s'effondre)
 - `stlboy:surf/wall_reset` : Remet a zero les drapeaux de contact bloc (#wxp/#wxn/#wyp/#wyn/#wzp/#wzn) avant que surf.bump les teste
 
-## aura/ (7)
-
-- `stlboy:aura/aurora` : Aura de classe Aurore : un arc de voiles d'aurore boreale ondule derriere le Surfer ; la palette glisse lentement
-- `stlboy:aura/betelgeuse` : Aura de classe betelgeuse (en tant que le Surfer, a ses pieds ; genere par auras.py)
-- `stlboy:aura/glare` : Les monstres reperent le Surfer de plus loin (en tant que le monstre, une seule fois)
-- `stlboy:aura/nebula` : Aura de classe Nebula : nuages de gaz en spirale qui naissent autour du Surfer, grossissent et changent de couleur
-- `stlboy:aura/neptune` : Aura de classe Neptune : maitrise de l'espace (plis qui se replient en orbite autour du Surfer, grand pli sous les pieds)
-- `stlboy:aura/sun` : Aura de classe sun (en tant que le Surfer, a ses pieds ; genere par auras.py)
-- `stlboy:aura/tick` : Aura de classe (en tant que le Surfer, a sa position, chaque tick) : particules propres au theme de la classe
-
 ## magnet/ (7)
 
 - `stlboy:magnet/gate` : 1.2.8 multi : l'aimant ne prend que ce qui est plus pres de toi que de tout autre joueur (en tant que l'objet ; #own = Surfer)
@@ -638,6 +642,24 @@ Un nom qui finit par `_m` est une **fonction macro** (lignes `$...`, appelee ave
 - `stlboy:compat/space_first` : 1.2.8 compat Ad Astra / Stellaris : premier pas d'un Surfer hors de la Terre (en tant que le joueur, une fois)
 - `stlboy:compat/temp` : Corps de lumiere : ni chaud, ni froid, ni soif (toutes les 5 s, effets caches de 12 s).
 
+## dust/ (6)
+
+- `stlboy:dust/boss_dragon` : Recompense du Dragon de l'End : +400 de Poussiere (declenche par l'advancement dust/boss_dragon, en tant que le joueur)
+- `stlboy:dust/boss_guardian` : Recompense du Gardien ancien : +150 de Poussiere (declenche par l'advancement dust/boss_guardian, en tant que le joueur)
+- `stlboy:dust/boss_warden` : Recompense du Warden : +250 de Poussiere (declenche par l'advancement dust/boss_warden, en tant que le joueur)
+- `stlboy:dust/boss_wither` : Recompense du Wither : +300 de Poussiere et memoire 'wither' (declenche par l'advancement dust/boss_wither, en tant que le joueur)
+- `stlboy:dust/kill_gain` : Poussiere d'un ennemi tue (en tant que le joueur, macro n = PV max / 10, voir dust/kill_hp)
+- `stlboy:dust/kill_hp` : Poussiere d'un ennemi tue (en tant que le joueur) : n = PV max de la cible / 10, au moins 1, sans plafond par monstre
+
+## path/ (6)
+
+- `stlboy:path/buy` : (macro) s = id du skill, n = numero de l'etoile dans l'ecran. Memes verifications que l'ecran Apoli.
+- `stlboy:path/deny` : Etoile pas encore achetable : son de refus
+- `stlboy:path/open` : Ouvre la Voie stellaire (bouton du Journal), en tant que le joueur
+- `stlboy:path/points` : Copie les points de competence de l'arbre stlboy:stellar dans la resource de l'ecran
+- `stlboy:path/points_m` : (macro) sp = points de competence
+- `stlboy:path/turn` : Changement de page : demi-fondu et petit son, en tant que le joueur
+
 ## death/ (5)
 
 - `stlboy:death/lose` : En tant que le joueur qui vient de mourir : perd 10 % de sa barre de Poussiere (jamais son Rang)
@@ -645,14 +667,6 @@ Un nom qui finit par `_m` est une **fonction macro** (lignes `$...`, appelee ave
 - `stlboy:death/lose7_m` : Retire $(l) (negatif) a la Poussiere totale ; macro : $(l) = perte
 - `stlboy:death/lose_m` : A la mort : retire 10 % de la barre de Poussiere du rang $(r) (jamais le rang lui-meme) (en tant que le joueur) ; macro : $(r) = rang
 - `stlboy:death/lose_m2` : Applique la perte $(l) au palier $(r) et au total de Poussiere ; macro : $(r) = rang, $(l) = perte negative
-
-## dust/ (5)
-
-- `stlboy:dust/boss_dragon` : Recompense du Dragon de l'End : +400 de Poussiere (declenche par l'advancement dust/boss_dragon, en tant que le joueur)
-- `stlboy:dust/boss_guardian` : Recompense du Gardien ancien : +150 de Poussiere (declenche par l'advancement dust/boss_guardian, en tant que le joueur)
-- `stlboy:dust/boss_warden` : Recompense du Warden : +250 de Poussiere (declenche par l'advancement dust/boss_warden, en tant que le joueur)
-- `stlboy:dust/boss_wither` : Recompense du Wither : +300 de Poussiere et memoire 'wither' (declenche par l'advancement dust/boss_wither, en tant que le joueur)
-- `stlboy:dust/kill_gain` : Poussiere d'un ennemi tue : n = PV max / 10 (1 a 8). Plafond anti-abus : environ 20 par minute (en tant que le joueur)
 
 ## origin/ (5)
 

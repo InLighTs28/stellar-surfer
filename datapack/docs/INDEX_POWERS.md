@@ -1,6 +1,6 @@
 # Index des powers (genere par doc_index.py, ne pas editer a la main)
 
-131 powers dans `data/stlboy/powers/`. Nom = texte francais du resource pack (`fr_fr.json`).
+132 powers dans `data/stlboy/powers/`. Nom = texte francais du resource pack (`fr_fr.json`).
 Source : **origine** = liste `powers` de `origins/stellarsurfer.json` ; **arbre** = competence achetee dans `skill_trees/stellar.json` (cle `skill` du power).
 
 ## `stlboy:astral_body` — Corps astral
@@ -108,8 +108,8 @@ Source : **origine** = liste `powers` de `origins/stellarsurfer.json` ; **arbre*
 ## `stlboy:dust_sources` — Stardust Sources
 
 - cache, type `multiple`, source : origine
-- sous-powers : `ore=action_on_block_break`, `amethyst=action_on_block_break`, `debris=action_on_block_break`, `kill_1=self_action_on_kill`, `kill_2=self_action_on_kill`, `kill_3=self_action_on_kill`, `kill_4=self_action_on_kill`, `kill_5=self_action_on_kill`, `kill_6=self_action_on_kill`, `kill_7=self_action_on_kill`, `kill_8=self_action_on_kill`, `neptune_deep=action_on_block_break`, `nebula_geode=action_on_block_break`
-- appelle : `stlboy:dust/kill_gain`
+- sous-powers : `ore=action_on_block_break`, `amethyst=action_on_block_break`, `debris=action_on_block_break`, `kill=action_on_kill`, `neptune_deep=action_on_block_break`, `nebula_geode=action_on_block_break`
+- appelle : `stlboy:dust/kill_hp`
 
 ## `stlboy:firmament` — Étoiles du Firmament
 
@@ -187,7 +187,7 @@ Source : **origine** = liste `powers` de `origins/stellarsurfer.json` ; **arbre*
 - cache, type `multiple`, source : origine
 - description en jeu : Ton journal, dans sa propre fenêtre.
 - sous-powers : `anim=resource`, `np=resource`, `nt=resource`, `sp=resource`, `welcome=action_over_time`, `anim_tick=action_over_time`, `menu=gui`
-- appelle : `stlboy:journal/open`, `stlboy:journal/welcome`, `stlboy:shrine/cycle`
+- appelle : `stlboy:journal/open`, `stlboy:journal/welcome`, `stlboy:path/open`, `stlboy:shrine/cycle`
 
 ## `stlboy:memories` 
 
@@ -236,6 +236,13 @@ Source : **origine** = liste `powers` de `origins/stellarsurfer.json` ; **arbre*
 - cache, type `multiple`, source : origine
 - description en jeu : Bonus health in hard modpacks.
 - sous-powers : `hp1=conditioned_attribute`, `hp2=conditioned_attribute`, `hp3=conditioned_attribute`
+
+## `stlboy:path_gui` — Voie stellaire
+
+- cache, type `multiple`, source : origine
+- description en jeu : Ta constellation de compétences, dans sa propre fenêtre.
+- sous-powers : `sp=resource`, `anim=resource`, `burst=resource`, `bn=resource`, `anim_tick=action_over_time`, `burst_tick=action_over_time`, `s_cls_aurora=resource`, `s_cls_betelgeuse=resource`, `s_cls_nebula=resource`, `s_cls_neptune=resource`, `s_cls_sun=resource`, `s_sk_absorb=resource`, `s_sk_aur_ring=resource`, `s_sk_aur_style_comet=resource`, `s_sk_aur_style_halo=resource`, `s_sk_bet_last=resource`, `s_sk_bet_mass=resource`, `s_sk_bet_shadow=resource`, `s_sk_bet_thorns=resource`, `s_sk_boss_bane=resource`, `s_sk_boss_fracture=resource`, `s_sk_infinity=resource`, `s_sk_mag_fast=resource`, `s_sk_mag_reach=resource`, `s_sk_mag_xp=resource`, `s_sk_move=resource`, `s_sk_move_dodge2=resource`, `s_sk_move_ghost=resource`, `s_sk_move_jet=resource`, `s_sk_move_nroll=resource`, `s_sk_move_veil=resource`, `s_sk_move_wake=resource`, `s_sk_neb_guide=resource`, `s_sk_neb_skymap=resource`, `s_sk_neb_style_hunt=resource`, `s_sk_neb_style_weave=resource`, `s_sk_nep_bridge=resource`, `s_sk_nep_ferry=resource`, `s_sk_nep_style_fount=resource`, `s_sk_nep_style_well=resource`, `s_sk_nep_void=resource`, `s_sk_nova_crash=resource`, `s_sk_nova_crash2=resource`, `s_sk_nova_stun=resource`, `s_sk_orb_dense=resource`, `s_sk_orb_devour=resource`, `s_sk_orb_linger=resource`, `s_sk_orb_wide=resource`, `s_sk_ray=resource`, `s_sk_ray_bind=resource`, `s_sk_ray_deadeye=resource`, `s_sk_ray_edge1=resource`, `s_sk_ray_edge2=resource`, `s_sk_ray_edge3=resource`, `s_sk_ray_far=resource`, `s_sk_ray_focus=resource`, `s_sk_ray_pen2=resource`, `s_sk_ray_rain=resource`, `s_sk_ray_recoil=resource`, `s_sk_ray_thick=resource`, `s_sk_ray_ward=resource`, `s_sk_ray_wide=resource`, `s_sk_self=resource`, `s_sk_self_guard=resource`, `s_sk_self_hunter=resource`, `s_sk_self_skin=resource`, `s_sk_self_stride=resource`, `s_sk_self_vit2=resource`, `s_sk_self_ward=resource`, `s_sk_speed1=resource`, `s_sk_speed2=resource`, `s_sk_speed3=resource`, `s_sk_sun_comb=resource`, `s_sk_sun_corona2=resource`, `s_sk_sun_crown=resource`, `s_sk_sun_heat=resource`, `s_sk_sun_heat2=resource`, `s_sk_sun_nova=resource`, `s_sk_sun_photo=resource`, `s_sk_sun_style_photo=resource`, `s_sk_sun_style_pyre=resource`, `s_sk_sun_warm=resource`, `s_sk_tide=resource`, `s_sk_ult_flare=resource`, `s_sk_ult_harvest=resource`, `s_sk_ult_light=resource`, `s_sk_ult_neutron=resource`, `states=action_over_time`, `m0=gui`, `m1=gui`, `m2=gui`, `m3=gui`, `m4=gui`, `m5=gui`, `caps=gui`
+- appelle : `stlboy:journal/prep`, `stlboy:path/buy`, `stlboy:path/deny`, `stlboy:path/turn`
 
 ## `stlboy:ray` — Stellar Ray
 
@@ -861,8 +868,8 @@ Source : **origine** = liste `powers` de `origins/stellarsurfer.json` ; **arbre*
 ## `stlboy:stellar_breath` — Souffle Stellaire
 
 - visible, type `multiple`, source : origine
-- description en jeu : Tu rassembles la lumière de mille soleils au creux de ta paume, et pendant trois secondes le monde retient son souffle. Puis le ciel s'ouvre — et chaque étoile que tu traces sur ton ennemi devient une constellation.
-- sous-powers : `charge=resource`, `firing=resource`, `pt=resource`, `need_release=resource`, `cd=resource`, `stars=resource`, `core=action_over_time`, `hum=action_over_time`, `interrupt=action_when_damage_taken`, `feedback=action_over_time`, `dx=resource`, `dy=resource`, `dz=resource`, `locked=resource`, `flight_lock=action_over_time`, `lock_clear=action_over_time`, `slow_aim=modify_cursor_speed`, `blen=resource`, `siphon=resource`, `siphon_feed=action_over_time`, `stars_sync=action_over_time`, `beam_mount=action_over_time`, `charge_r3=action_over_time`, `charge_r6=action_over_time`, `charge_r9=action_over_time`, `idle=resource`, `idle_count=action_over_time`, `root=action_over_time`, `fp_hide=prevent_entity_render`, `cd_tick=action_over_time`, `charge_all=action_over_time`, `charge_fov=modify_fov`
+- description en jeu : Tu rassembles la lumière de mille soleils au creux de ta paume, et pendant une seconde le monde retient son souffle. Puis le ciel s'ouvre — et chaque étoile que tu traces sur ton ennemi devient une constellation.
+- sous-powers : `charge=resource`, `firing=resource`, `pt=resource`, `need_release=resource`, `cd=resource`, `stars=resource`, `core=action_over_time`, `hum=action_over_time`, `interrupt=action_when_damage_taken`, `feedback=action_over_time`, `dx=resource`, `dy=resource`, `dz=resource`, `locked=resource`, `flight_lock=action_over_time`, `lock_clear=action_over_time`, `slow_aim=modify_cursor_speed`, `blen=resource`, `siphon=resource`, `siphon_feed=action_over_time`, `stars_sync=action_over_time`, `beam_mount=action_over_time`, `charge_r3=action_over_time`, `charge_r6=action_over_time`, `charge_r9=action_over_time`, `idle=resource`, `idle_count=action_over_time`, `root=action_over_time`, `fp_hide=prevent_entity_render`, `cd_tick=action_over_time`, `charge_fov=modify_fov`
 - appelle : `stlboy:breath/beam_end`, `stlboy:breath/beam_spawn`, `stlboy:breath/cadence`, `stlboy:breath/charge_fx`, `stlboy:breath/draw`, `stlboy:breath/fire_wave`, `stlboy:breath/lock_new`, `stlboy:breath/miss`, `stlboy:breath/pulse`, `stlboy:breath/sync`
 
 ## `stlboy:toolkit` — Rituels d'Astre

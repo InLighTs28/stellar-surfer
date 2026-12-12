@@ -6,7 +6,7 @@
    "sprite": "stlboy:textures/gui/badge/charge.png",
    "text": {
     "translate": "badge.stlboy.stellar_breath.0",
-    "fallback": "§eHold Primary§7 → §63 s charge§7, then a continuous §bbeam§7. §cDamage taken while charging breaks it."
+    "fallback": "§eHold Primary§7 → §6charge§7 (§f1 s§7, §f0.75 s§7 at Rank 3, §f0.6 s§7 at Rank 6, §f0.5 s§7 at Rank 9), then a continuous §bbeam§7. §cDamage taken while charging breaks it."
    }
   },
   {
@@ -14,7 +14,7 @@
    "sprite": "stlboy:textures/gui/badge/star.png",
    "text": {
     "translate": "badge.stlboy.stellar_breath.1",
-    "fallback": "§7Hits stack §6stars§7 on a foe. §e4 stars§7 → §bConstellation§7 burst, which §cexecutes§7 foes under 5% HP (12% at max)."
+    "fallback": "§7Hits stack §6stars§7 on a foe, and they stay §f5 s§7 after your last hit: strafe, turn and come back to finish the figure. §e4 stars§7 → §bConstellation§7 burst, which §cexecutes§7 foes under 5% HP (12% at max)."
    }
   },
   {
@@ -22,7 +22,7 @@
    "sprite": "stlboy:textures/gui/badge/weak.png",
    "text": {
     "translate": "badge.stlboy.stellar_breath.2",
-    "fallback": "§7Executions give §dStardust§7, end the Hunt and grant speed. §8Costs hunger."
+    "fallback": "§7Executions give §dStardust§7, end the Hunt and grant speed. §8Costs a little hunger, less as your Stardust grows."
    }
   },
   {
@@ -30,14 +30,14 @@
    "sprite": "stlboy:textures/gui/badge/swap.png",
    "text": {
     "translate": "badge.stlboy.stellar_breath.3",
-    "fallback": "§7While flying: §f×1.5 damage§7, a wider beam, +3 blocks of range; your heading locks as you fire (comet-like). Standing still halves the damage, then stops it after 1 s: keep moving."
+    "fallback": "§7While flying: §f×1.5 damage§7, a wider beam, +3 blocks of range. From the §fcharge§7 until you stop §ffiring§7, your course is locked: you glide straight on the way you were facing (slowed while firing), wherever you aim. Momentum rules the fight: moving fast adds §f+0.1§7 damage per pulse, and a beam unleashed at full surf opens with a pulse §f+0.5§7 stronger; standing still §chalves§7 it (no flight bonus), and after §f1 s§7 without moving the beam no longer hurts."
    }
   }
  ],
  "charge": {
   "type": "apoli:resource",
   "min": 0,
-  "max": 60,
+  "max": 20,
   "start_value": 0,
   "hud_render": {
    "should_render": false
@@ -186,7 +186,7 @@
             "type": "apoli:resource",
             "resource": "stlboy:stellar_breath_charge",
             "comparison": "==",
-            "compare_to": 15
+            "compare_to": 5
            },
            "action": {
             "type": "apoli:and",
@@ -207,7 +207,7 @@
             "type": "apoli:resource",
             "resource": "stlboy:stellar_breath_charge",
             "comparison": "==",
-            "compare_to": 30
+            "compare_to": 10
            },
            "action": {
             "type": "apoli:and",
@@ -228,7 +228,7 @@
             "type": "apoli:resource",
             "resource": "stlboy:stellar_breath_charge",
             "comparison": "==",
-            "compare_to": 45
+            "compare_to": 15
            },
            "action": {
             "type": "apoli:and",
@@ -249,7 +249,7 @@
             "type": "apoli:resource",
             "resource": "stlboy:stellar_breath_charge",
             "comparison": "==",
-            "compare_to": 52
+            "compare_to": 17
            },
            "action": {
             "type": "apoli:and",
@@ -273,7 +273,7 @@
           "type": "apoli:resource",
           "resource": "stlboy:stellar_breath_charge",
           "comparison": ">=",
-          "compare_to": 60
+          "compare_to": 20
          },
          "if_action": {
           "type": "apoli:and",
@@ -455,7 +455,7 @@
                 },
                 "action": {
                  "type": "apoli:exhaust",
-                 "amount": 0.5
+                 "amount": 0.15
                 }
                },
                {
@@ -467,7 +467,7 @@
                 },
                 "action": {
                  "type": "apoli:exhaust",
-                 "amount": 0.525
+                 "amount": 0.144
                 }
                },
                {
@@ -479,7 +479,7 @@
                 },
                 "action": {
                  "type": "apoli:exhaust",
-                 "amount": 0.55
+                 "amount": 0.1382
                 }
                },
                {
@@ -491,7 +491,7 @@
                 },
                 "action": {
                  "type": "apoli:exhaust",
-                 "amount": 0.575
+                 "amount": 0.1327
                 }
                },
                {
@@ -503,7 +503,7 @@
                 },
                 "action": {
                  "type": "apoli:exhaust",
-                 "amount": 0.6
+                 "amount": 0.1274
                 }
                },
                {
@@ -515,7 +515,7 @@
                 },
                 "action": {
                  "type": "apoli:exhaust",
-                 "amount": 0.625
+                 "amount": 0.1223
                 }
                },
                {
@@ -527,7 +527,7 @@
                 },
                 "action": {
                  "type": "apoli:exhaust",
-                 "amount": 0.65
+                 "amount": 0.1174
                 }
                },
                {
@@ -539,7 +539,7 @@
                 },
                 "action": {
                  "type": "apoli:exhaust",
-                 "amount": 0.675
+                 "amount": 0.1127
                 }
                },
                {
@@ -551,7 +551,7 @@
                 },
                 "action": {
                  "type": "apoli:exhaust",
-                 "amount": 0.7
+                 "amount": 0.1082
                 }
                },
                {
@@ -563,7 +563,7 @@
                 },
                 "action": {
                  "type": "apoli:exhaust",
-                 "amount": 0.725
+                 "amount": 0.1039
                 }
                },
                {
@@ -575,7 +575,7 @@
                 },
                 "action": {
                  "type": "apoli:exhaust",
-                 "amount": 0.75
+                 "amount": 0.1
                 }
                },
                {
@@ -587,7 +587,7 @@
                 },
                 "action": {
                  "type": "apoli:exhaust",
-                 "amount": 0.775
+                 "amount": 0.1
                 }
                },
                {
@@ -599,7 +599,7 @@
                 },
                 "action": {
                  "type": "apoli:exhaust",
-                 "amount": 0.8
+                 "amount": 0.1
                 }
                },
                {
@@ -611,7 +611,7 @@
                 },
                 "action": {
                  "type": "apoli:exhaust",
-                 "amount": 0.825
+                 "amount": 0.1
                 }
                },
                {
@@ -623,7 +623,7 @@
                 },
                 "action": {
                  "type": "apoli:exhaust",
-                 "amount": 0.85
+                 "amount": 0.1
                 }
                },
                {
@@ -635,7 +635,7 @@
                 },
                 "action": {
                  "type": "apoli:exhaust",
-                 "amount": 0.875
+                 "amount": 0.1
                 }
                },
                {
@@ -647,7 +647,7 @@
                 },
                 "action": {
                  "type": "apoli:exhaust",
-                 "amount": 0.9
+                 "amount": 0.1
                 }
                },
                {
@@ -659,7 +659,7 @@
                 },
                 "action": {
                  "type": "apoli:exhaust",
-                 "amount": 0.925
+                 "amount": 0.1
                 }
                },
                {
@@ -671,7 +671,7 @@
                 },
                 "action": {
                  "type": "apoli:exhaust",
-                 "amount": 0.95
+                 "amount": 0.1
                 }
                },
                {
@@ -683,7 +683,7 @@
                 },
                 "action": {
                  "type": "apoli:exhaust",
-                 "amount": 0.975
+                 "amount": 0.1
                 }
                },
                {
@@ -695,7 +695,7 @@
                 },
                 "action": {
                  "type": "apoli:exhaust",
-                 "amount": 1.0
+                 "amount": 0.1
                 }
                }
               ]
@@ -1262,7 +1262,7 @@
  },
  "charge_r3": {
   "type": "apoli:action_over_time",
-  "interval": 2,
+  "interval": 3,
   "condition": {
    "type": "apoli:and",
    "conditions": [
@@ -1311,7 +1311,7 @@
      "type": "apoli:resource",
      "resource": "stlboy:stellar_breath_charge",
      "comparison": "<",
-     "compare_to": 59
+     "compare_to": 19
     },
     {
      "type": "apoli:resource",
@@ -1336,7 +1336,7 @@
  },
  "charge_r6": {
   "type": "apoli:action_over_time",
-  "interval": 1,
+  "interval": 3,
   "condition": {
    "type": "apoli:and",
    "conditions": [
@@ -1385,7 +1385,7 @@
      "type": "apoli:resource",
      "resource": "stlboy:stellar_breath_charge",
      "comparison": "<",
-     "compare_to": 59
+     "compare_to": 19
     },
     {
      "type": "apoli:resource",
@@ -1404,7 +1404,7 @@
   "entity_action": {
    "type": "apoli:change_resource",
    "resource": "stlboy:stellar_breath_charge",
-   "change": 1,
+   "change": 2,
    "operation": "add"
   }
  },
@@ -1459,7 +1459,7 @@
      "type": "apoli:resource",
      "resource": "stlboy:stellar_breath_charge",
      "comparison": "<",
-     "compare_to": 59
+     "compare_to": 19
     },
     {
      "type": "apoli:resource",
@@ -1478,7 +1478,7 @@
   "entity_action": {
    "type": "apoli:change_resource",
    "resource": "stlboy:stellar_breath_charge",
-   "change": 2,
+   "change": 1,
    "operation": "add"
   }
  },
@@ -1666,68 +1666,6 @@
    ]
   }
  },
- "charge_all": {
-  "type": "apoli:action_over_time",
-  "interval": 3,
-  "condition": {
-   "type": "apoli:and",
-   "conditions": [
-    {
-     "type": "apoli:and",
-     "conditions": [
-      {
-       "type": "apoli:key_pressed",
-       "key": {
-        "key": "key.apoli.primary_active"
-       }
-      },
-      {
-       "type": "apoli:resource",
-       "resource": "stlboy:stellar_breath_need_release",
-       "comparison": "==",
-       "compare_to": 0
-      },
-      {
-       "type": "apoli:resource",
-       "resource": "stlboy:graviton_mode",
-       "comparison": "==",
-       "compare_to": 1,
-       "inverted": true
-      },
-      {
-       "type": "apoli:food_level",
-       "comparison": ">",
-       "compare_to": 6
-      }
-     ]
-    },
-    {
-     "type": "apoli:resource",
-     "resource": "stlboy:stellar_breath_charge",
-     "comparison": ">",
-     "compare_to": 0
-    },
-    {
-     "type": "apoli:resource",
-     "resource": "stlboy:stellar_breath_firing",
-     "comparison": "==",
-     "compare_to": 0
-    },
-    {
-     "type": "apoli:resource",
-     "resource": "stlboy:stellar_breath_charge",
-     "comparison": "<",
-     "compare_to": 59
-    }
-   ]
-  },
-  "entity_action": {
-   "type": "apoli:change_resource",
-   "resource": "stlboy:stellar_breath_charge",
-   "change": 1,
-   "operation": "add"
-  }
- },
  "charge_fov": {
   "type": "apoli:modify_fov",
   "condition": {
@@ -1738,7 +1676,7 @@
   },
   "modifier": {
    "operation": "multiply_total_multiplicative",
-   "value": "-0.10 * stlboy:stellar_breath_charge / 60"
+   "value": "-0.10 * stlboy:stellar_breath_charge / 20"
   }
  }
 }

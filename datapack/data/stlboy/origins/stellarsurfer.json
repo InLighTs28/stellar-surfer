@@ -47,6 +47,8 @@
   "stlboy:sk_anchor",
   "stlboy:pack_difficulty",
   "stlboy:journal_gui",
+  "stlboy:path_gui",
+  "stlboy:path_key",
   "stlboy:dialogs",
   "stlboy:sky_events",
   "stlboy:comet",

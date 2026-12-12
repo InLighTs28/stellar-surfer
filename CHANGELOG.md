@@ -7,6 +7,34 @@ Format: one section per version, newest first. `DP` = datapack, `RP` = resource 
 
 ---
 
+## [1.2.11] — 2026-12-12
+
+### Datapack
+#### Comfort
+- **Movement costs far less hunger, and it gets cheaper as you level up.** Surfing, flight boosts, dodges and Graviton thrusts now cost about a third of what they did at the start, and the cost drops by 4% with every Stardust level instead of rising (down to about a fifth of the old cost at the top). Measured: one minute of surfing burns 12 exhaustion at level 0 (was 36) and 7.2 at the top level (was 72). Stellar Breath pulses follow the same rule.
+- **Stellar Breath charges in 1 s** (0.75 s at Rank 3, 0.6 s at Rank 6, 0.5 s at Rank 9). The charge sounds, the HUD gauge and the field of view follow the new timing.
+- **Constellation stars stay 5 s on a target.** Stars no longer vanish the moment your beam leaves a foe: they stay 5 s after your last hit. Strafe through, fire, turn away, come back and keep stacking. Several Surfers still keep their own constellations apart.
+- **Fast first pulse.** A beam unleashed while surfing fast now counts its very first pulse as a fast one and adds a clear bonus: +0.5 damage on that pulse. The penalties for standing still are unchanged.
+- **Stardust from kills follows the foe's max health.** Each kill now gives 1 Stardust per 10 max health of the foe (at least 1), with no per-monster limit: a 20-health zombie gives 2, a 200-health one gives 20. The cap of about 20 per minute only applies to foes of 40 health or less (anti-farm); big kills always count. Class affinities, moons, meteor showers, space and modpack-difficulty bonuses still stack on top.
+- **Mobs no longer track you from across the map: only at night under the open sky.** Your starlight used to give every monster within 48 blocks +32 blocks of detection, for good. Now it is +12, only at night under the open sky (or while you are Hunted), and it fades once you leave. Monsters marked by the old bonus are fixed when the world loads or when you come near them.
+
+#### Stellar Path: a new skill screen
+- **K and the Journal open the Stellar Path**, a new window instead of the old Apoli skill tree. The first page shows the five classes; each class has its own page where its skills form a constellation drawn in the shape of its element (the Sun's disc and rays, Neptune's ring, the Nebula's spiral galaxy, the Aurora's three ribbons, Betelgeuse's red giant). Click a star to learn it, with the same rules as before.
+- **Abilities page.** The "Powers" line of the Journal is now a framed button that opens a page listing your actives and passives with their key.
+- **Smoother Journal.** The Journal slides open with a soft fade, and its central star turns every tick.
+
+### Resource pack
+- Updated English and French texts for the new hunger costs, the 1 s charge, the 5 s stars, the fast first pulse, the night-only glow and Stardust from kills.
+- **New art direction, "Astral Filigree":** a night-indigo to teal sky with a faint violet nebula and fine gold filigree frames, for the Journal card and bars, the Stellar Path, the origin description banner, ability medallions and class emblems. The HUD moves from violet to astral blue (gold still means full or ready), and the twinkle and wisp particles get softer star shapes.
+- English and French texts for the Stellar Path and the Abilities page.
+
+### Mod
+- Contains datapack 1.2.11 and resource pack 1.2.11: movement is cheaper, Stellar Breath charges in 1 s, constellation stars stay 5 s, a fast first pulse, Stardust from kills scales with the foe's max health, mobs only track you from afar at night under the open sky, the new Stellar Path skill screen and the "Astral Filigree" art direction.
+- The mod keeps its own constellation skill screen on Apoli's skill tree key; the Stellar Path is opened from the Journal.
+- Built against Apoli 1.147.0 and Origins 1.55.0.
+
+---
+
 ## [1.2.10] — 2026-12-11
 
 ### Datapack

@@ -1,0 +1,31 @@
+{
+  "type": "apoli:multiple",
+  "hidden": true,
+  "open": {
+    "type": "apoli:action_on_key_press",
+    "cooldown": 10,
+    "key": {
+      "key": "key.stlboy.path"
+    },
+    "entity_action": {
+      "type": "apoli:and",
+      "actions": [
+        {
+          "type": "apoli:execute_command",
+          "command": "function stlboy:path/open"
+        },
+        {
+          "type": "apoli:open_gui",
+          "power": "stlboy:path0"
+        }
+      ]
+    }
+  },
+  "old_tree": {
+    "type": "apoli:prevent_key_press",
+    "keys": [
+      "key.apoli.skill_tree"
+    ],
+    "scroll": false
+  }
+}

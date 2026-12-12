@@ -103,5 +103,11 @@ with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
                 rel = os.path.relpath(p, base).replace(os.sep, "/")
                 # the mod skins the Origins window for Stellar Surfer only (Java), so it skips the pack's global reskin
                 if classes and rel.startswith("assets/origins/textures/gui/choose_origin/"): continue
+                # the mod opens its own Java skill screen on Apoli's skill tree key: the datapack's K power (which blocks
+                # that key to open the Stellar Path gui) becomes an inert stub, so the origin still finds the power
+                if classes and rel == "data/stlboy/powers/path_key.json":
+                    z.writestr(prefix + rel, json.dumps({"type": "apoli:resource", "hidden": True, "min": 0, "max": 1,
+                                                         "start_value": 0, "hud_render": {"should_render": False}}, indent=1)); n += 1
+                    continue
                 z.write(p, prefix + rel); n += 1
 print(os.path.basename(out), n, "files", os.path.getsize(out) // 1024, "KB")

@@ -14,7 +14,7 @@
       "sprite": "stlboy:textures/gui/badge/rank.png",
       "text": {
         "translate": "badge.stlboy.stardust.1",
-        "fallback": "§7Sources: ores, amethyst, ancient debris, capped kills, §6Trials of Aster§7 and bosses (Wither, Dragon, Warden, Guardian)."
+        "fallback": "§7Sources: ores, amethyst, ancient debris, kills (§f1§7 per §f10§7 max health of the foe: big foes give far more; foes of 40 health or less share a cap of about §f20 per minute§7), §6Trials of Aster§7 and bosses (Wither, Dragon, Warden, Guardian)."
       }
     },
     {
@@ -30,7 +30,7 @@
       "sprite": "stlboy:textures/gui/badge/gauge.png",
       "text": {
         "translate": "badge.stlboy.stardust.6",
-        "fallback": "§7You blaze like a star: monsters notice you from far away (§f+32 blocks§7 of detection). Your skin shines brighter with every Rank."
+        "fallback": "§7You blaze like a star: at night under the open sky, or while §cHunted§7, nearby monsters notice you from further away (§f+12 blocks§7 of detection). Your skin shines brighter with every Rank."
       }
     },
     {

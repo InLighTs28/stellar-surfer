@@ -30,7 +30,7 @@
    "sprite": "stlboy:textures/gui/badge/weak.png",
    "text": {
     "translate": "badge.stlboy.flight.3",
-    "fallback": "§7Costs hunger. Grounded at 6 hunger or less, or while §cHunted§7. Speed grows with Rank."
+    "fallback": "§7Costs a little hunger, and less as your §dStardust§7 grows. Grounded at 6 hunger or less, or while §cHunted§7. Speed grows with Rank."
    }
   },
   {
@@ -1469,7 +1469,7 @@
      },
      "action": {
       "type": "apoli:exhaust",
-      "amount": 0.03
+      "amount": 0.01
      }
     },
     {
@@ -1481,7 +1481,7 @@
      },
      "action": {
       "type": "apoli:exhaust",
-      "amount": 0.0315
+      "amount": 0.0096
      }
     },
     {
@@ -1493,7 +1493,7 @@
      },
      "action": {
       "type": "apoli:exhaust",
-      "amount": 0.033
+      "amount": 0.0092
      }
     },
     {
@@ -1505,7 +1505,7 @@
      },
      "action": {
       "type": "apoli:exhaust",
-      "amount": 0.0345
+      "amount": 0.0088
      }
     },
     {
@@ -1517,7 +1517,7 @@
      },
      "action": {
       "type": "apoli:exhaust",
-      "amount": 0.036
+      "amount": 0.0085
      }
     },
     {
@@ -1529,7 +1529,7 @@
      },
      "action": {
       "type": "apoli:exhaust",
-      "amount": 0.0375
+      "amount": 0.0082
      }
     },
     {
@@ -1541,7 +1541,7 @@
      },
      "action": {
       "type": "apoli:exhaust",
-      "amount": 0.039
+      "amount": 0.0078
      }
     },
     {
@@ -1553,7 +1553,7 @@
      },
      "action": {
       "type": "apoli:exhaust",
-      "amount": 0.0405
+      "amount": 0.0075
      }
     },
     {
@@ -1565,7 +1565,7 @@
      },
      "action": {
       "type": "apoli:exhaust",
-      "amount": 0.042
+      "amount": 0.0072
      }
     },
     {
@@ -1577,7 +1577,7 @@
      },
      "action": {
       "type": "apoli:exhaust",
-      "amount": 0.0435
+      "amount": 0.0069
      }
     },
     {
@@ -1589,7 +1589,7 @@
      },
      "action": {
       "type": "apoli:exhaust",
-      "amount": 0.045
+      "amount": 0.0066
      }
     },
     {
@@ -1601,7 +1601,7 @@
      },
      "action": {
       "type": "apoli:exhaust",
-      "amount": 0.0465
+      "amount": 0.0064
      }
     },
     {
@@ -1613,7 +1613,7 @@
      },
      "action": {
       "type": "apoli:exhaust",
-      "amount": 0.048
+      "amount": 0.0061
      }
     },
     {
@@ -1625,7 +1625,7 @@
      },
      "action": {
       "type": "apoli:exhaust",
-      "amount": 0.0495
+      "amount": 0.006
      }
     },
     {
@@ -1637,7 +1637,7 @@
      },
      "action": {
       "type": "apoli:exhaust",
-      "amount": 0.051
+      "amount": 0.006
      }
     },
     {
@@ -1649,7 +1649,7 @@
      },
      "action": {
       "type": "apoli:exhaust",
-      "amount": 0.0525
+      "amount": 0.006
      }
     },
     {
@@ -1661,7 +1661,7 @@
      },
      "action": {
       "type": "apoli:exhaust",
-      "amount": 0.054
+      "amount": 0.006
      }
     },
     {
@@ -1673,7 +1673,7 @@
      },
      "action": {
       "type": "apoli:exhaust",
-      "amount": 0.0555
+      "amount": 0.006
      }
     },
     {
@@ -1685,7 +1685,7 @@
      },
      "action": {
       "type": "apoli:exhaust",
-      "amount": 0.057
+      "amount": 0.006
      }
     },
     {
@@ -1697,7 +1697,7 @@
      },
      "action": {
       "type": "apoli:exhaust",
-      "amount": 0.0585
+      "amount": 0.006
      }
     },
     {
@@ -1709,7 +1709,7 @@
      },
      "action": {
       "type": "apoli:exhaust",
-      "amount": 0.06
+      "amount": 0.006
      }
     }
    ]
@@ -1947,7 +1947,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 1.5
+           "amount": 0.5
           }
          },
          {
@@ -1959,7 +1959,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 1.575
+           "amount": 0.48
           }
          },
          {
@@ -1971,7 +1971,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 1.65
+           "amount": 0.4608
           }
          },
          {
@@ -1983,7 +1983,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 1.725
+           "amount": 0.4424
           }
          },
          {
@@ -1995,7 +1995,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 1.8
+           "amount": 0.4247
           }
          },
          {
@@ -2007,7 +2007,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 1.875
+           "amount": 0.4077
           }
          },
          {
@@ -2019,7 +2019,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 1.95
+           "amount": 0.3914
           }
          },
          {
@@ -2031,7 +2031,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 2.025
+           "amount": 0.3757
           }
          },
          {
@@ -2043,7 +2043,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 2.1
+           "amount": 0.3607
           }
          },
          {
@@ -2055,7 +2055,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 2.175
+           "amount": 0.3463
           }
          },
          {
@@ -2067,7 +2067,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 2.25
+           "amount": 0.3324
           }
          },
          {
@@ -2079,7 +2079,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 2.325
+           "amount": 0.33
           }
          },
          {
@@ -2091,7 +2091,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 2.4
+           "amount": 0.33
           }
          },
          {
@@ -2103,7 +2103,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 2.475
+           "amount": 0.33
           }
          },
          {
@@ -2115,7 +2115,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 2.55
+           "amount": 0.33
           }
          },
          {
@@ -2127,7 +2127,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 2.625
+           "amount": 0.33
           }
          },
          {
@@ -2139,7 +2139,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 2.7
+           "amount": 0.33
           }
          },
          {
@@ -2151,7 +2151,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 2.775
+           "amount": 0.33
           }
          },
          {
@@ -2163,7 +2163,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 2.85
+           "amount": 0.33
           }
          },
          {
@@ -2175,7 +2175,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 2.925
+           "amount": 0.33
           }
          },
          {
@@ -2187,7 +2187,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 3.0
+           "amount": 0.33
           }
          }
         ]
@@ -2522,7 +2522,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 0.8
+           "amount": 0.27
           }
          },
          {
@@ -2534,7 +2534,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 0.84
+           "amount": 0.2592
           }
          },
          {
@@ -2546,7 +2546,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 0.88
+           "amount": 0.2488
           }
          },
          {
@@ -2558,7 +2558,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 0.92
+           "amount": 0.2389
           }
          },
          {
@@ -2570,7 +2570,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 0.96
+           "amount": 0.2293
           }
          },
          {
@@ -2582,7 +2582,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 1.0
+           "amount": 0.2202
           }
          },
          {
@@ -2594,7 +2594,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 1.04
+           "amount": 0.2113
           }
          },
          {
@@ -2606,7 +2606,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 1.08
+           "amount": 0.2029
           }
          },
          {
@@ -2618,7 +2618,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 1.12
+           "amount": 0.1948
           }
          },
          {
@@ -2630,7 +2630,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 1.16
+           "amount": 0.187
           }
          },
          {
@@ -2642,7 +2642,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 1.2
+           "amount": 0.18
           }
          },
          {
@@ -2654,7 +2654,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 1.24
+           "amount": 0.18
           }
          },
          {
@@ -2666,7 +2666,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 1.28
+           "amount": 0.18
           }
          },
          {
@@ -2678,7 +2678,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 1.32
+           "amount": 0.18
           }
          },
          {
@@ -2690,7 +2690,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 1.36
+           "amount": 0.18
           }
          },
          {
@@ -2702,7 +2702,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 1.4
+           "amount": 0.18
           }
          },
          {
@@ -2714,7 +2714,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 1.44
+           "amount": 0.18
           }
          },
          {
@@ -2726,7 +2726,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 1.48
+           "amount": 0.18
           }
          },
          {
@@ -2738,7 +2738,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 1.52
+           "amount": 0.18
           }
          },
          {
@@ -2750,7 +2750,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 1.56
+           "amount": 0.18
           }
          },
          {
@@ -2762,7 +2762,7 @@
           },
           "action": {
            "type": "apoli:exhaust",
-           "amount": 1.6
+           "amount": 0.18
           }
          }
         ]
